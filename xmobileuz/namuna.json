@@ -1,0 +1,63 @@
+{
+ "dokon": "XMOBILEUZ | SMARTFONLAR | AKSESSUARLAR",
+ "kanal": "xmobileuz",
+ "ava": "img/ava.jpg",
+ "accent": "#19A885",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "10929",
+   "nom": "Redmi A7 Pro 4+4/64GB",
+   "narx": "1 590 000 so'm",
+   "narx_son": 1590000,
+   "tavsif": "Yangi, ochilmagan karobka, 6000 mAh batareya, 13MP kamera, 1 yil servis garantiyasi.",
+   "turkum": "Smartfon",
+   "rasm": "img/10929.jpg"
+  },
+  {
+   "id": "10924",
+   "nom": "Samsung A18 4+4/128GB",
+   "narx": "2 480 000 so'm",
+   "narx_son": 2480000,
+   "tavsif": "Super amoled displey, 50MP kamera, 5000 mAh, sovg'aga Samsung quvvatlagich.",
+   "turkum": "Smartfon",
+   "rasm": "img/10924.jpg"
+  },
+  {
+   "id": "10914",
+   "nom": "Tecno Buds 4 Air Eco",
+   "narx": "180 000 so'm",
+   "narx_son": 180000,
+   "tavsif": "ANC va ENC shovqin bostirish, 22 soatgacha zaryad, Type-C, HiFi audio.",
+   "turkum": "Quloqchin",
+   "rasm": "img/10914.jpg"
+  },
+  {
+   "id": "10910",
+   "nom": "Redmi 17 4+4/128GB",
+   "narx": "2 090 000 so'm",
+   "narx_son": 2090000,
+   "tavsif": "7500 mAh batareya, 50MP kamera, 45W zaryadchik va chehol karobkasida.",
+   "turkum": "Smartfon",
+   "rasm": "img/10910.jpg"
+  },
+  {
+   "id": "10907",
+   "nom": "Honor X5Es 4+4/128GB",
+   "narx": "1 850 000 so'm",
+   "narx_son": 1850000,
+   "tavsif": "Yangi karobka, 50MP kamera, 6000 mAh batareya, original zaryadchik va kabel.",
+   "turkum": "Smartfon",
+   "rasm": "img/10907.jpg"
+  },
+  {
+   "id": "10901",
+   "nom": "Redmi Note 15 Pro 5G 8+4/256GB",
+   "narx": "2 680 000 so'm",
+   "narx_son": 2680000,
+   "tavsif": "200MP kamera, AMOLED displey, 6580 mAh batareya, IP65, holati yangidek.",
+   "turkum": "Smartfon",
+   "rasm": "img/10901.jpg"
+  }
+ ]
+}
