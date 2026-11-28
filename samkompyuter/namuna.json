@@ -1,0 +1,63 @@
+{
+ "dokon": "Samarqand kompyuter noutbuk telefon",
+ "kanal": "samarkand_kompyuter",
+ "ava": "img/ava.jpg",
+ "accent": "#1866A9",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "33432",
+   "nom": "Gaming kompyuter i7 13700F + RTX 3070",
+   "narx": "1 200 $",
+   "narx_son": null,
+   "tavsif": "DDR5 sborka: i7 13700F, RTX 3070 8GB, 16GB 5200Mhz, suv sovutish, 600W blok.",
+   "turkum": "Kompyuter",
+   "rasm": "img/33432.jpg"
+  },
+  {
+   "id": "33406",
+   "nom": "Samsung Odyssey OLED G9 G95SD 49\"",
+   "narx": "1 100 $",
+   "narx_son": null,
+   "tavsif": "49 dyuymli egri DQHD 240Hz G-Sync gaming monitor, 5120x1440.",
+   "turkum": "Monitor",
+   "rasm": "img/33406.jpg"
+  },
+  {
+   "id": "33390",
+   "nom": "Fujitsu Lifebook E5411",
+   "narx": "299 $",
+   "narx_son": null,
+   "tavsif": "Yaponiyada ishlab chiqarilgan, Core i5 11-avlod, 16GB RAM, 512GB SSD, 14 FullHD IPS.",
+   "turkum": "Noutbuk",
+   "rasm": "img/33390.jpg"
+  },
+  {
+   "id": "33384",
+   "nom": "Dell Latitude 5410",
+   "narx": "235 $",
+   "narx_son": null,
+   "tavsif": "Premium biznes klass noutbuk, Core i5 10310U, 8GB RAM, 256GB SSD, 14 FullHD IPS.",
+   "turkum": "Noutbuk",
+   "rasm": "img/33384.jpg"
+  },
+  {
+   "id": "33424",
+   "nom": "Premier 27 Curved FullHD 200Hz",
+   "narx": "90 $",
+   "narx_son": null,
+   "tavsif": "Egri 27 dyuymli FullHD 200Hz monitor, holati ideal.",
+   "turkum": "Monitor",
+   "rasm": "img/33424.jpg"
+  },
+  {
+   "id": "33429",
+   "nom": "Gigabyte B860 Eagle WIFI6E",
+   "narx": "375 $",
+   "narx_son": null,
+   "tavsif": "Gigabyte B860 Eagle WIFI6E plata va Intel Core Ultra 7 265F protsessor.",
+   "turkum": "Komplektlovchi",
+   "rasm": "img/33429.jpg"
+  }
+ ]
+}
