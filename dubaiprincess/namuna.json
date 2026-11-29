@@ -1,0 +1,45 @@
+{
+ "dokon": "DUBAI_PRINCESS",
+ "kanal": "dubai_liboslari",
+ "ava": "img/ava.jpg",
+ "accent": "#A9A218",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "28503",
+   "nom": "Bordo baxmal kostyum",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Razmerlar: 38, 40, 42, 44. Narxi 100$.",
+   "turkum": null,
+   "rasm": "img/28503.jpg"
+  },
+  {
+   "id": "28502",
+   "nom": "Jigarrang baxmal kostyum",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Razmerlar: 38, 40, 42, 44. Narxi 100$.",
+   "turkum": null,
+   "rasm": "img/28502.jpg"
+  },
+  {
+   "id": "28505",
+   "nom": "Kulrang baxmal kostyum",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Razmerlar: 38, 40, 42, 44. Narxi 100$.",
+   "turkum": null,
+   "rasm": "img/28505.jpg"
+  },
+  {
+   "id": "28500",
+   "nom": "Jigarrang kurtka va shim",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Razmerlar: 40, 42, 44. Narxi 100$.",
+   "turkum": null,
+   "rasm": "img/28500.jpg"
+  }
+ ]
+}
