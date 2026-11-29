@@ -1,0 +1,45 @@
+{
+ "dokon": "Shop by Sagdi💖",
+ "kanal": "shopbysagdi",
+ "ava": "img/ava.jpg",
+ "accent": "#8D3363",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "4951",
+   "nom": "Qizlar uchun nafis to'plam",
+   "narx": "420 000 so'm",
+   "narx_son": 420000,
+   "tavsif": "2 yoshdan 5 yoshgacha bolalar uchun to'plam.",
+   "turkum": "Bolalar kiyimi",
+   "rasm": "img/4951.jpg"
+  },
+  {
+   "id": "4945",
+   "nom": "Kurtka",
+   "narx": "380 000 so'm",
+   "narx_son": 380000,
+   "tavsif": "Hozirgi havoga mos kurtka, 1 yoshdan 3 yoshgacha.",
+   "turkum": "Kurtka",
+   "rasm": "img/4945.jpg"
+  },
+  {
+   "id": "4943",
+   "nom": "Palto",
+   "narx": "450 000 so'm",
+   "narx_son": 450000,
+   "tavsif": "Palto, narxi 450.000 so'm.",
+   "turkum": "Palto",
+   "rasm": "img/4943.jpg"
+  },
+  {
+   "id": "4916",
+   "nom": "Bolalar qishki to'plami",
+   "narx": "280 000 so'm",
+   "narx_son": 280000,
+   "tavsif": "1-2-3-4 yoshli bolalar uchun, narxi 280 ming so'm.",
+   "turkum": "Aksessuar",
+   "rasm": "img/4916.jpg"
+  }
+ ]
+}
