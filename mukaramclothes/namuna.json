@@ -1,0 +1,63 @@
+{
+ "dokon": "Mukaram.clothes",
+ "kanal": "mukaram_clothes",
+ "ava": "img/ava.jpg",
+ "accent": "#A87918",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "17029",
+   "nom": "Journey Eau de Parfum 50 ml — Mary Kay",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Shu atirni opam ishlatkanla, rossa stoykiy.",
+   "turkum": "Atir",
+   "rasm": "img/17029.jpg"
+  },
+  {
+   "id": "17008",
+   "nom": "Bambuk material kostyum",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Zakaz berishila mumkun, razmer standart, material bambuk.",
+   "turkum": "Kiyim",
+   "rasm": "img/17008.jpg"
+  },
+  {
+   "id": "16983",
+   "nom": "Ichi naches kapyushonli kostyum",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Ichi naches, sovu tushsa udobniy narsa.",
+   "turkum": "Kiyim",
+   "rasm": "img/16983.jpg"
+  },
+  {
+   "id": "16976",
+   "nom": "Dior pastel to'plami",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Shunisi yoqti.",
+   "turkum": "Uy tekstili",
+   "rasm": "img/16976.jpg"
+  },
+  {
+   "id": "16974",
+   "nom": "Chlorofresh Liquid Chlorophyll",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Organizmga detox ekan, bu profilda zo'r kachestvoda postellayam bor.",
+   "turkum": "Salomatlik",
+   "rasm": "img/16974.jpg"
+  },
+  {
+   "id": "16961",
+   "nom": "Ko'k baxmal kostyum",
+   "narx": "150 000 so'm",
+   "narx_son": 150000,
+   "tavsif": "Narxi 150.000, buyurtma uchun @mukaram_1.",
+   "turkum": "Kiyim",
+   "rasm": "img/16961.jpg"
+  }
+ ]
+}
