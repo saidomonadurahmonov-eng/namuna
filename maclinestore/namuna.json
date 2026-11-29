@@ -1,0 +1,63 @@
+{
+ "dokon": "MacLine Store",
+ "kanal": "macline_a26",
+ "ava": "img/ava.jpg",
+ "accent": "#2516A0",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "2372",
+   "nom": "iPhone 16 Pro 128GB",
+   "narx": "830$",
+   "narx_son": null,
+   "tavsif": "KH/A, batareya 89%, qutisi bilan; Uzum va Hamroh nasiya orqali rasmiylashtiriladi.",
+   "turkum": null,
+   "rasm": "img/2372.jpg"
+  },
+  {
+   "id": "2359",
+   "nom": "iPhone 12 Pro Max 128GB",
+   "narx": "389$",
+   "narx_son": null,
+   "tavsif": "KH/A, 128 GB xotira; Uzum va Hamroh nasiya orqali 12 viloyatga rasmiylashtiriladi.",
+   "turkum": null,
+   "rasm": "img/2359.jpg"
+  },
+  {
+   "id": "2369",
+   "nom": "Samsung Flip 6 12/256GB",
+   "narx": "430$",
+   "narx_son": null,
+   "tavsif": "KH/A, 12/256 GB xotira, batareya 100%, 1906.",
+   "turkum": null,
+   "rasm": "img/2369.jpg"
+  },
+  {
+   "id": "2365",
+   "nom": "Samsung S25 Ultra 12/256GB",
+   "narx": "810$",
+   "narx_son": null,
+   "tavsif": "KH/A, 12/256 GB xotira, qutisi bilan.",
+   "turkum": null,
+   "rasm": "img/2365.jpg"
+  },
+  {
+   "id": "2366",
+   "nom": "Samsung S24 Ultra 12/512GB",
+   "narx": "549$",
+   "narx_son": null,
+   "tavsif": "KH/A, 12/512 GB xotira.",
+   "turkum": null,
+   "rasm": "img/2366.jpg"
+  },
+  {
+   "id": "2368",
+   "nom": "iPhone 15 Pro 256GB",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "KH/A, batareya 85%; Uzum va Hamroh nasiya orqali 12 viloyatga rasmiylashtiriladi.",
+   "turkum": null,
+   "rasm": "img/2368.jpg"
+  }
+ ]
+}
