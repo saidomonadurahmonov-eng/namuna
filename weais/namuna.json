@@ -1,0 +1,63 @@
+{
+ "dokon": "Weais – online shop!",
+ "kanal": "weais_uz",
+ "ava": "img/ava.jpg",
+ "accent": "#1890A9",
+ "kiril": true,
+ "mahsulotlar": [
+  {
+   "id": "15669",
+   "nom": "Куртка",
+   "narx": "199 000 so'm",
+   "narx_son": 199000,
+   "tavsif": "Чёрная куртка, размеры 2XL и 4XL, в наличии.",
+   "turkum": "Одежда",
+   "rasm": "img/15669.jpg"
+  },
+  {
+   "id": "15654",
+   "nom": "Сумка",
+   "narx": "89 000 so'm",
+   "narx_son": 89000,
+   "tavsif": "Сумка стандартного размера, в наличии.",
+   "turkum": "Аксессуары",
+   "rasm": "img/15654.jpg"
+  },
+  {
+   "id": "15647",
+   "nom": "Кроссовки Пума",
+   "narx": "180 000 so'm",
+   "narx_son": 180000,
+   "tavsif": "Кроссовки Puma, размер 42, в наличии.",
+   "turkum": "Обувь",
+   "rasm": "img/15647.jpg"
+  },
+  {
+   "id": "15524",
+   "nom": "Чехол прозрачный iPhone 16 Pro Max",
+   "narx": "45 000 so'm",
+   "narx_son": 45000,
+   "tavsif": "Прозрачный чехол для iPhone 16 Pro Max, в наличии.",
+   "turkum": "Аксессуары",
+   "rasm": "img/15524.jpg"
+  },
+  {
+   "id": "15495",
+   "nom": "Каблуки Zara",
+   "narx": "249 000 so'm",
+   "narx_son": 249000,
+   "tavsif": "Каблуки Zara, размер 36, в наличии.",
+   "turkum": "Обувь",
+   "rasm": "img/15495.jpg"
+  },
+  {
+   "id": "15488",
+   "nom": "Брюки",
+   "narx": "359 000 so'm",
+   "narx_son": 359000,
+   "tavsif": "Брюки размера XL, цена со скидкой 359.000 вместо 399.000.",
+   "turkum": "Одежда",
+   "rasm": "img/15488.jpg"
+  }
+ ]
+}
