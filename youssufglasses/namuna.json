@@ -1,0 +1,63 @@
+{
+ "dokon": "youssufglasses",
+ "kanal": "youssufglasses_uz",
+ "ava": "img/ava.jpg",
+ "accent": "#0E8388",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "491",
+   "nom": "Qora ko'zoynak ramkasi",
+   "narx": "75 000 so'm",
+   "narx_son": 75000,
+   "tavsif": "Eski narx 200.000, hozir 75.000 so'm.",
+   "turkum": null,
+   "rasm": "img/491.jpg"
+  },
+  {
+   "id": "506",
+   "nom": "Yangi kolleksiya ko'zoynagi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Yangi kolleksiya ko'zoynaklari.",
+   "turkum": null,
+   "rasm": "img/506.jpg"
+  },
+  {
+   "id": "468",
+   "nom": "Quyosh ko'zoynagi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Факатгина Чилонзордаа!!!",
+   "turkum": null,
+   "rasm": "img/468.jpg"
+  },
+  {
+   "id": "457",
+   "nom": "Ayollar ko'zoynagi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Кизлааааа зор модель кеган, сони каам.",
+   "turkum": null,
+   "rasm": "img/457.jpg"
+  },
+  {
+   "id": "455",
+   "nom": "Qora ramkali ko'zoynak",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Келди оволилааа.",
+   "turkum": null,
+   "rasm": "img/455.jpg"
+  },
+  {
+   "id": "471",
+   "nom": "Ray-Ban ko'zoynak komplekti",
+   "narx": "79 000 so'm",
+   "narx_son": 79000,
+   "tavsif": "79.000 комплект, Чилонзодааа!!!",
+   "turkum": null,
+   "rasm": "img/471.jpg"
+  }
+ ]
+}
