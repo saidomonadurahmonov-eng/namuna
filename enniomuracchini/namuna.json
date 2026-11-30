@@ -1,0 +1,63 @@
+{
+ "dokon": "𝐄𝐧𝐧𝐢𝐨 𝐌𝐮𝐫𝐚𝐜𝐜𝐡𝐢𝐧𝐢",
+ "kanal": "enniomuracchini",
+ "ava": "img/ava.jpg",
+ "accent": "#0C4523",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "1511",
+   "nom": "Mo'ynali yoqali zamsha kurtka",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "2026/2027 kuz-qish kolleksiyasidan premium erkaklar kurtkasi.",
+   "turkum": "Kurtka",
+   "rasm": "img/1511.jpg"
+  },
+  {
+   "id": "1504",
+   "nom": "Och rangli erkaklar kurtkasi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Kuz-qish kolleksiyasidagi nafis bichimli premium erkaklar kiyimi.",
+   "turkum": "Kurtka",
+   "rasm": "img/1504.jpg"
+  },
+  {
+   "id": "1505",
+   "nom": "Klassik erkaklar shimlari",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Kuz-qish kolleksiyasidagi mukammal bichimli premium erkaklar shimlari.",
+   "turkum": "Shim",
+   "rasm": "img/1505.jpg"
+  },
+  {
+   "id": "1510",
+   "nom": "Erkaklar trikotaj futbolkasi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Turli ranglardagi premium erkaklar kiyimi, kuz-qish kolleksiyasi.",
+   "turkum": "Futbolka",
+   "rasm": "img/1510.jpg"
+  },
+  {
+   "id": "1503",
+   "nom": "Erkaklar trikotaj polosi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Kuz-qish kolleksiyasidagi qulay va nafis premium erkaklar kiyimi.",
+   "turkum": "Polo",
+   "rasm": "img/1503.jpg"
+  },
+  {
+   "id": "1509",
+   "nom": "Mo'ynali yoqali jun kurtka",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Kuz-qish kolleksiyasidan premium erkaklar kiyimi, nafis va qulay.",
+   "turkum": "Kurtka",
+   "rasm": "img/1509.jpg"
+  }
+ ]
+}
