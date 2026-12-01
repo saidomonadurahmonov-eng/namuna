@@ -1,0 +1,54 @@
+{
+ "dokon": "Veloxizmat.uz",
+ "kanal": "veloxizmatuz",
+ "ava": "img/ava.jpg",
+ "accent": "#A94D18",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "1809",
+   "nom": "Bolalar velosipedi 12 o'lcham",
+   "narx": "490 000 so'm",
+   "narx_son": 490000,
+   "tavsif": "3-5 yoshdagi bolalar uchun mo'ljallangan 12 o'lchamdagi velosiped.",
+   "turkum": null,
+   "rasm": "img/1809.jpg"
+  },
+  {
+   "id": "1807",
+   "nom": "Velosiped 26 o'lcham",
+   "narx": "1 090 000 so'm",
+   "narx_son": 1090000,
+   "tavsif": "Ramazon chegirmasi: 26 o'lchamdagi velosipedlar endi 1 090 000 so'mdan.",
+   "turkum": null,
+   "rasm": "img/1807.jpg"
+  },
+  {
+   "id": "1823",
+   "nom": "Tog' velosipedi Bonvi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "7 yoshdan 70 yoshgacha barcha uchun yangi velosipedlar.",
+   "turkum": null,
+   "rasm": "img/1823.jpg"
+  },
+  {
+   "id": "1816",
+   "nom": "Monteria velosipedi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Premium qulaylik va o'zgacha dizaynga ega maxsus velosipedlar.",
+   "turkum": null,
+   "rasm": "img/1816.jpg"
+  },
+  {
+   "id": "1811",
+   "nom": "Trendoz tog' velosipedi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Ramazon hayiti munosabati bilan velosipedlarga 3 kunlik chegirmalar.",
+   "turkum": null,
+   "rasm": "img/1811.jpg"
+  }
+ ]
+}
