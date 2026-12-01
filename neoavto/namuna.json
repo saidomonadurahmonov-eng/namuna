@@ -1,0 +1,63 @@
+{
+ "dokon": "Neo_avto",
+ "kanal": "Farhadskiy_aksessuar",
+ "ava": "img/ava.jpg",
+ "accent": "#245788",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "750",
+   "nom": "Cobalt Malibu bar",
+   "narx": "200 000 so'm",
+   "narx_son": 200000,
+   "tavsif": "Cobalt Malibu bar: kottasi 200.000 so'm, kichkinasi 100.000 so'm.",
+   "turkum": "Avto aksessuar",
+   "rasm": "img/750.jpg"
+  },
+  {
+   "id": "744",
+   "nom": "Pult Bos Mini",
+   "narx": "290 000 so'm",
+   "narx_son": 290000,
+   "tavsif": "Zavat qiladi, Start Stop bor, dastur orqali boshqariladi.",
+   "turkum": "Signalizatsiya",
+   "rasm": "img/744.jpg"
+  },
+  {
+   "id": "742",
+   "nom": "Rul chehol (Sport)",
+   "narx": "120 000 so'm",
+   "narx_son": 120000,
+   "tavsif": "Sport uslubidagi rul chehol.",
+   "turkum": "Avto aksessuar",
+   "rasm": "img/742.jpg"
+  },
+  {
+   "id": "741",
+   "nom": "Kojali Bagaj Polik",
+   "narx": "150 000 so'm",
+   "narx_son": 150000,
+   "tavsif": "Kojali bagaj polik.",
+   "turkum": "Avto aksessuar",
+   "rasm": "img/741.jpg"
+  },
+  {
+   "id": "757",
+   "nom": "Getsun 500ml",
+   "narx": "30 000 so'm",
+   "narx_son": 30000,
+   "tavsif": "Getsun 500ml 30.000 so'm, 840ml 45.000 so'm.",
+   "turkum": "Avto kimyo",
+   "rasm": "img/757.jpg"
+  },
+  {
+   "id": "758",
+   "nom": "Powerbank",
+   "narx": "350 000 so'm",
+   "narx_son": 350000,
+   "tavsif": "Powerbank, Farhod zapchast bozor, Scopus Mall 76-do'kon.",
+   "turkum": "Elektronika",
+   "rasm": "img/758.jpg"
+  }
+ ]
+}
