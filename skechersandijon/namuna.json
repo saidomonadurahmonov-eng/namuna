@@ -1,0 +1,63 @@
+{
+ "dokon": "SKECHERS_ANDIJON",
+ "kanal": "skechers_andijon",
+ "ava": "img/ava.jpg",
+ "accent": "#092245",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "7536",
+   "nom": "Skechers Woman qishki botinka",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Suv o'tkazmaydigan zamsh ustki qism, mo'ynali yoqa va Air-Cooled Memory Foam.",
+   "turkum": null,
+   "rasm": "img/7536.jpg"
+  },
+  {
+   "id": "7530",
+   "nom": "Skechers Woman Slip-ins Waterproof",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Suv o'tkazmaydigan, qo'l ishlatmasdan kiyiladigan Glide-Step va Slip-ins dizayni.",
+   "turkum": null,
+   "rasm": "img/7530.jpg"
+  },
+  {
+   "id": "7533",
+   "nom": "Skechers perforatsiyali krossovka",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Perforatsiyali yumshoq ustki qism, kundalik kiyish uchun sport uslubida.",
+   "turkum": null,
+   "rasm": "img/7533.jpg"
+  },
+  {
+   "id": "7511",
+   "nom": "Skechers Goodyear krossovka",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Nafas oluvchi ustki qism va Goodyear tagcharm yaxshi ilashish beradi.",
+   "turkum": null,
+   "rasm": "img/7511.jpg"
+  },
+  {
+   "id": "7508",
+   "nom": "Skechers Arch Fit mo'ynali",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Ichki tomoni yumshoq mo'yna, Arch Fit va Cozy Fit qulayligi.",
+   "turkum": null,
+   "rasm": "img/7508.jpg"
+  },
+  {
+   "id": "7539",
+   "nom": "Skechers Woman Memory Foam",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Suvni qaytaruvchi ustki qism, Memory Foam ichki taglik va rezina tagcharm.",
+   "turkum": null,
+   "rasm": "img/7539.jpg"
+  }
+ ]
+}
