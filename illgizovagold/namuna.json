@@ -1,0 +1,54 @@
+{
+ "dokon": "Illgizova_gold",
+ "kanal": "simaygold_malika",
+ "ava": "img/ava.jpg",
+ "accent": "#7D5B11",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "63943",
+   "nom": "Satuar, bracelet, earrings, ring",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "In stock 18K: Satuar 19,60gr, Bracelet 15,10gr, Earrings 9,70gr, Ring 6,99gr",
+   "turkum": null,
+   "rasm": "img/63943.jpg"
+  },
+  {
+   "id": "63919",
+   "nom": "Цепочка и браслет",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Цепочка 4.80 гр, 45 см, браслет 2.00 гр",
+   "turkum": null,
+   "rasm": "img/63919.jpg"
+  },
+  {
+   "id": "63859",
+   "nom": "Детские серёжки",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Детские серёжки, вес 1.72 гр",
+   "turkum": null,
+   "rasm": "img/63859.jpg"
+  },
+  {
+   "id": "63934",
+   "nom": "New bracelets",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "New: 4.42 gr va 2.85 gr",
+   "turkum": null,
+   "rasm": "img/63934.jpg"
+  },
+  {
+   "id": "63939",
+   "nom": "Marco Giovanni",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Marco Giovanni ✨🇮🇹",
+   "turkum": null,
+   "rasm": "img/63939.jpg"
+  }
+ ]
+}
