@@ -1,0 +1,63 @@
+{
+ "dokon": "SULTAN_PARFUMS",
+ "kanal": "sultan_parfums",
+ "ava": "img/ava.jpg",
+ "accent": "#946D15",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "5170",
+   "nom": "MEMO Cap Camarat",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "MEMO Cap Camarat, Fransiyada ishlab chiqarilgan original atir.",
+   "turkum": null,
+   "rasm": "img/5170.jpg"
+  },
+  {
+   "id": "5169",
+   "nom": "Jo Malone Blackberry & Bay",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Jo Malone Blackberry & Bay, Angliyada ishlab chiqarilgan original odekolon.",
+   "turkum": null,
+   "rasm": "img/5169.jpg"
+  },
+  {
+   "id": "5154",
+   "nom": "Carolina Herrera Cedar Chic",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Carolina Herrera Cedar Chic, Ispaniyada ishlab chiqarilgan original atir.",
+   "turkum": null,
+   "rasm": "img/5154.jpg"
+  },
+  {
+   "id": "5132",
+   "nom": "Tom Ford Tobacco Chocolat",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Tom Ford Tobacco Chocolat, AQShda ishlab chiqarilgan original atir.",
+   "turkum": null,
+   "rasm": "img/5132.jpg"
+  },
+  {
+   "id": "5131",
+   "nom": "Fragrance Du Bois",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Fragrance Du Bois, Fransiyada ishlab chiqarilgan original atir.",
+   "turkum": null,
+   "rasm": "img/5131.jpg"
+  },
+  {
+   "id": "5155",
+   "nom": "Moschino Toy-2 Yummy & Gummy",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Moschino Toy-2 Yummy & Gummy, Italiyada ishlab chiqarilgan original atir.",
+   "turkum": null,
+   "rasm": "img/5155.jpg"
+  }
+ ]
+}
