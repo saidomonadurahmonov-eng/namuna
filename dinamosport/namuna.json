@@ -1,0 +1,36 @@
+{
+ "dokon": "DINAMO sport market",
+ "kanal": "dinamouzbekistan",
+ "ava": "img/ava.jpg",
+ "accent": "#103A3C",
+ "kiril": true,
+ "mahsulotlar": [
+  {
+   "id": "811",
+   "nom": "Трессы спортивные NK2024",
+   "narx": "650 000 so'm",
+   "narx_son": 650000,
+   "tavsif": "Модель NK2024, размер М-2XL, производство Китай, доставка есть.",
+   "turkum": null,
+   "rasm": "img/811.jpg"
+  },
+  {
+   "id": "824",
+   "nom": "Трессы спортивные UA98",
+   "narx": "390 000 so'm",
+   "narx_son": 390000,
+   "tavsif": "Модель UA98, размер М-2XL, производство Китай, доставка есть.",
+   "turkum": null,
+   "rasm": "img/824.jpg"
+  },
+  {
+   "id": "812",
+   "nom": "Трессы спортивные UA98 (белая футболка)",
+   "narx": "390 000 so'm",
+   "narx_son": 390000,
+   "tavsif": "Модель UA98, размер М-2XL, производство Китай, доставка есть.",
+   "turkum": null,
+   "rasm": "img/812.jpg"
+  }
+ ]
+}
