@@ -1,0 +1,63 @@
+{
+ "dokon": "Silicon_Mold_uz",
+ "kanal": "silicon_mold_uz",
+ "ava": "img/ava.jpg",
+ "accent": "#46290A",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "7176",
+   "nom": "Frikadelka, teftel kolip",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Frikadelka, teftel kolip, nalichida bor, 5 gr chiqadi",
+   "turkum": null,
+   "rasm": "img/7176.jpg"
+  },
+  {
+   "id": "7162",
+   "nom": "Golubika kolip",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Golubika kolip, nalichida bor",
+   "turkum": null,
+   "rasm": "img/7162.jpg"
+  },
+  {
+   "id": "7146",
+   "nom": "Kashtan kolip",
+   "narx": "80 mingdan",
+   "narx_son": 80000,
+   "tavsif": "Kashtan kolip, nalichida bor",
+   "turkum": null,
+   "rasm": "img/7146.jpg"
+  },
+  {
+   "id": "7143",
+   "nom": "Kofe kolip",
+   "narx": "90 ming",
+   "narx_son": 90000,
+   "tavsif": "Novinka, kofe kolip",
+   "turkum": null,
+   "rasm": "img/7143.jpg"
+  },
+  {
+   "id": "7139",
+   "nom": "Yongok kolip",
+   "narx": "90 ming",
+   "narx_son": 90000,
+   "tavsif": "Yongok kolip, zakazga",
+   "turkum": null,
+   "rasm": "img/7139.jpg"
+  },
+  {
+   "id": "7130",
+   "nom": "Fistashka kolip",
+   "narx": "90 ming",
+   "narx_son": 90000,
+   "tavsif": "Novinka, fistashka kolip, zakazga",
+   "turkum": null,
+   "rasm": "img/7130.jpg"
+  }
+ ]
+}
