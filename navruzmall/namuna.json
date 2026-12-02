@@ -1,0 +1,45 @@
+{
+ "dokon": "Navruz_Mall",
+ "kanal": "navruz_mall",
+ "ava": "img/ava.jpg",
+ "accent": "#4F0B0C",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "2146",
+   "nom": "Pepperoni pitsa 20 sm",
+   "narx": "25 000 so'm",
+   "narx_son": 25000,
+   "tavsif": "20 sm pepperoni atigi 25 000 so‘mga!",
+   "turkum": "Fast-food",
+   "rasm": "img/2146.jpg"
+  },
+  {
+   "id": "2129",
+   "nom": "Go Sport futbolkalar",
+   "narx": "99 000 so'm",
+   "narx_son": 99000,
+   "tavsif": "Sport uslubini yangilash uchun ayni vaqt!",
+   "turkum": "Sport",
+   "rasm": "img/2129.jpg"
+  },
+  {
+   "id": "2240",
+   "nom": "Wedドリンク muzqaymoq va ichimlik",
+   "narx": "20 000 so'm",
+   "narx_son": 20000,
+   "tavsif": "Sevimli muzqaymoqlar, salqin ichimliklar, xushbo‘y qahvalar va mazali kokteyllar — barchasi bir joyda!",
+   "turkum": "Fast-food",
+   "rasm": "img/2240.jpg"
+  },
+  {
+   "id": "2232",
+   "nom": "PAPA JUMA 35 sm pitsa",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Faqat 27, 28 va 29-noyabr kunlari barcha katta, 35 sm pitsalarga 30% chegirma!",
+   "turkum": "Fast-food",
+   "rasm": "img/2232.jpg"
+  }
+ ]
+}
