@@ -1,0 +1,63 @@
+{
+ "dokon": "skin.care.uz",
+ "kanal": "skin_care_uz",
+ "ava": "img/ava.jpg",
+ "accent": "#A02158",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "18440",
+   "nom": "Babor Gel & Tonic Cleanser 2 in 1",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Yog‘li va muammoli teri uchun gel-tonik, porlarni tozalaydi va terini namlaydi.",
+   "turkum": "Yuz tozalash",
+   "rasm": "img/18440.jpg"
+  },
+  {
+   "id": "18437",
+   "nom": "Comfort Zone Active Pureness Mask",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Yashil va oq gilli maska terini chuqur tozalaydi, matlashtiradi va poralarni toraytiradi.",
+   "turkum": "Niqob",
+   "rasm": "img/18437.jpg"
+  },
+  {
+   "id": "18443",
+   "nom": "Charismo DEKOHAIR 120 ml",
+   "narx": "1 755 000 so'm",
+   "narx_son": 1755000,
+   "tavsif": "Soch to‘kilishiga qarshi DEKOHAIR 120 ml yana sotuvda, butun O‘zbekiston bo‘ylab yetkazib beriladi.",
+   "turkum": "Soch parvarishi",
+   "rasm": "img/18443.jpg"
+  },
+  {
+   "id": "18427",
+   "nom": "pHformula P.O.S.T. Recovery Gel",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Kosmetologik muolajalardan keyin terini tinchlantiradi, qizarishni kamaytiradi va tiklaydi.",
+   "turkum": "Gel",
+   "rasm": "img/18427.jpg"
+  },
+  {
+   "id": "18445",
+   "nom": "Endocare Renewal Retinol Intensive Serum",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Retinoidli intensiv zardob terini yangilaydi, ajinlar va notekis teri rangiga qarshi kurashadi.",
+   "turkum": "Zardob",
+   "rasm": "img/18445.jpg"
+  },
+  {
+   "id": "18423",
+   "nom": "PSA Liquid Clarity Booster",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "2% BHA va bakuchiolli booster terini yoritadi, tinchlantiradi va husnbuzarlarni yo‘qotadi.",
+   "turkum": "Booster",
+   "rasm": "img/18423.jpg"
+  }
+ ]
+}
