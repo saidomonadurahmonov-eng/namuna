@@ -1,0 +1,63 @@
+{
+ "dokon": "Senorita Home",
+ "kanal": "senoritahomeuz",
+ "ava": "img/ava.jpg",
+ "accent": "#18A9A4",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "6214",
+   "nom": "Pearl sервиз 34 predmet, anor naqshli",
+   "narx": "1 470 000 so'm",
+   "narx_son": 1470000,
+   "tavsif": "Pearl brendining 6 kishilik 34 predmetli anor naqshli chinni servizi.",
+   "turkum": "Servis",
+   "rasm": "img/6214.jpg"
+  },
+  {
+   "id": "6230",
+   "nom": "Pearl servizi 34 predmet, limon naqshli",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Pearl brendining 6 kishilik 34 predmetli suyakli chinni stol servizi.",
+   "turkum": "Servis",
+   "rasm": "img/6230.jpg"
+  },
+  {
+   "id": "6245",
+   "nom": "Swanlord axlat qutisi 40 L",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Zamonaviy dizaynli 40 litrlik Swanlord axlat qutisi.",
+   "turkum": "Axlat qutisi",
+   "rasm": "img/6245.jpg"
+  },
+  {
+   "id": "6242",
+   "nom": "Ozdilek pastel nabori",
+   "narx": "399 000 so'm",
+   "narx_son": 399000,
+   "tavsif": "Yuqori sifatli matodan tikilgan Ozdilek pastel naborlari, turli rang va dizaynda.",
+   "turkum": "Yotoq to'plami",
+   "rasm": "img/6242.jpg"
+  },
+  {
+   "id": "6228",
+   "nom": "Millefiori diffuzorlari va spreylari",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Millefiori'ning mashhur xushbo'y diffuzorlari, to'ldirgichlari va spreylari.",
+   "turkum": "Xushbo'y",
+   "rasm": "img/6228.jpg"
+  },
+  {
+   "id": "6237",
+   "nom": "Karaca, Schafer yotoq choyshablari",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Karaca, Schafer, Passioni va Gelin Home yotoq choyshablari, to'y uchun 8, 9, 11 qismli setlar.",
+   "turkum": "Yotoq to'plami",
+   "rasm": "img/6237.jpg"
+  }
+ ]
+}
