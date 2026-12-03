@@ -1,0 +1,63 @@
+{
+ "dokon": "Golden Books",
+ "kanal": "goldenbooks_uz",
+ "ava": "img/ava.jpg",
+ "accent": "#A98C18",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "7807",
+   "nom": "Ichindagi ichindadur — Jaloliddin Rumiy",
+   "narx": "35 000 so'm",
+   "narx_son": 35000,
+   "tavsif": "Rumiyning majlislardagi o'tli fikrlaridan tuzilgan risola, 320 bet, yumshoq muqova.",
+   "turkum": "Falsafa",
+   "rasm": "img/7807.jpg"
+  },
+  {
+   "id": "7804",
+   "nom": "Media savodxon bolajon — A. Rizayev",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Bolalarga internet xavflarini va yolg'on ma'lumotni ajratishni o'rgatuvchi kitob.",
+   "turkum": "Bolalar kitobi",
+   "rasm": "img/7804.jpg"
+  },
+  {
+   "id": "7777",
+   "nom": "Xavfli do'stlik — Mariya Korelli",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Nafs, kibr, vijdon va ezgulik bilan yovuzlik kurashi haqidagi mashhur roman.",
+   "turkum": "Roman",
+   "rasm": "img/7777.jpg"
+  },
+  {
+   "id": "7763",
+   "nom": "Azizim — Gi de Mopassan",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Jorj Dyuruaning jamiyat cho'qqisiga ko'tarilishi haqidagi roman, yangi muqovada.",
+   "turkum": "Roman",
+   "rasm": "img/7763.jpg"
+  },
+  {
+   "id": "7803",
+   "nom": "Men hechman",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Inson qalbidagi kibr, g'urur va nafs bilan ichki kurash haqidagi yaxlit roman.",
+   "turkum": "Roman",
+   "rasm": "img/7803.jpg"
+  },
+  {
+   "id": "7794",
+   "nom": "Qashqirlar makoni",
+   "narx": "40 000 so'm",
+   "narx_son": 40000,
+   "tavsif": "Kino va seriallardagi mashhur va ta'sirli iboralar dialoglar shaklida jamlangan kitob.",
+   "turkum": "Dialoglar",
+   "rasm": "img/7794.jpg"
+  }
+ ]
+}
