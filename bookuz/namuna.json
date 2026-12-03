@@ -1,0 +1,63 @@
+{
+ "dokon": "BOOK.UZ",
+ "kanal": "bookuzbekistan",
+ "ava": "img/ava.jpg",
+ "accent": "#1883A9",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "9332",
+   "nom": "Aql va hissiyot — Jeyn Ostin",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Elinor va Marianna opa-singillar hayoti orqali XIX asr ingliz jamiyatini yoritgan roman.",
+   "turkum": "Roman",
+   "rasm": "img/9332.jpg"
+  },
+  {
+   "id": "9393",
+   "nom": "Artur Konan Doyl kitoblari seriyasi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Şerlok Xolms haqidagi maşhur asarlar seriyasi \"Yoşlar matbuoti\" naşriyotida çiqadi.",
+   "turkum": "Detektiv",
+   "rasm": "img/9393.jpg"
+  },
+  {
+   "id": "9385",
+   "nom": "Tört fasl — Stiven King",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Inson umrining ruhiy özgarişlarini fasllar ketma-ketligida hikoya qiluvçi qissalar to'plami.",
+   "turkum": "Qissa",
+   "rasm": "img/9385.jpg"
+  },
+  {
+   "id": "9341",
+   "nom": "Shubha domidagi ong — Rob Brazerton",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Shubhalarning inson ongida shakllanishi va kundalik hayotga taʼsiri haqidagi kitob.",
+   "turkum": "Psixologiya",
+   "rasm": "img/9341.jpg"
+  },
+  {
+   "id": "9307",
+   "nom": "Inson tanasi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Bolalarga inson tanasi tuzilishi va ishlashini o'rgatuvchi bolalar ensiklopediyasi.",
+   "turkum": "Ensiklopediya",
+   "rasm": "img/9307.jpg"
+  },
+  {
+   "id": "9328",
+   "nom": "E'tiqod va muhabbat — Jeyn Ostin",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "XIX asr ingliz jamiyatini yorituvchi klassik, romantik, psixologik roman.",
+   "turkum": "Roman",
+   "rasm": "img/9328.jpg"
+  }
+ ]
+}
