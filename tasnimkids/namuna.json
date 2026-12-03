@@ -1,0 +1,63 @@
+{
+ "dokon": "\"Tasnim\" kids",
+ "kanal": "tasnim_kids",
+ "ava": "img/ava.jpg",
+ "accent": "#A98018",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "21900",
+   "nom": "I Can Be a Friend",
+   "narx": "65 000 so'm",
+   "narx_son": 65000,
+   "tavsif": "Hayvonlar orqali do'stlik odoblarini o'rgatadigan qalin kartonli bolalar kitobi.",
+   "turkum": "Kitob",
+   "rasm": "img/21900.jpg"
+  },
+  {
+   "id": "21899",
+   "nom": "Животные",
+   "narx": "55 000 so'm",
+   "narx_son": 55000,
+   "tavsif": "Okoshkalari bor, hayvonot olamini qiziqarli o'rgatadigan qo'llanma kitob.",
+   "turkum": "Kitob",
+   "rasm": "img/21899.jpg"
+  },
+  {
+   "id": "21898",
+   "nom": "Говорящая книжка",
+   "narx": "65 000 so'm",
+   "narx_son": 65000,
+   "tavsif": "Rus tilidagi so'zlarni o'rgatuvchi sensorli, batareykada ishlaydigan kitob.",
+   "turkum": "Kitob",
+   "rasm": "img/21898.jpg"
+  },
+  {
+   "id": "21868",
+   "nom": "Lego stol stul",
+   "narx": "155 000 so'm",
+   "narx_son": 155000,
+   "tavsif": "Sovg'a uchun ajoyib variant bo'lgan lego stol va stul to'plami.",
+   "turkum": "O'yinchoq",
+   "rasm": "img/21868.jpg"
+  },
+  {
+   "id": "21895",
+   "nom": "Exercise & Games",
+   "narx": "190 000 so'm",
+   "narx_son": 190000,
+   "tavsif": "Super skidkadagi harakatli o'yinlar to'plami.",
+   "turkum": "O'yinchoq",
+   "rasm": "img/21895.jpg"
+  },
+  {
+   "id": "21866",
+   "nom": "Mevali savat",
+   "narx": "145 000 so'm",
+   "narx_son": 145000,
+   "tavsif": "Mevali savat o'yinchoq to'plami.",
+   "turkum": "O'yinchoq",
+   "rasm": "img/21866.jpg"
+  }
+ ]
+}
