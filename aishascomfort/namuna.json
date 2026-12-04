@@ -1,0 +1,63 @@
+{
+ "dokon": "Aishas_Comfort",
+ "kanal": "Aishas_Comfort",
+ "ava": "img/ava.jpg",
+ "accent": "#A96318",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "2903",
+   "nom": "Yugurish yo'lagi T04",
+   "narx": "2 200 000 so'm",
+   "narx_son": 2200000,
+   "tavsif": "Yurak urishi monitorli, qatlanadigan yugurish yo'lagi, og'irligi 25 kg.",
+   "turkum": "Sport jihozi",
+   "rasm": "img/2903.jpg"
+  },
+  {
+   "id": "2901",
+   "nom": "Stol makiyaj + led ekran + kreslo",
+   "narx": "2 650 000 so'm",
+   "narx_son": 2650000,
+   "tavsif": "Led ekranli makiyaj stoli kreslo bilan, chiroqlari yonadi, stoli 100 sm, tumbasi 35 sm.",
+   "turkum": "Mebel",
+   "rasm": "img/2901.jpg"
+  },
+  {
+   "id": "2886",
+   "nom": "Kreslo",
+   "narx": "570 000 so'm",
+   "narx_son": 570000,
+   "tavsif": "Jigarrang, bejeviy va seriy ranglarda mavjud kreslo.",
+   "turkum": "Mebel",
+   "rasm": "img/2886.jpg"
+  },
+  {
+   "id": "2875",
+   "nom": "Jurnalniy stol (parta)",
+   "narx": "440 000 so'm",
+   "narx_son": 440000,
+   "tavsif": "Oq rangli jurnalniy stol, o'lchami 100*50*42 sm.",
+   "turkum": "Mebel",
+   "rasm": "img/2875.jpg"
+  },
+  {
+   "id": "2868",
+   "nom": "Stol parta",
+   "narx": "680 000 so'm",
+   "narx_son": 680000,
+   "tavsif": "Qora rangli stol parta, o'lchami 100*40*110 sm.",
+   "turkum": "Mebel",
+   "rasm": "img/2868.jpg"
+  },
+  {
+   "id": "2873",
+   "nom": "Hassa",
+   "narx": "235 000 so'm",
+   "narx_son": 235000,
+   "tavsif": "Hassa.",
+   "turkum": "Maishiy buyum",
+   "rasm": "img/2873.jpg"
+  }
+ ]
+}
