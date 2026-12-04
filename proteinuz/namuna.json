@@ -1,0 +1,63 @@
+{
+ "dokon": "Protein Uzbekistan",
+ "kanal": "Protein_bodybuilding",
+ "ava": "img/ava.jpg",
+ "accent": "#1973A8",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "1074",
+   "nom": "Whey Gold Standard Protein",
+   "narx": "1 090 000 so'm",
+   "narx_son": 1090000,
+   "tavsif": "Mushaklarning tezroq massa yig'ishiga hamda ideal mushak relyefini yaratishga yordam beradi.",
+   "turkum": "Protein",
+   "rasm": "img/1074.jpg"
+  },
+  {
+   "id": "1082",
+   "nom": "Rule One 100% Whey Protein Isolate 2,27kg",
+   "narx": "880 000 so'm",
+   "narx_son": 880000,
+   "tavsif": "Whey isolate protein mushaklarning tezroq massa yig'ishiga yordam beradi, ortiqcha vazn egalariga tavsiya etiladi.",
+   "turkum": "Protein",
+   "rasm": "img/1082.jpg"
+  },
+  {
+   "id": "1090",
+   "nom": "Special Mass Maxler",
+   "narx": "890 000 so'm",
+   "narx_son": 890000,
+   "tavsif": "Uglevod va oqsildan iborat sport ozuqasi, vazn olishni istaganlar uchun eng maqul.",
+   "turkum": "Gainer",
+   "rasm": "img/1090.jpg"
+  },
+  {
+   "id": "1086",
+   "nom": "Mutant BCAA (90 porsiya)",
+   "narx": "630 000 so'm",
+   "narx_son": 630000,
+   "tavsif": "BCAA mushaklarning o'sishi va tiklanishi uchun juda muhim ahamiyatga ega.",
+   "turkum": "Aminokislota",
+   "rasm": "img/1086.jpg"
+  },
+  {
+   "id": "1084",
+   "nom": "L Carnitine",
+   "narx": "250 000 so'm",
+   "narx_son": 250000,
+   "tavsif": "Yog' yoqotilishini tezlashtiradi va mashg'ulotdan so'ng mushaklar tiklanishiga yordam beradi.",
+   "turkum": "Yog' yoqotuvchi",
+   "rasm": "img/1084.jpg"
+  },
+  {
+   "id": "1068",
+   "nom": "Glucosamine Chondroitin MSM",
+   "narx": "280 000 so'm",
+   "narx_son": 280000,
+   "tavsif": "Bo'g'imlardagi og'riqni oldini oladi va ularning harakatchanligini yaxshilaydi.",
+   "turkum": "Bo'g'im uchun",
+   "rasm": "img/1068.jpg"
+  }
+ ]
+}
