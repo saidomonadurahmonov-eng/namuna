@@ -1,0 +1,63 @@
+{
+ "dokon": "All Pit Uz",
+ "kanal": "AllPituz",
+ "ava": "img/ava.jpg",
+ "accent": "#0E8388",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "4082",
+   "nom": "Xtend Whey Protein",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Xtend Whey Protein, 30 порция, ванил ва қулупнай таъмлари мавжуд.",
+   "turkum": "Protein",
+   "rasm": "img/4082.jpg"
+  },
+  {
+   "id": "4068",
+   "nom": "Optimum Nutrition Serious Mass",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Optimum Nutrition Serious Mass гейнери, шоколад-ёнғоқ ва қулупнай таъмлари мавжуд.",
+   "turkum": "Gainer",
+   "rasm": "img/4068.jpg"
+  },
+  {
+   "id": "4074",
+   "nom": "Mutant Whey",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Mutant Whey протеини: Hardcore Whey ва Hardcore Iso банкалари ҳамда пакетлари мавжуд.",
+   "turkum": "Protein",
+   "rasm": "img/4074.jpg"
+  },
+  {
+   "id": "4070",
+   "nom": "BSN Syntha-6",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "BSN Syntha-6 протеин матрицаси, Isolate ва Edge турлари мавжуд.",
+   "turkum": "Protein",
+   "rasm": "img/4070.jpg"
+  },
+  {
+   "id": "4071",
+   "nom": "Optimum Nutrition Gold Standard Whey",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Optimum Nutrition Gold Standard 100% Whey Protein ва Isolate банкалари.",
+   "turkum": "Protein",
+   "rasm": "img/4071.jpg"
+  },
+  {
+   "id": "4069",
+   "nom": "Ultimate Nutrition Creatine Monohydrate",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Ultimate Nutrition креатин, BCAA ва Xtreme Amino маҳсулотлари.",
+   "turkum": "Kreatin",
+   "rasm": "img/4069.jpg"
+  }
+ ]
+}
