@@ -1,0 +1,63 @@
+{
+ "dokon": "Special me🖤",
+ "kanal": "special_me_F",
+ "ava": "img/ava.jpg",
+ "accent": "#43230C",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "37842",
+   "nom": "Bordo ko'ylak",
+   "narx": "630 000 so'm",
+   "narx_son": 630000,
+   "tavsif": "New Collection: yangi kolleksiyadan bordo ko'ylak, filiallarda mavjud.",
+   "turkum": "Ko'ylak",
+   "rasm": "img/37842.jpg"
+  },
+  {
+   "id": "37821",
+   "nom": "Qora etik",
+   "narx": "1 150 000 so'm",
+   "narx_son": 1150000,
+   "tavsif": "New Collection: 36 dan 40 gacha razmerlar, filiallarda mavjud.",
+   "turkum": "Poyabzal",
+   "rasm": "img/37821.jpg"
+  },
+  {
+   "id": "37836",
+   "nom": "Kamarli pufak kurtka",
+   "narx": "920 000 so'm",
+   "narx_son": 920000,
+   "tavsif": "New Collection: yangi kolleksiyadan kamarli kurtka, filiallarda mavjud.",
+   "turkum": "Kurtka",
+   "rasm": "img/37836.jpg"
+  },
+  {
+   "id": "37840",
+   "nom": "Pidjak",
+   "narx": "630 000 so'm",
+   "narx_son": 630000,
+   "tavsif": "New Collection: yangi kolleksiyadan pidjak, filiallarda mavjud.",
+   "turkum": "Pidjak",
+   "rasm": "img/37840.jpg"
+  },
+  {
+   "id": "37839",
+   "nom": "Qora ko'ylak",
+   "narx": "650 000 so'm",
+   "narx_son": 650000,
+   "tavsif": "New Collection: yangi kolleksiyadan qora ko'ylak, filiallarda mavjud.",
+   "turkum": "Ko'ylak",
+   "rasm": "img/37839.jpg"
+  },
+  {
+   "id": "37834",
+   "nom": "Jigarrang kalta kurtka",
+   "narx": "490 000 so'm",
+   "narx_son": 490000,
+   "tavsif": "New Collection: yangi kolleksiyadan kalta kurtka, filiallarda mavjud.",
+   "turkum": "Kurtka",
+   "rasm": "img/37834.jpg"
+  }
+ ]
+}
