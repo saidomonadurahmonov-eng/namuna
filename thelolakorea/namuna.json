@@ -1,0 +1,63 @@
+{
+ "dokon": "Korea Kosmetika",
+ "kanal": "koreyakosmetikauz",
+ "ava": "img/ava.jpg",
+ "accent": "#A02421",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "4875",
+   "nom": "Dr.Jart+ va SKIN1004 yuz parvarishi to'plami",
+   "narx": "360 000 so'm",
+   "narx_son": 360000,
+   "tavsif": "Tozalovchi penka, namlantiruvchi krem va SPF 50 quyoshdan himoya kremi to'plami.",
+   "turkum": "Teri parvarishi",
+   "rasm": "img/4875.jpg"
+  },
+  {
+   "id": "4927",
+   "nom": "The First Geniture teri parvarishi to'plami",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Ampula, toner, emulsiya, essence va kremdan iborat premium anti-age to'plam.",
+   "turkum": "Teri parvarishi",
+   "rasm": "img/4927.jpg"
+  },
+  {
+   "id": "4926",
+   "nom": "PMR Repairing Cera-Capsule UV Protector SPF50+",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Tone-up effektli, UVA va UVB nurlaridan himoya qiluvchi va terini parvarish qiluvchi SPF krem.",
+   "turkum": "Quyoshdan himoya",
+   "rasm": "img/4926.jpg"
+  },
+  {
+   "id": "4925",
+   "nom": "The History of Whoo Cheongidan to'plami",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Toner, emulsiya, serum va ko'z kremidan iborat premium anti-age parvarish to'plami.",
+   "turkum": "Teri parvarishi",
+   "rasm": "img/4925.jpg"
+  },
+  {
+   "id": "4924",
+   "nom": "PMR Premium Skin Care Set",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Tozalash, namlantirish va himoya qilishning barcha bosqichlarini o'z ichiga olgan parvarish seti.",
+   "turkum": "Teri parvarishi",
+   "rasm": "img/4924.jpg"
+  },
+  {
+   "id": "4923",
+   "nom": "HERA Sensual Nude Gloss",
+   "narx": "370 000 so'm",
+   "narx_son": 370000,
+   "tavsif": "Yengil teksturali, yopishmaydigan, lablarni namlovchi premium nude gloss, 422 va 462 ranglarida.",
+   "turkum": "Makiyaj",
+   "rasm": "img/4923.jpg"
+  }
+ ]
+}
