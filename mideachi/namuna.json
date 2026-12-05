@@ -1,0 +1,63 @@
+{
+ "dokon": "Mideachi.uz",
+ "kanal": "mideachi",
+ "ava": "img/ava.jpg",
+ "accent": "#0E8388",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "1833",
+   "nom": "MIDEA MDRM521-22OM",
+   "narx": "500$",
+   "narx_son": null,
+   "tavsif": "No Frost va inverter kompressorli premium Midea muzlatgichi, aksiyada.",
+   "turkum": "Muzlatgich",
+   "rasm": "img/1833.jpg"
+  },
+  {
+   "id": "1841",
+   "nom": "MIDEA MDRB600MGF46",
+   "narx": "460$",
+   "narx_son": null,
+   "tavsif": "Midea muzlatgichi, faqat 1 dona qolgan.",
+   "turkum": "Muzlatgich",
+   "rasm": "img/1841.jpg"
+  },
+  {
+   "id": "1844",
+   "nom": "MIDEA H24 kolonnali konditsioner",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Alisa orqali boshqariladigan, Smart Home'ga ulanadigan oq matoviy kolonnali konditsioner.",
+   "turkum": "Konditsioner",
+   "rasm": "img/1844.jpg"
+  },
+  {
+   "id": "1852",
+   "nom": "MIDEA Alba Pro AI Eco Master",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "AI Eco Master va Prime Guard himoyali zamonaviy konditsioner, 7 000 dan 24 000 btu gacha.",
+   "turkum": "Konditsioner",
+   "rasm": "img/1852.jpg"
+  },
+  {
+   "id": "1851",
+   "nom": "MIDEA 424 L muzlatgich",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "424 L sig'imli, Smart Home'ga ulanadigan oilaviy Midea muzlatgichi.",
+   "turkum": "Muzlatgich",
+   "rasm": "img/1851.jpg"
+  },
+  {
+   "id": "1842",
+   "nom": "MIDEA ALBA EZ-1 12 000 btu",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Alba EZ-1 12 000 btu konditsioneri yana sotuvda.",
+   "turkum": "Konditsioner",
+   "rasm": "img/1842.jpg"
+  }
+ ]
+}
