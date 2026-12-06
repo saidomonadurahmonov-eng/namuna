@@ -1,0 +1,63 @@
+{
+ "dokon": "Misskamila_shop",
+ "kanal": "misskamila_shop_k",
+ "ava": "img/ava.jpg",
+ "accent": "#A91853",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "13567",
+   "nom": "Qora uzun charm etik",
+   "narx": "650 000 so'm",
+   "narx_son": 650000,
+   "tavsif": "Faqat dastavkaga, 36–40 o'lchamlar, eski narxi 850.000.",
+   "turkum": null,
+   "rasm": "img/13567.jpg"
+  },
+  {
+   "id": "13566",
+   "nom": "Qora steganli uzun etik",
+   "narx": "650 000 so'm",
+   "narx_son": 650000,
+   "tavsif": "Faqat dastavkaga, 37–40 o'lchamlar, eski narxi 850.000.",
+   "turkum": null,
+   "rasm": "img/13566.jpg"
+  },
+  {
+   "id": "13565",
+   "nom": "Jigarrang uzun charm etik",
+   "narx": "650 000 so'm",
+   "narx_son": 650000,
+   "tavsif": "Faqat dastavkaga, 36, 38, 39, 40 o'lchamlar, eski narxi 850.000.",
+   "turkum": null,
+   "rasm": "img/13565.jpg"
+  },
+  {
+   "id": "13550",
+   "nom": "Platformali qo'ng'ir tapochka-etik",
+   "narx": "449 000 so'm",
+   "narx_son": 449000,
+   "tavsif": "Faqat dastavkaga, chegirmali narx 449.000, eski narxi 550.000.",
+   "turkum": null,
+   "rasm": "img/13550.jpg"
+  },
+  {
+   "id": "13543",
+   "nom": "Zanjirli qora yarim etik",
+   "narx": "499 999 so'm",
+   "narx_son": 499999,
+   "tavsif": "Faqat dastavkaga, chegirmali narx 499.999, eski narxi 650.000.",
+   "turkum": null,
+   "rasm": "img/13543.jpg"
+  },
+  {
+   "id": "13537",
+   "nom": "Mo'ynali qo'ng'ir zamsha botinka",
+   "narx": "499 999 so'm",
+   "narx_son": 499999,
+   "tavsif": "Faqat dastavkaga, chegirmali narx 499.999, eski narxi 650.000.",
+   "turkum": null,
+   "rasm": "img/13537.jpg"
+  }
+ ]
+}
