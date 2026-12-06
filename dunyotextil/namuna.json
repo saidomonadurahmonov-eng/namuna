@@ -1,0 +1,63 @@
+{
+ "dokon": "DUNYO 🌎 TEXTILE",
+ "kanal": "dunyotextil",
+ "ava": "img/ava.jpg",
+ "accent": "#130B51",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "14298",
+   "nom": "Ayollar ko'jinli kostyumi",
+   "narx": "450 000 so'm",
+   "narx_son": 450000,
+   "tavsif": "Ayollar uchun ko'jinli kostyum — qulay fason, chiroyli ko'rinish va kundalik uslub.",
+   "turkum": "Kostyum",
+   "rasm": "img/14298.jpg"
+  },
+  {
+   "id": "14297",
+   "nom": "Ayollar jinsi kostyumchigi",
+   "narx": "270 000 so'm",
+   "narx_son": 270000,
+   "tavsif": "Jinsi matosidan tikilgan ayollar kostyumchigi — qulay va chiroyli tanlov.",
+   "turkum": "Kostyum",
+   "rasm": "img/14297.jpg"
+  },
+  {
+   "id": "14295",
+   "nom": "Ayollar qora ko'jinli kostyumi",
+   "narx": "570 000 so'm",
+   "narx_son": 570000,
+   "tavsif": "Ayollar uchun qora kojinli kostyum — sifatli va zamonaviy tanlov.",
+   "turkum": "Kostyum",
+   "rasm": "img/14295.jpg"
+  },
+  {
+   "id": "14291",
+   "nom": "Amerikanskiy tolstovka",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Turkiya mahsuloti amerikanskiy tolstovkalar mavsumi boshlandi.",
+   "turkum": "Tolstovka",
+   "rasm": "img/14291.jpg"
+  },
+  {
+   "id": "14286",
+   "nom": "Vilyur kostyum",
+   "narx": "180 000 so'm",
+   "narx_son": 180000,
+   "tavsif": "Yumshoq vilyur matosi, chiroyli fason va S–XL o'lchamlar.",
+   "turkum": "Kostyum",
+   "rasm": "img/14286.jpg"
+  },
+  {
+   "id": "14264",
+   "nom": "Turkiya mahsuloti ayollar kiyimi",
+   "narx": "550 000 so'm",
+   "narx_son": 550000,
+   "tavsif": "Qulay fason va chiroyli rang — kundalik obrazlar uchun ajoyib tanlov.",
+   "turkum": "Kiyim",
+   "rasm": "img/14264.jpg"
+  }
+ ]
+}
