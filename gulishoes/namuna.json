@@ -1,0 +1,63 @@
+{
+ "dokon": "GULI SHOPPING",
+ "kanal": "gulishoppingg",
+ "ava": "img/ava.jpg",
+ "accent": "#09462D",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "16904",
+   "nom": "Oq-qizil krossovka",
+   "narx": "579 000 so'm",
+   "narx_son": 579000,
+   "tavsif": "Oq va qizil rangli krossovka, 36-40 o'lchamlarda.",
+   "turkum": "Krossovka",
+   "rasm": "img/16904.jpg"
+  },
+  {
+   "id": "16900",
+   "nom": "Naqshli tufli, ingichka poshnali",
+   "narx": "479 000 so'm",
+   "narx_son": 479000,
+   "tavsif": "Etnik naqshli, ingichka poshnali tufli, 36-40 o'lchamlarda.",
+   "turkum": "Tufli",
+   "rasm": "img/16900.jpg"
+  },
+  {
+   "id": "16923",
+   "nom": "Zamshli yarim etik, ingichka poshnali",
+   "narx": "799 000 so'm",
+   "narx_son": 799000,
+   "tavsif": "Ingichka poshnali zamsh yarim etik, 36-40 o'lchamlarda.",
+   "turkum": "Etik",
+   "rasm": "img/16923.jpg"
+  },
+  {
+   "id": "16920",
+   "nom": "Burmali zamsh etik",
+   "narx": "799 000 so'm",
+   "narx_son": 799000,
+   "tavsif": "Jigarrang va qora burmali zamsh etik, 36-40 o'lchamlarda.",
+   "turkum": "Etik",
+   "rasm": "img/16920.jpg"
+  },
+  {
+   "id": "16894",
+   "nom": "Kovboy uslubidagi zamsh etik",
+   "narx": "699 000 so'm",
+   "narx_son": 699000,
+   "tavsif": "Past poshnali qora va jigarrang zamsh etik, 36-40 o'lchamlarda.",
+   "turkum": "Etik",
+   "rasm": "img/16894.jpg"
+  },
+  {
+   "id": "16910",
+   "nom": "Rezina etik, turli ranglarda",
+   "narx": "629 000 so'm",
+   "narx_son": 629000,
+   "tavsif": "Yomg'irga mo'ljallangan baland rezina etik, 36-40 o'lchamlarda.",
+   "turkum": "Etik",
+   "rasm": "img/16910.jpg"
+  }
+ ]
+}
