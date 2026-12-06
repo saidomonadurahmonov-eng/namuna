@@ -1,0 +1,63 @@
+{
+ "dokon": "🔶Rombik.uz",
+ "kanal": "rombikuz",
+ "ava": "img/ava.jpg",
+ "accent": "#A96A18",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "15244",
+   "nom": "Gapiruvchi mushuk (Talking Tom)",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Gaplarni kulgili ovozda takrorlaydigan, tegilganda reaksiya bildiradigan interaktiv o'yinchoq.",
+   "turkum": "O'yinchoq",
+   "rasm": "img/15244.jpg"
+  },
+  {
+   "id": "15247",
+   "nom": "Roll Ball sharikli piramida-gorka",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "1–3 yoshli kichkintoylar uchun rivojlantiruvchi sharikli piramida-gorka o'yinchog'i.",
+   "turkum": "O'yinchoq",
+   "rasm": "img/15247.jpg"
+  },
+  {
+   "id": "15177",
+   "nom": "Grafin va krujkalar nabori",
+   "narx": "60 000 so'm",
+   "narx_son": 60000,
+   "tavsif": "Oltinrang elementli 1 litrli grafin va 4 ta krujkadan iborat sovg'abop nabor.",
+   "turkum": "Idish-tovoq",
+   "rasm": "img/15177.jpg"
+  },
+  {
+   "id": "15243",
+   "nom": "Antistress cho'ziluvchan hayvonchalar",
+   "narx": "30 000 so'm",
+   "narx_son": 30000,
+   "tavsif": "Yumshoq va elastik rezinadan tayyorlangan, cho'ziladigan yorqin antistress o'yinchoqlar.",
+   "turkum": "O'yinchoq",
+   "rasm": "img/15243.jpg"
+  },
+  {
+   "id": "15202",
+   "nom": "Oshxona uchun qoshiq va sanchqilar",
+   "narx": "26 000 so'm",
+   "narx_son": 26000,
+   "tavsif": "Xitoyda ishlab chiqarilgan oshxona qoshiq va sanchqilari, 1 ta qadoqda 6 ta dona.",
+   "turkum": "Idish-tovoq",
+   "rasm": "img/15202.jpg"
+  },
+  {
+   "id": "15233",
+   "nom": "Xolodilnik uchun antizapax",
+   "narx": "20 000 so'm",
+   "narx_son": 20000,
+   "tavsif": "Xitoy mahsuloti, xolodilnikdagi noxush hidlarni yo'qotish uchun antizapax.",
+   "turkum": "Uy buyumlari",
+   "rasm": "img/15233.jpg"
+  }
+ ]
+}
