@@ -1,0 +1,63 @@
+{
+ "dokon": "New Millennium Concept Store",
+ "kanal": "newmillenniumuz",
+ "ava": "img/ava.jpg",
+ "accent": "#451C09",
+ "kiril": true,
+ "mahsulotlar": [
+  {
+   "id": "3624",
+   "nom": "Moreschi Stoccarda",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Классические мужские дерби из натуральной телячьей кожи с конструкцией Blake.",
+   "turkum": "Обувь",
+   "rasm": "img/3624.jpg"
+  },
+  {
+   "id": "3620",
+   "nom": "Testoni",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Чёрная мужская обувь с вставкой из натуральной кожи крокодила.",
+   "turkum": "Обувь",
+   "rasm": "img/3620.jpg"
+  },
+  {
+   "id": "3622",
+   "nom": "Кардиган Panicale Cashmere",
+   "narx": "11 000 000 so'm",
+   "narx_son": 11000000,
+   "tavsif": "Кардиган из шерсти с кашемиром, рельефный узор «косы», высокий воротник и молния.",
+   "turkum": "Кардиган",
+   "rasm": "img/3622.jpg"
+  },
+  {
+   "id": "3617",
+   "nom": "Кардиган Della Ciana",
+   "narx": "7 000 000 so'm",
+   "narx_son": 7000000,
+   "tavsif": "80% шерсти мериноса и 20% кашемира, мягкая фактура для прохладного сезона.",
+   "turkum": "Кардиган",
+   "rasm": "img/3617.jpg"
+  },
+  {
+   "id": "3612",
+   "nom": "Жилет Panicale Cashmere",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Мужской жилет из вельветового хлопка с гусиным пухом, капюшоном и отделкой Alcantara.",
+   "turkum": "Жилет",
+   "rasm": "img/3612.jpg"
+  },
+  {
+   "id": "3604",
+   "nom": "Шляпа",
+   "narx": "6 020 000 so'm",
+   "narx_son": 6020000,
+   "tavsif": "Шляпа в финальной распродаже сезона со скидками до −50%.",
+   "turkum": "Шляпа",
+   "rasm": "img/3604.jpg"
+  }
+ ]
+}
