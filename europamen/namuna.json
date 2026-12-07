@@ -1,0 +1,54 @@
+{
+ "dokon": "Europa Collection",
+ "kanal": "europacollection",
+ "ava": "img/ava.jpg",
+ "accent": "#4F2110",
+ "kiril": true,
+ "mahsulotlar": [
+  {
+   "id": "2126",
+   "nom": "Жилетка",
+   "narx": "1 550 000 so'm",
+   "narx_son": 1550000,
+   "tavsif": "Стёганая тёмно-синяя жилетка из новой осенней коллекции Europa Collection.",
+   "turkum": "Одежда",
+   "rasm": "img/2126.jpg"
+  },
+  {
+   "id": "2120",
+   "nom": "Кардиган",
+   "narx": "1 550 000 so'm",
+   "narx_son": 1550000,
+   "tavsif": "Кардиган вязки косичкой на молнии из осенней коллекции Europa Collection.",
+   "turkum": "Одежда",
+   "rasm": "img/2120.jpg"
+  },
+  {
+   "id": "2111",
+   "nom": "Обувь",
+   "narx": "1 500 000 so'm",
+   "narx_son": 1500000,
+   "tavsif": "Коричневые кроссовки из новой осенней коллекции Europa Collection.",
+   "turkum": "Обувь",
+   "rasm": "img/2111.jpg"
+  },
+  {
+   "id": "2102",
+   "nom": "Обувь VIBRAM EXCLUSIVE",
+   "narx": "2 950 000 so'm",
+   "narx_son": 2950000,
+   "tavsif": "Замшевая обувь на итальянской подошве Vibram, эксклюзив.",
+   "turkum": "Обувь",
+   "rasm": "img/2102.jpg"
+  },
+  {
+   "id": "2110",
+   "nom": "Тройка",
+   "narx": "2 250 000 so'm",
+   "narx_son": 2250000,
+   "tavsif": "Тёмно-синий комплект-тройка из осенней коллекции Europa Collection.",
+   "turkum": "Одежда",
+   "rasm": "img/2110.jpg"
+  }
+ ]
+}
