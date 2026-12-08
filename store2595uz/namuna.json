@@ -1,0 +1,63 @@
+{
+ "dokon": "store.2595 | Online Erkaklar kiyim do’koni",
+ "kanal": "store_2595",
+ "ava": "img/ava.jpg",
+ "accent": "#24364C",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "2591",
+   "nom": "Metall qisqichli kurtka",
+   "narx": "280 000 so'm",
+   "narx_son": 280000,
+   "tavsif": "Zakazga, M dan 3xL gacha razmer, narxga kargo kirmaydi.",
+   "turkum": "Kurtka",
+   "rasm": "img/2591.jpg"
+  },
+  {
+   "id": "2589",
+   "nom": "Mo'ynali charm kurtka",
+   "narx": "150 000 so'm",
+   "narx_son": 150000,
+   "tavsif": "Zakazga, M dan 3xL gacha razmer, narxga kargo kirmaydi.",
+   "turkum": "Kurtka",
+   "rasm": "img/2589.jpg"
+  },
+  {
+   "id": "2587",
+   "nom": "To'q ko'k bomber kurtka",
+   "narx": "199 000 so'm",
+   "narx_son": 199000,
+   "tavsif": "Zakazga, M dan 3xL gacha razmer, narxga kargo kirmaydi.",
+   "turkum": "Kurtka",
+   "rasm": "img/2587.jpg"
+  },
+  {
+   "id": "2586",
+   "nom": "Qizil sharf",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Nalichida, dostavka 1-2 kun, to'lov 100% oldindan.",
+   "turkum": "Sharf",
+   "rasm": "img/2586.jpg"
+  },
+  {
+   "id": "2577",
+   "nom": "Qora zipli xudi",
+   "narx": "150 000 so'm",
+   "narx_son": 150000,
+   "tavsif": "Nalichida S va L razmer, dostavka 1-2 kun.",
+   "turkum": "Xudi",
+   "rasm": "img/2577.jpg"
+  },
+  {
+   "id": "2576",
+   "nom": "Qora charm bomber kurtka",
+   "narx": "250 000 so'm",
+   "narx_son": 250000,
+   "tavsif": "Nalichida M va S razmer, narx kargo bilan, dostavka 1-2 kun.",
+   "turkum": "Kurtka",
+   "rasm": "img/2576.jpg"
+  }
+ ]
+}
