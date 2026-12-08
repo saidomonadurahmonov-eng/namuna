@@ -1,0 +1,63 @@
+{
+ "dokon": "DILYA OPTOM 👜👗👠kilo va dona",
+ "kanal": "dilya_optom_ovad",
+ "ava": "img/ava.jpg",
+ "accent": "#A97C18",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "100578",
+   "nom": "Xitoy kashmir mayka",
+   "narx": "10 000 so'm",
+   "narx_son": 10000,
+   "tavsif": "Qalin nachós materialdagi kashmir maykalar qayta keldi, 1–5 yosh razmerlari bor.",
+   "turkum": "Kiyim",
+   "rasm": "img/100578.jpg"
+  },
+  {
+   "id": "100575",
+   "nom": "Xitoy original quloqchin",
+   "narx": "10 000 so'm",
+   "narx_son": 10000,
+   "tavsif": "Original Xitoy mahsuloti, narxi 10.000.",
+   "turkum": "Aksessuar",
+   "rasm": "img/100575.jpg"
+  },
+  {
+   "id": "100574",
+   "nom": "Filis nachós dvóyka",
+   "narx": "55 000 so'm",
+   "narx_son": 55000,
+   "tavsif": "Filis nachós materialdagi asal dvóykalar qayta keldi, 5–10 yoshgacha razmerlar.",
+   "turkum": "Kiyim",
+   "rasm": "img/100574.jpg"
+  },
+  {
+   "id": "100550",
+   "nom": "Detskiy kurtka",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "48 mingdan bolalar kurtkalari sotuvda.",
+   "turkum": "Kiyim",
+   "rasm": "img/100550.jpg"
+  },
+  {
+   "id": "100564",
+   "nom": "Adyol",
+   "narx": "45 000 so'm",
+   "narx_son": 45000,
+   "tavsif": "Skidkadagi 45.000 lik adyollar ertalabki sotuvga ham qo'yildi.",
+   "turkum": "Uy tekstili",
+   "rasm": "img/100564.jpg"
+  },
+  {
+   "id": "100570",
+   "nom": "Dvóyka 12 yoshgacha",
+   "narx": "49 000 so'm",
+   "narx_son": 49000,
+   "tavsif": "49.000 dan boshlanadigan narxlarda 12 yoshgacha razmerli dvóykalar keldi.",
+   "turkum": "Kiyim",
+   "rasm": "img/100570.jpg"
+  }
+ ]
+}
