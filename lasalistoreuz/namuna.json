@@ -1,0 +1,54 @@
+{
+ "dokon": "Lasalistore👗🧥🛍️",
+ "kanal": "lasalistoree",
+ "ava": "img/ava.jpg",
+ "accent": "#9B2633",
+ "kiril": true,
+ "mahsulotlar": [
+  {
+   "id": "25577",
+   "nom": "Prada Milano свитер",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "получили",
+   "turkum": "Свитер",
+   "rasm": "img/25577.jpg"
+  },
+  {
+   "id": "25576",
+   "nom": "Chanel сумка",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "В наличии",
+   "turkum": "Сумка",
+   "rasm": "img/25576.jpg"
+  },
+  {
+   "id": "25539",
+   "nom": "Dior свитер",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "В наличии",
+   "turkum": "Свитер",
+   "rasm": "img/25539.jpg"
+  },
+  {
+   "id": "25533",
+   "nom": "Chanel джинсы",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "В наличии",
+   "turkum": "Джинсы",
+   "rasm": "img/25533.jpg"
+  },
+  {
+   "id": "25561",
+   "nom": "Dior свитер с вышивкой",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "В наличии",
+   "turkum": "Свитер",
+   "rasm": "img/25561.jpg"
+  }
+ ]
+}
