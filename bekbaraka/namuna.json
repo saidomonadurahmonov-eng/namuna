@@ -1,0 +1,63 @@
+{
+ "dokon": "Bek Baraka | Ayollar Poyabzali",
+ "kanal": "bek_baraka_optom_oyoq_kiyimlar",
+ "ava": "img/ava.jpg",
+ "accent": "#653114",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "53105",
+   "nom": "Nachosli krossovka, jigarrang",
+   "narx": "175 000 so'm",
+   "narx_son": 175000,
+   "tavsif": "Xitoy fabrikasi nachosli krossovka, 36-40 o'lchamlar.",
+   "turkum": null,
+   "rasm": "img/53105.jpg"
+  },
+  {
+   "id": "53103",
+   "nom": "Nachosli krossovka, oq",
+   "narx": "175 000 so'm",
+   "narx_son": 175000,
+   "tavsif": "Xitoy fabrikasi nachosli krossovka, 36-40 o'lchamlar.",
+   "turkum": null,
+   "rasm": "img/53103.jpg"
+  },
+  {
+   "id": "53101",
+   "nom": "Nachosli krossovka, qora zamokli",
+   "narx": "175 000 so'm",
+   "narx_son": 175000,
+   "tavsif": "Xitoy fabrikasi nachosli krossovka, 36-40 o'lchamlar.",
+   "turkum": null,
+   "rasm": "img/53101.jpg"
+  },
+  {
+   "id": "53099",
+   "nom": "Nachosli krossovka, krem",
+   "narx": "175 000 so'm",
+   "narx_son": 175000,
+   "tavsif": "Xitoy fabrikasi nachosli krossovka, 36-40 o'lchamlar.",
+   "turkum": null,
+   "rasm": "img/53099.jpg"
+  },
+  {
+   "id": "53097",
+   "nom": "Nachosli krossovka, bej",
+   "narx": "175 000 so'm",
+   "narx_son": 175000,
+   "tavsif": "Xitoy fabrikasi nachosli krossovka, 36-40 o'lchamlar.",
+   "turkum": null,
+   "rasm": "img/53097.jpg"
+  },
+  {
+   "id": "53095",
+   "nom": "Nachosli krossovka, qora",
+   "narx": "175 000 so'm",
+   "narx_son": 175000,
+   "tavsif": "Xitoy fabrikasi nachosli krossovka, 36-40 o'lchamlar.",
+   "turkum": null,
+   "rasm": "img/53095.jpg"
+  }
+ ]
+}
