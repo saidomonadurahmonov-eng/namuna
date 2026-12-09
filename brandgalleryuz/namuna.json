@@ -1,0 +1,54 @@
+{
+ "dokon": "brandgallery_uz",
+ "kanal": "brandgallery_uz",
+ "ava": "img/ava.jpg",
+ "accent": "#A98118",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "112",
+   "nom": "Ecer kurtka",
+   "narx": "850 000 so'm",
+   "narx_son": 850000,
+   "tavsif": "Premium Limited Edition yangi kolleksiya, M dan 3XL gacha o'lchamlarda.",
+   "turkum": "Kiyim",
+   "rasm": "img/112.jpg"
+  },
+  {
+   "id": "119",
+   "nom": "Ecer jinsi",
+   "narx": "300 000 so'm",
+   "narx_son": 300000,
+   "tavsif": "Premium Limited Edition jinsi shim, 30 dan 38 gacha o'lchamlar.",
+   "turkum": "Kiyim",
+   "rasm": "img/119.jpg"
+  },
+  {
+   "id": "169",
+   "nom": "Brunello Cucinelli shippak",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Brunello Cucinelli brendining charm shippagi.",
+   "turkum": "Poyabzal",
+   "rasm": "img/169.jpg"
+  },
+  {
+   "id": "174",
+   "nom": "ZanderZell Cotton dvoyka",
+   "narx": "750 000 so'm",
+   "narx_son": 750000,
+   "tavsif": "ZanderZell Cotton Limited Edition dvoyka, yangi kolleksiya.",
+   "turkum": "Kiyim",
+   "rasm": "img/174.jpg"
+  },
+  {
+   "id": "164",
+   "nom": "Koylak",
+   "narx": "350 000 so'm",
+   "narx_son": 350000,
+   "tavsif": "Komplekt tarkibidagi koylak, shim va obuv bilan birga sotiladi.",
+   "turkum": "Kiyim",
+   "rasm": "img/164.jpg"
+  }
+ ]
+}
