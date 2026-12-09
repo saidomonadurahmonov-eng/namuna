@@ -1,0 +1,45 @@
+{
+ "dokon": "GABIANI 𝗺𝗲𝗻'𝘀 𝘄𝗲𝗮𝗿",
+ "kanal": "gabiani_menswear",
+ "ava": "img/ava.jpg",
+ "accent": "#A94518",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "19903",
+   "nom": "Xitoy lux natural puh kurtka",
+   "narx": "428 000 so'm",
+   "narx_son": 428000,
+   "tavsif": "Xitoy lux natural puh, razmerlari M dan 3XL gacha.",
+   "turkum": "Kurtka",
+   "rasm": "img/19903.jpg"
+  },
+  {
+   "id": "19881",
+   "nom": "Xitoy lux kurtka",
+   "narx": "798 000 so'm",
+   "narx_son": 798000,
+   "tavsif": "Yangilik kurtka keldi, Xitoy lux, razmerlari M dan 3XL gacha.",
+   "turkum": "Kurtka",
+   "rasm": "img/19881.jpg"
+  },
+  {
+   "id": "19975",
+   "nom": "Kurtka",
+   "narx": "398 000 so'm",
+   "narx_son": 398000,
+   "tavsif": "Kurtka 398.000, amerkanka, shim va oyoq kiyim bilan to'plam narxlari.",
+   "turkum": "Kurtka",
+   "rasm": "img/19975.jpg"
+  },
+  {
+   "id": "19973",
+   "nom": "Oyoq kiyim",
+   "narx": "1 053 000 so'm",
+   "narx_son": 1053000,
+   "tavsif": "Oyoq kiyim 1.053.000, kurtka, amerkanka va shim bilan to'plam narxlari.",
+   "turkum": "Oyoq kiyim",
+   "rasm": "img/19973.jpg"
+  }
+ ]
+}
