@@ -1,0 +1,63 @@
+{
+ "dokon": "xalilovlarsulolasi_since",
+ "kanal": "XalilovlarSulola",
+ "ava": "img/ava.jpg",
+ "accent": "#9E6723",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "25480",
+   "nom": "Birkenstock",
+   "narx": "305 000 so'm",
+   "narx_son": 305000,
+   "tavsif": "Birkenstock teri shippak, qora, jigarrang va zaytun ranglarda.",
+   "turkum": "Poyabzal",
+   "rasm": "img/25480.jpg"
+  },
+  {
+   "id": "25413",
+   "nom": "Kojinka",
+   "narx": "2 000 000 so'm",
+   "narx_son": 2000000,
+   "tavsif": "To'qima terili qora kojinka kurtka.",
+   "turkum": "Kiyim",
+   "rasm": "img/25413.jpg"
+  },
+  {
+   "id": "25511",
+   "nom": "Siviter",
+   "narx": "175 000 so'm",
+   "narx_son": 175000,
+   "tavsif": "Yoqali va zamokli siviterlar, bir necha rangda.",
+   "turkum": "Kiyim",
+   "rasm": "img/25511.jpg"
+  },
+  {
+   "id": "25443",
+   "nom": "Shim",
+   "narx": "195 000 so'm",
+   "narx_son": 195000,
+   "tavsif": "To'rt xil rangdagi velvet shimlar.",
+   "turkum": "Kiyim",
+   "rasm": "img/25443.jpg"
+  },
+  {
+   "id": "25449",
+   "nom": "Obuv",
+   "narx": "355 000 so'm",
+   "narx_son": 355000,
+   "tavsif": "Yuqori qo'njli teri va zamsha botinkalar, to'rt xil rangda.",
+   "turkum": "Poyabzal",
+   "rasm": "img/25449.jpg"
+  },
+  {
+   "id": "25499",
+   "nom": "Vetirovka",
+   "narx": "275 000 so'm",
+   "narx_son": 275000,
+   "tavsif": "Jinsi vetirovka, shim bilan birga.",
+   "turkum": "Kiyim",
+   "rasm": "img/25499.jpg"
+  }
+ ]
+}
