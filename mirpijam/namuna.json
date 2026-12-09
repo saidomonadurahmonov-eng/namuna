@@ -1,0 +1,63 @@
+{
+ "dokon": "Mir Pijam",
+ "kanal": "mir_pijam_uz",
+ "ava": "img/ava.jpg",
+ "accent": "#462919",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "4377",
+   "nom": "Sevim firmasi kuzgi-qishki pijama",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Sevim firmasidan kuzgi va qishki pijamalar keldi, razmerlari S dan 3 XL gacha.",
+   "turkum": "Pijama",
+   "rasm": "img/4377.jpg"
+  },
+  {
+   "id": "4376",
+   "nom": "Detskiy pijama",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Qizlar uchun detskiy pijamkalar keldi, 2 yoshdan 5 yoshgacha.",
+   "turkum": "Bolalar pijamasi",
+   "rasm": "img/4376.jpg"
+  },
+  {
+   "id": "4372",
+   "nom": "Domashniy xalat",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Turkiyadan domashniy xalatlar keldi, sifati a'lo, razmerlari L dan 4 XL gacha.",
+   "turkum": "Xalat",
+   "rasm": "img/4372.jpg"
+  },
+  {
+   "id": "4369",
+   "nom": "Mikrovilvet ko'ylak xalat",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Turkiyadan mikrovilvet ko'ylak xalatlar keldi, razmerlari XL dan 4 XL gacha.",
+   "turkum": "Xalat",
+   "rasm": "img/4369.jpg"
+  },
+  {
+   "id": "4371",
+   "nom": "Sevim firmasi yengi uzun pijama",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Turkiyadan Sevim firmasining yengi uzun pijamalari keldi, razmerlari S dan 2XL gacha.",
+   "turkum": "Pijama",
+   "rasm": "img/4371.jpg"
+  },
+  {
+   "id": "4365",
+   "nom": "XB sportivniy komplekt",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "XB sportivniy komplektlar keldi, razmerlari 75, 80, 85.",
+   "turkum": "Ichki kiyim",
+   "rasm": "img/4365.jpg"
+  }
+ ]
+}
