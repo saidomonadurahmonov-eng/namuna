@@ -1,0 +1,63 @@
+{
+ "dokon": "FATIM TASHKENT🕊️",
+ "kanal": "fatim_tashkent",
+ "ava": "img/ava.jpg",
+ "accent": "#0E8388",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "23482",
+   "nom": "Kardigan va yubka to'plami",
+   "narx": "750 000 so'm",
+   "narx_son": 750000,
+   "tavsif": "Turkiyadan, S M L razmerlarda, bej, burgundy, jigarrang va baloti ranglarda.",
+   "turkum": "To'plam",
+   "rasm": "img/23482.jpg"
+  },
+  {
+   "id": "23472",
+   "nom": "Kurtka",
+   "narx": "380 000 so'm",
+   "narx_son": 380000,
+   "tavsif": "Turkiyadan, S M L XL razmerlarda, jigarrang, to'q yashil va qaymoq ranglarda.",
+   "turkum": "Kurtka",
+   "rasm": "img/23472.jpg"
+  },
+  {
+   "id": "23466",
+   "nom": "Kapyushonli kurtka",
+   "narx": "500 000 so'm",
+   "narx_son": 500000,
+   "tavsif": "Turkiyadan, S M L XL razmerlarda, jigarrang, to'q yashil va qaymoq ranglarda.",
+   "turkum": "Kurtka",
+   "rasm": "img/23466.jpg"
+  },
+  {
+   "id": "23602",
+   "nom": "Kamarli kostyum",
+   "narx": "880 000 so'm",
+   "narx_son": 880000,
+   "tavsif": "20% chegirmada, S M L XL razmerlarda.",
+   "turkum": "To'plam",
+   "rasm": "img/23602.jpg"
+  },
+  {
+   "id": "23601",
+   "nom": "Ko'ylak",
+   "narx": "480 000 so'm",
+   "narx_son": 480000,
+   "tavsif": "20% chegirmada, 38 dan 48 gacha razmerlarda.",
+   "turkum": "Ko'ylak",
+   "rasm": "img/23601.jpg"
+  },
+  {
+   "id": "23600",
+   "nom": "Jemfer",
+   "narx": "360 000 so'm",
+   "narx_son": 360000,
+   "tavsif": "20% chegirmada, 36-38-40-42 razmerlarda.",
+   "turkum": "Jemfer",
+   "rasm": "img/23600.jpg"
+  }
+ ]
+}
