@@ -1,0 +1,63 @@
+{
+ "dokon": "SIM_MOBILE_UZB",
+ "kanal": "sim_mobile_uzb",
+ "ava": "img/ava.jpg",
+ "accent": "#18A995",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "5461",
+   "nom": "REDMI Note 17 4G",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "6.99\" AMOLED displeyli smartfon, 4/128, 6/256 va 8/256 GB xotira variantlari.",
+   "turkum": "Telefon",
+   "rasm": "img/5461.jpg"
+  },
+  {
+   "id": "5401",
+   "nom": "Redmi Pad 2 Pro 5G",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "12.1\" 2.5K ekranli planshet, WiFi va SIM variantlari, 6/128 va 8/256 GB.",
+   "turkum": "Planshet",
+   "rasm": "img/5401.jpg"
+  },
+  {
+   "id": "5383",
+   "nom": "HUAWEI Nova 15 Max",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "6.84\" OLED ekranli, Kirin 8000 chipli smartfon, 8/256 GB.",
+   "turkum": "Telefon",
+   "rasm": "img/5383.jpg"
+  },
+  {
+   "id": "5368",
+   "nom": "Xiaomi Mijia Smart Air Purifier 6",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "29–50 m² xona uchun aqlli havo tozalagich, CADR 443 m³/soat.",
+   "turkum": "Maishiy texnika",
+   "rasm": "img/5368.jpg"
+  },
+  {
+   "id": "5422",
+   "nom": "REDMI Buds 6",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "ANC (49 dB gacha) va Bluetooth 5.4 bilan simsiz TWS quloqchin.",
+   "turkum": "Quloqchin",
+   "rasm": "img/5422.jpg"
+  },
+  {
+   "id": "5392",
+   "nom": "Samsung Galaxy A08",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "6.7\" PLS LCD, 90 Hz ekranli smartfon, 4/128 va 6/128 GB.",
+   "turkum": "Telefon",
+   "rasm": "img/5392.jpg"
+  }
+ ]
+}
