@@ -1,0 +1,63 @@
+{
+ "dokon": "Beasty Stores",
+ "kanal": "beastystores",
+ "ava": "img/ava.jpg",
+ "accent": "#A91845",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "6168",
+   "nom": "Tepa Past",
+   "narx": "200 000 so'm",
+   "narx_son": 200000,
+   "tavsif": "Ko'ylak va shimdan iborat to'plam, razmer M dan 4XL gacha, kargo narxga kiritilgan.",
+   "turkum": "Kiyim",
+   "rasm": "img/6168.jpg"
+  },
+  {
+   "id": "6159",
+   "nom": "Qora Marjon",
+   "narx": "110 000 so'm",
+   "narx_son": 110000,
+   "tavsif": "Issiqlikda rasm paydo bo'ladigan marjon; buyurtma uchun rasm kerak.",
+   "turkum": "Taqinchoq",
+   "rasm": "img/6159.jpg"
+  },
+  {
+   "id": "6130",
+   "nom": "Trend Airpodslar qizlar uchun",
+   "narx": "200 000 so'm",
+   "narx_son": 200000,
+   "tavsif": "Qizlar uchun trend simsiz quloqchinlar, kargo tekin.",
+   "turkum": "Gadjet",
+   "rasm": "img/6130.jpg"
+  },
+  {
+   "id": "6123",
+   "nom": "Retro still soatlar",
+   "narx": "145 000 so'm",
+   "narx_son": 145000,
+   "tavsif": "Retro uslubdagi raqamli soat, kargo tekin.",
+   "turkum": "Soat",
+   "rasm": "img/6123.jpg"
+  },
+  {
+   "id": "6114",
+   "nom": "R11C Smart Zikr Uzuk",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Zikr hisoblagich, qon bosimi, yurak urishi va uyquni kuzatuvchi aqlli uzuk.",
+   "turkum": "Gadjet",
+   "rasm": "img/6114.jpg"
+  },
+  {
+   "id": "6086",
+   "nom": "Bubu tunchiroq",
+   "narx": "75 000 so'm",
+   "narx_son": 75000,
+   "tavsif": "Bubu ayiqcha shaklidagi yumshoq tunchiroq, kargo tekin.",
+   "turkum": "Uy buyumi",
+   "rasm": "img/6086.jpg"
+  }
+ ]
+}
