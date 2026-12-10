@@ -1,0 +1,63 @@
+{
+ "dokon": "𝘽𝙚𝙟𝙞𝙧𝙞𝙢_𝙆𝙪𝙢𝙪𝙨𝙝",
+ "kanal": "bejirim_kumushh",
+ "ava": "img/ava.jpg",
+ "accent": "#0E8388",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "4461",
+   "nom": "Kumush komplekt (nok shaklidagi tosh)",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Turkiyadan zakazga keladigan 925 proba kumush komplekt.",
+   "turkum": "Komplekt",
+   "rasm": "img/4461.jpg"
+  },
+  {
+   "id": "4440",
+   "nom": "Kumush komplekt (yoqut gulli)",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Yangilik: 925 proba kumush komplekt, butun dunyo bo'ylab dastavka mavjud.",
+   "turkum": "Komplekt",
+   "rasm": "img/4440.jpg"
+  },
+  {
+   "id": "4437",
+   "nom": "Sep braslet (tabiiy jemchuk)",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Tilla suvi yugurtirilgan, 10 karatli tabiiy jemchukli sep braslet.",
+   "turkum": "Braslet",
+   "rasm": "img/4437.jpg"
+  },
+  {
+   "id": "4454",
+   "nom": "Tilla uzuk (585 proba)",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "585 proba tilla uzuk, butun dunyo bo'ylab dastavka mavjud.",
+   "turkum": "Uzuk",
+   "rasm": "img/4454.jpg"
+  },
+  {
+   "id": "4422",
+   "nom": "Podbriliant uzuk",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Yangilik: podbriliant uzuk, butun dunyo bo'ylab dastavka mavjud.",
+   "turkum": "Uzuk",
+   "rasm": "img/4422.jpg"
+  },
+  {
+   "id": "4444",
+   "nom": "Kumush braslet",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Butun dunyo bo'ylab dastavka mavjud bo'lgan braslet.",
+   "turkum": "Braslet",
+   "rasm": "img/4444.jpg"
+  }
+ ]
+}
