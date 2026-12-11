@@ -1,0 +1,63 @@
+{
+ "dokon": "bellissimo_home_shop",
+ "kanal": "bellissimo_shop",
+ "ava": "img/ava.jpg",
+ "accent": "#A37B1E",
+ "kiril": true,
+ "mahsulotlar": [
+  {
+   "id": "29091",
+   "nom": "Dantel Concept Jessica, 10 predmet",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Комплект из 10 предметов: покрывало, одеяло, простыня, наволочки. Сделано в Турции.",
+   "turkum": "Yotoq to'plami",
+   "rasm": "img/29091.jpg"
+  },
+  {
+   "id": "29081",
+   "nom": "Dantel Concept Manolya, 10 predmet",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Комплект из 10 предметов с покрывалом и декоративными наволочками. Сделано в Турции.",
+   "turkum": "Yotoq to'plami",
+   "rasm": "img/29081.jpg"
+  },
+  {
+   "id": "29027",
+   "nom": "Zebra Casa premium sinf",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Постельное белье премиум класса: пододеяльник, простыня и 4 наволочки.",
+   "turkum": "Yotoq to'plami",
+   "rasm": "img/29027.jpg"
+  },
+  {
+   "id": "29052",
+   "nom": "Madam Casa Sakura",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Набор банных полотенец: лицевое 50х90 и банное 70х140, 100% хлопок.",
+   "turkum": "Sochiq",
+   "rasm": "img/29052.jpg"
+  },
+  {
+   "id": "29065",
+   "nom": "Madam Casa choyshab rezinkali",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Простыня на резинке 180x200 cm +30см с 2 наволочками, 100% хлопок сатин.",
+   "turkum": "Choyshab",
+   "rasm": "img/29065.jpg"
+  },
+  {
+   "id": "29046",
+   "nom": "Madam Casa 6+6 sochiq to'plami",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "6 ta yuz sochiq va 6 ta banniy sochiq, 100% classic cotton.",
+   "turkum": "Sochiq",
+   "rasm": "img/29046.jpg"
+  }
+ ]
+}
