@@ -1,0 +1,63 @@
+{
+ "dokon": "Maneken Uzb",
+ "kanal": "maneken_uzb",
+ "ava": "img/ava.jpg",
+ "accent": "#0E8388",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "2716",
+   "nom": "Oltin rangli javon-stend",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Razmeri 180x120 bo'lgan oltin rangli javon-stend.",
+   "turkum": "Stend",
+   "rasm": "img/2716.jpg"
+  },
+  {
+   "id": "2715",
+   "nom": "Yoyli oltin stend",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Do'kon uchun oltin rangli yoyli kiyim stendlari.",
+   "turkum": "Stend",
+   "rasm": "img/2715.jpg"
+  },
+  {
+   "id": "2709",
+   "nom": "Erkaklar manekeni",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Do'kon uchun oq rangli erkaklar manekenlari.",
+   "turkum": "Maneken",
+   "rasm": "img/2709.jpg"
+  },
+  {
+   "id": "2697",
+   "nom": "Aylanuvchi oltin ilgich stendi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Aksessuar va kiyim osish uchun oltin rangli ilgichli stend.",
+   "turkum": "Stend",
+   "rasm": "img/2697.jpg"
+  },
+  {
+   "id": "2695",
+   "nom": "G'ildirakli oltin kiyim ilgichi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "G'ildirakli yoysimon oltin rangli kiyim ilgichi.",
+   "turkum": "Ilgich",
+   "rasm": "img/2695.jpg"
+  },
+  {
+   "id": "2693",
+   "nom": "Yoritilgan namoyish minorasi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Shaffof javonchali, yoritilgan oltin rangli balandli namoyish stendi.",
+   "turkum": "Stend",
+   "rasm": "img/2693.jpg"
+  }
+ ]
+}
