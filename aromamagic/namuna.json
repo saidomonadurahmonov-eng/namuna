@@ -1,0 +1,63 @@
+{
+ "dokon": "Aroma Magic",
+ "kanal": "Aromamagic1",
+ "ava": "img/ava.jpg",
+ "accent": "#0E8388",
+ "kiril": true,
+ "mahsulotlar": [
+  {
+   "id": "3359",
+   "nom": "Победительница розыгрыша 08.03.26",
+   "narx": "1 000 000 so'm",
+   "narx_son": 1000000,
+   "tavsif": "Наша героиня из области наконец смогла приехать и забрать св",
+   "turkum": null,
+   "rasm": "img/3359.jpg"
+  },
+  {
+   "id": "3391",
+   "nom": "Более 3.000 ароматов на нашем сайте Ссылка в шапке профиля",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Адрес - улица Паркент, 11 (напротив Паркентского рынка)",
+   "turkum": null,
+   "rasm": "img/3391.jpg"
+  },
+  {
+   "id": "3390",
+   "nom": "Более 3.000 ароматов уже на нашем сайте",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "",
+   "turkum": null,
+   "rasm": "img/3390.jpg"
+  },
+  {
+   "id": "3388",
+   "nom": "+Более 2.000 оригинальных ароматов",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Адрес - улица Паркент, 11 (напротив Паркентского рынка)",
+   "turkum": null,
+   "rasm": "img/3388.jpg"
+  },
+  {
+   "id": "3383",
+   "nom": "Mustaqillikning 35 yilligi muborak",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Поздравляет всех с 35 летием Узбекистана",
+   "turkum": null,
+   "rasm": "img/3383.jpg"
+  },
+  {
+   "id": "3382",
+   "nom": "https://t.me/Aromamagic1",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "",
+   "turkum": null,
+   "rasm": "img/3382.jpg"
+  }
+ ]
+}
