@@ -1,0 +1,63 @@
+{
+ "dokon": "210_Direct",
+ "kanal": "Direct_210",
+ "ava": "img/ava.jpg",
+ "accent": "#0E8388",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "1821",
+   "nom": "Gucci clutch",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Erkaklar uslubiga xarakter baxsh etuvchi nafis dizaynli Gucci clutch modellari.",
+   "turkum": "Aksessuar",
+   "rasm": "img/1821.jpg"
+  },
+  {
+   "id": "1830",
+   "nom": "DESCENTE HEAT NAVI krossovkasi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "HEAT NAVI texnologiyasi bilan yaratilgan, sovuqda qo'shimcha komfort beruvchi krossovka.",
+   "turkum": "Krossovka",
+   "rasm": "img/1830.jpg"
+  },
+  {
+   "id": "1827",
+   "nom": "Louis Vuitton krossovkasi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Louis Vuitton'dan zamonaviy dizayn va nafis detalli yangi eksklyuziv krossovkalar.",
+   "turkum": "Krossovka",
+   "rasm": "img/1827.jpg"
+  },
+  {
+   "id": "1824",
+   "nom": "NORDISK velvet komplekti",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Yumshoq velvet matosidan tikilgan, did bilan ishlangan nafis NORDISK komplekti.",
+   "turkum": "Komplekt",
+   "rasm": "img/1824.jpg"
+  },
+  {
+   "id": "1822",
+   "nom": "UMBRO qishki kurtka",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "UMBRO'ning yangi qishki kolleksiyasidan zamonaviy dizaynli kurtka.",
+   "turkum": "Kurtka",
+   "rasm": "img/1822.jpg"
+  },
+  {
+   "id": "1823",
+   "nom": "DESCENTE termal ichki kiyim",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Nafas oluvchi va elastik matodan tayyorlangan, tanani iliq saqlovchi termal kiyim.",
+   "turkum": "Termo kiyim",
+   "rasm": "img/1823.jpg"
+  }
+ ]
+}
