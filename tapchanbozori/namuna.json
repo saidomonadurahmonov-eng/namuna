@@ -1,0 +1,63 @@
+{
+ "dokon": "Tapchan surilar bisedka kravat bisetka",
+ "kanal": "tapchanbozori",
+ "ava": "img/ava.jpg",
+ "accent": "#442510",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "1004",
+   "nom": "Tapchan 3 x 2.5 (tayyori bor)",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Tayyor tapchan, razmeri 3 x 2.5, stoykasi yong'oqdan, qolgan joyi sasnadan.",
+   "turkum": null,
+   "rasm": "img/1004.jpg"
+  },
+  {
+   "id": "1001",
+   "nom": "Tapchan 3 x 2.5, o'ymakor naqshli",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Razmeri 3 x 2.5, sifati a'lo darajada, dastafka bor.",
+   "turkum": null,
+   "rasm": "img/1001.jpg"
+  },
+  {
+   "id": "994",
+   "nom": "Tapchan 3 x 2.5 stol bilan",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Razmeri 3 x 2.5, sifati a'lo darajada, dastafka bor.",
+   "turkum": null,
+   "rasm": "img/994.jpg"
+  },
+  {
+   "id": "976",
+   "nom": "Tapchan 3 x 2.5 (yong'oq stoyka)",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Tayyori bor, razmeri 3 x 2.5, stoykasi yong'oqdan, qolgan joyi sasnadan.",
+   "turkum": null,
+   "rasm": "img/976.jpg"
+  },
+  {
+   "id": "950",
+   "nom": "Tapchan 2.5 x 3 (tayyori bor)",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Tayyori bor, razmeri 2.5 x 3, stoykasi yong'oqdan, qolgan joyi sasnadan.",
+   "turkum": null,
+   "rasm": "img/950.jpg"
+  },
+  {
+   "id": "960",
+   "nom": "Sakkizburchak tapchan",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Zakaz olamiz.",
+   "turkum": null,
+   "rasm": "img/960.jpg"
+  }
+ ]
+}
