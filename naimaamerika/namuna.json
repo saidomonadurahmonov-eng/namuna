@@ -1,0 +1,63 @@
+{
+ "dokon": "Косметика и здоровье из Америки by Naima",
+ "kanal": "Naima_Amerika",
+ "ava": "img/ava.jpg",
+ "accent": "#A95918",
+ "kiril": true,
+ "mahsulotlar": [
+  {
+   "id": "23859",
+   "nom": "HOURGLASS палетка Олень",
+   "narx": "135$",
+   "narx_son": null,
+   "tavsif": "Шикарная люкс палетка HOURGLASS Олень.",
+   "turkum": null,
+   "rasm": "img/23859.jpg"
+  },
+  {
+   "id": "23861",
+   "nom": "DIOR Лимитный эксклюзив подарочный набор",
+   "narx": "170$",
+   "narx_son": null,
+   "tavsif": "Подарочный набор люкс на 250$, ваша цена 170$.",
+   "turkum": null,
+   "rasm": "img/23861.jpg"
+  },
+  {
+   "id": "23862",
+   "nom": "CHARLOTTE TILBURY Pillow Talk подарочный набор",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Podarochniy nabor Pillow Talk: pomada, qalam va kremli tenlar o'zizga ham, sovg'aga ham.",
+   "turkum": null,
+   "rasm": "img/23862.jpg"
+  },
+  {
+   "id": "23866",
+   "nom": "CHARLOTTE TILBURY косметичка органайзер",
+   "narx": "65$",
+   "narx_son": null,
+   "tavsif": "Стильный и вместительный органайзер для вашей косметики и ухода.",
+   "turkum": null,
+   "rasm": "img/23866.jpg"
+  },
+  {
+   "id": "23867",
+   "nom": "CHARLOTTE TILBURY Bronze & Glow",
+   "narx": "100$",
+   "narx_son": null,
+   "tavsif": "Палетка бронзер и хайлайтер для сияния и скульптурного лица без сложного макияжа.",
+   "turkum": null,
+   "rasm": "img/23867.jpg"
+  },
+  {
+   "id": "23871",
+   "nom": "MEDICUBE Booster Pro 6-in-1",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Бьюти-девайс с 6 функциями, помогает уходовым средствам проникать глубже.",
+   "turkum": null,
+   "rasm": "img/23871.jpg"
+  }
+ ]
+}
