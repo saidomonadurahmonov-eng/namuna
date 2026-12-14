@@ -1,0 +1,63 @@
+{
+ "dokon": "Haydovchi Bolajon",
+ "kanal": "haydovchibolajon",
+ "ava": "img/ava.jpg",
+ "accent": "#975215",
+ "kiril": true,
+ "mahsulotlar": [
+  {
+   "id": "2044",
+   "nom": "Land Rover Defender",
+   "narx": "3 850 000 so'm",
+   "narx_son": 3850000,
+   "tavsif": "7 ёшгача болалар учун 4x4, 24V, пультли ва MP3 ли электромобиль.",
+   "turkum": null,
+   "rasm": "img/2044.jpg"
+  },
+  {
+   "id": "2043",
+   "nom": "Baggi Gelik 4x4",
+   "narx": "2 250 000 so'm",
+   "narx_son": 2250000,
+   "tavsif": "5-6 ёшгача болалар учун 4x4 баггий, пулт ва MP3 бор.",
+   "turkum": null,
+   "rasm": "img/2043.jpg"
+  },
+  {
+   "id": "2041",
+   "nom": "Baggi Mers 4x4",
+   "narx": "2 350 000 so'm",
+   "narx_son": 2350000,
+   "tavsif": "5-6 ёшгача болалар учун 4x4 баггий, резина ғилдиракли, пультли.",
+   "turkum": null,
+   "rasm": "img/2041.jpg"
+  },
+  {
+   "id": "2039",
+   "nom": "Kvadratsikl Mclaren",
+   "narx": "3 320 000 so'm",
+   "narx_son": 3320000,
+   "tavsif": "10 ёшгача болалар учун квадроцикл, тезлиги 20 км, 24V.",
+   "turkum": null,
+   "rasm": "img/2039.jpg"
+  },
+  {
+   "id": "2049",
+   "nom": "Jeep 1800",
+   "narx": "1 800 000 so'm",
+   "narx_son": 1800000,
+   "tavsif": "5 ёшгача болалар учун икки ўриндиқли жип, пулт ва MP3 бор.",
+   "turkum": null,
+   "rasm": "img/2049.jpg"
+  },
+  {
+   "id": "2028",
+   "nom": "Porche 911",
+   "narx": "1 960 000 so'm",
+   "narx_son": 1960000,
+   "tavsif": "4 ёшгача болалар учун спорт электромобиль, пультли, фаралари ёнади.",
+   "turkum": null,
+   "rasm": "img/2028.jpg"
+  }
+ ]
+}
