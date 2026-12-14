@@ -1,0 +1,63 @@
+{
+ "dokon": "📚BeByKanS📚",
+ "kanal": "bebykans_uzb",
+ "ava": "img/ava.jpg",
+ "accent": "#A96518",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "4829",
+   "nom": "Bantik box",
+   "narx": "150 000 so'm",
+   "narx_son": 150000,
+   "tavsif": "Pinterestdagidek chiroyli bantik boks.",
+   "turkum": "Sovg'a boks",
+   "rasm": "img/4829.jpg"
+  },
+  {
+   "id": "4798",
+   "nom": "Dekorativniy pom pomlar",
+   "narx": "10 000 so'm",
+   "narx_son": 10000,
+   "tavsif": "Dekorativniy pom pomlarimiz.",
+   "turkum": "Dekor",
+   "rasm": "img/4798.jpg"
+  },
+  {
+   "id": "4793",
+   "nom": "Yopishadigan almazniy tosh",
+   "narx": "10 000 so'm",
+   "narx_son": 10000,
+   "tavsif": "Dekor, yuz, termos va blaknot kiyimlar uchun yopishadigan almazniy tosh.",
+   "turkum": "Dekor",
+   "rasm": "img/4793.jpg"
+  },
+  {
+   "id": "4791",
+   "nom": "Playdough 12 talik",
+   "narx": "20 000 so'm",
+   "narx_son": 20000,
+   "tavsif": "Sifatli vozdushniy plastilin, 12 talik.",
+   "turkum": "Plastilin",
+   "rasm": "img/4791.jpg"
+  },
+  {
+   "id": "4787",
+   "nom": "Playdough 24 talik",
+   "narx": "45 000 so'm",
+   "narx_son": 45000,
+   "tavsif": "Sifatli vozdushniy plastilin, 24 talik.",
+   "turkum": "Plastilin",
+   "rasm": "img/4787.jpg"
+  },
+  {
+   "id": "4765",
+   "nom": "Estetik blaknot",
+   "narx": "20 000 so'm",
+   "narx_son": 20000,
+   "tavsif": "Estetik blaknot.",
+   "turkum": "Kanselyariya",
+   "rasm": "img/4765.jpg"
+  }
+ ]
+}
