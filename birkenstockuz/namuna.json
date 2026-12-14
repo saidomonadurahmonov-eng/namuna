@@ -1,0 +1,63 @@
+{
+ "dokon": "Birkenstock Uzbekistan",
+ "kanal": "birkenstock_uz",
+ "ava": "img/ava.jpg",
+ "accent": "#104076",
+ "kiril": true,
+ "mahsulotlar": [
+  {
+   "id": "2530",
+   "nom": "Сандалии Milano",
+   "narx": "762 000 so'm",
+   "narx_son": 762000,
+   "tavsif": "Детские сандалии Milano, размеры 24, 30, 32.",
+   "turkum": "Детская обувь",
+   "rasm": "img/2530.jpg"
+  },
+  {
+   "id": "2528",
+   "nom": "Сандали Palu",
+   "narx": "762 000 so'm",
+   "narx_son": 762000,
+   "tavsif": "Детские сандали из Birko-Flor с анатомической стелькой, сделано в Германии.",
+   "turkum": "Детская обувь",
+   "rasm": "img/2528.jpg"
+  },
+  {
+   "id": "2526",
+   "nom": "Тапочки Arizona",
+   "narx": "635 000 so'm",
+   "narx_son": 635000,
+   "tavsif": "Детские тапочки с анатомической стелькой и замшевой подкладкой, размеры 26-35.",
+   "turkum": "Детская обувь",
+   "rasm": "img/2526.jpg"
+  },
+  {
+   "id": "2523",
+   "nom": "Сланцы Gizeh",
+   "narx": "1 143 000 so'm",
+   "narx_son": 1143000,
+   "tavsif": "Женские сланцы из Birko-Flor с дышащей анатомической стелькой, размеры 36-40.",
+   "turkum": "Женская обувь",
+   "rasm": "img/2523.jpg"
+  },
+  {
+   "id": "2522",
+   "nom": "Сандалии Kumba",
+   "narx": "1 524 000 so'm",
+   "narx_son": 1524000,
+   "tavsif": "Женские сандалии Kumba, размеры 36-40.",
+   "turkum": "Женская обувь",
+   "rasm": "img/2522.jpg"
+  },
+  {
+   "id": "2515",
+   "nom": "Тапочки Mayari",
+   "narx": "1 397 000 so'm",
+   "narx_son": 1397000,
+   "tavsif": "Женские тапочки Mayari из Birko-Flor с анатомической стелькой, сделано в Германии.",
+   "turkum": "Женская обувь",
+   "rasm": "img/2515.jpg"
+  }
+ ]
+}
