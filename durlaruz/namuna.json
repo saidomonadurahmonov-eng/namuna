@@ -1,0 +1,63 @@
+{
+ "dokon": "Durlar.uz💎",
+ "kanal": "durlaruz",
+ "ava": "img/ava.jpg",
+ "accent": "#A1171D",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "12146",
+   "nom": "Snelni zarli",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Snelni zarli",
+   "turkum": "Furnitura",
+   "rasm": "img/12146.jpg"
+  },
+  {
+   "id": "12143",
+   "nom": "Lenta arganza",
+   "narx": "25 000 so'm",
+   "narx_son": 25000,
+   "tavsif": "Lenta arganza, pachkada 8 metr.",
+   "turkum": "Lenta",
+   "rasm": "img/12143.jpg"
+  },
+  {
+   "id": "12134",
+   "nom": "Luks sm kotta",
+   "narx": "35 000 so'm",
+   "narx_son": 35000,
+   "tavsif": "Luks sm kotta, 4-5 razmer.",
+   "turkum": "Ip",
+   "rasm": "img/12134.jpg"
+  },
+  {
+   "id": "12098",
+   "nom": "Zarli kant",
+   "narx": "50 000 so'm",
+   "narx_son": 50000,
+   "tavsif": "Zarli kant, pachkada 35 metr.",
+   "turkum": "Kant",
+   "rasm": "img/12098.jpg"
+  },
+  {
+   "id": "12079",
+   "nom": "Bisser xitoy teshigi kotta",
+   "narx": "25 000 so'm",
+   "narx_son": 25000,
+   "tavsif": "Bisser xitoy teshigi kotta, pachkada 100 gr.",
+   "turkum": "Bisser",
+   "rasm": "img/12079.jpg"
+  },
+  {
+   "id": "12166",
+   "nom": "Yengicha brend yozuvlar",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Yengicha brend yozuvlar keldi.",
+   "turkum": "Aksessuar",
+   "rasm": "img/12166.jpg"
+  }
+ ]
+}
