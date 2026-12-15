@@ -1,0 +1,63 @@
+{
+ "dokon": "ATIGI",
+ "kanal": "atigi_uzb",
+ "ava": "img/ava.jpg",
+ "accent": "#A99918",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "7170",
+   "nom": "Harry Potter nabor",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Harry Potter to'plami, chegirma narxi 99 000 so'm (oldingi narx 110 000).",
+   "turkum": "To'plam",
+   "rasm": "img/7170.jpg"
+  },
+  {
+   "id": "7169",
+   "nom": "Harry Potter 3 talik nabor",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Harry Potter 3 talik ikkinchi nabor, chegirma narxi 49 000 so'm (oldingi narx 60 000).",
+   "turkum": "To'plam",
+   "rasm": "img/7169.jpg"
+  },
+  {
+   "id": "7167",
+   "nom": "Model Car",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Qizil rangli Coca-Cola mashinasi, o'yinchoq model avtomobil.",
+   "turkum": "O'yinchoq",
+   "rasm": "img/7167.jpg"
+  },
+  {
+   "id": "7164",
+   "nom": "Harry Potter daftar va albomlar",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Harry Potter rasmli daftarlar va albomlar to'plami.",
+   "turkum": "Kantselyariya",
+   "rasm": "img/7164.jpg"
+  },
+  {
+   "id": "7159",
+   "nom": "Baxtni Yo'qotgan Joydan Izlamang — Beyhan Budak",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Beyhan Budakning motivatsion kitobi.",
+   "turkum": "Kitob",
+   "rasm": "img/7159.jpg"
+  },
+  {
+   "id": "7147",
+   "nom": "Kurtka",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "1,5 mln dan ortiq mahsulot 534 000 so'mga sotilmoqda.",
+   "turkum": "Kiyim",
+   "rasm": "img/7147.jpg"
+  }
+ ]
+}
