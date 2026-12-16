@@ -1,0 +1,63 @@
+{
+ "dokon": "KITOBDOR",
+ "kanal": "kitobdornashr",
+ "ava": "img/ava.jpg",
+ "accent": "#269B6E",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "5354",
+   "nom": "Ona yig'lamasin — Nozimjon Hoshimjon, Xurshid Ma'ruf",
+   "narx": "30 000 so'm",
+   "narx_son": 30000,
+   "tavsif": "Ibratli hikoyalar, islom olamidagi ulug' shaxslar va Allohning mo'jizalari haqida kitob.",
+   "turkum": "Diniy kitob",
+   "rasm": "img/5354.jpg"
+  },
+  {
+   "id": "5335",
+   "nom": "Tilla telpak xangomasi — Shoniyoz Meliboyev",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Tilla tangalarga to'la ko'zacha topib olgan Bozorboy aka haqida qiziqarli asar.",
+   "turkum": "Badiiy kitob",
+   "rasm": "img/5335.jpg"
+  },
+  {
+   "id": "5330",
+   "nom": "Tiriklik suvi — Erkin Malik",
+   "narx": "50 000 so'm",
+   "narx_son": 50000,
+   "tavsif": "Yozuvchi Erkin Malikning hikmatli fikrlar va nasihatlarga boy kitobi.",
+   "turkum": "Badiiy kitob",
+   "rasm": "img/5330.jpg"
+  },
+  {
+   "id": "5320",
+   "nom": "Telefonda aytilgan ertaklar — Janni Rodari",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Otasi telefonda aytib beradigan 34 ta g'ayrioddiy hikoyadan iborat to'plam.",
+   "turkum": "Bolalar kitobi",
+   "rasm": "img/5320.jpg"
+  },
+  {
+   "id": "5309",
+   "nom": "Bayramdan boshqa kunlar — Erkin A'zam",
+   "narx": "35 000 so'm",
+   "narx_son": 35000,
+   "tavsif": "Erkin A'zamning asarlari qatoridagi «Bayramdan boshqa kunlar» kitobi.",
+   "turkum": "Badiiy kitob",
+   "rasm": "img/5309.jpg"
+  },
+  {
+   "id": "5359",
+   "nom": "Inglizcha-o'zbekcha lug'at — Behzod Muvdinov",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Chet tilini o'rganishda yordam beradigan 100 mingdan ortiq so'z va iboralar lug'ati.",
+   "turkum": "Lug'at",
+   "rasm": "img/5359.jpg"
+  }
+ ]
+}
