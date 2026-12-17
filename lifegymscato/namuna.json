@@ -1,0 +1,63 @@
+{
+ "dokon": "Scato by Life GYM (Qumariq)",
+ "kanal": "lifegymuzb",
+ "ava": "img/ava.jpg",
+ "accent": "#18A935",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "6187",
+   "nom": "Ayollar kurtkasi",
+   "narx": "250 000 so'm",
+   "narx_son": 250000,
+   "tavsif": "Ayollar uchun issiq qishki kurtka.",
+   "turkum": "Kurtka",
+   "rasm": "img/6187.jpg"
+  },
+  {
+   "id": "6186",
+   "nom": "Ayollar kurtkasi (qora)",
+   "narx": "250 000 so'm",
+   "narx_son": 250000,
+   "tavsif": "Ayollar uchun qora rangdagi qishki kurtka.",
+   "turkum": "Kurtka",
+   "rasm": "img/6186.jpg"
+  },
+  {
+   "id": "6181",
+   "nom": "Hitoy premium pidjak",
+   "narx": "150 000 so'm",
+   "narx_son": 150000,
+   "tavsif": "Hitoyning premium sifatidagi mahsuloti, M razmeri 85-95 kg ga to'g'ri keladi.",
+   "turkum": "Pidjak",
+   "rasm": "img/6181.jpg"
+  },
+  {
+   "id": "6172",
+   "nom": "Super Clay plastilin",
+   "narx": "5 000 so'm",
+   "narx_son": 5000,
+   "tavsif": "Hamyonbop narxdagi turli xil o'yinchoqlar, 1 pachkasi 5000 so'm.",
+   "turkum": "O'yinchoq",
+   "rasm": "img/6172.jpg"
+  },
+  {
+   "id": "6171",
+   "nom": "Uy shippagi",
+   "narx": "44 000 so'm",
+   "narx_son": 44000,
+   "tavsif": "2 ta olsangiz 1 jufti 44.000 so'mdan, razmeri 40-46.",
+   "turkum": "Shippak",
+   "rasm": "img/6171.jpg"
+  },
+  {
+   "id": "6126",
+   "nom": "Stanley termos",
+   "narx": "210 000 so'm",
+   "narx_son": 210000,
+   "tavsif": "Yangi STANLEY va SMEG termozlar keldi, 1.5L 210.000, 1.9L 245.000 so'm.",
+   "turkum": "Termos",
+   "rasm": "img/6126.jpg"
+  }
+ ]
+}
