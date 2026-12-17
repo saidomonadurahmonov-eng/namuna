@@ -1,0 +1,63 @@
+{
+ "dokon": "Nodira Solnishko",
+ "kanal": "nodirasolnishko",
+ "ava": "img/ava.jpg",
+ "accent": "#A91D18",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "43610",
+   "nom": "A Little Frog Hanging Clothes",
+   "narx": "75 000 so'm",
+   "narx_son": 75000,
+   "tavsif": "Kiyim osib qo'yishni o'rgatadigan sifatli yog'ochdan ishlangan o'yin.",
+   "turkum": "Taxta o'yin",
+   "rasm": "img/43610.jpg"
+  },
+  {
+   "id": "43607",
+   "nom": "Kiyintirish taxta",
+   "narx": "35 000 so'm",
+   "narx_son": 35000,
+   "tavsif": "Bolalarni kiyintirish uchun sifatli yog'ochdan ishlangan taxta o'yin.",
+   "turkum": "Taxta o'yin",
+   "rasm": "img/43607.jpg"
+  },
+  {
+   "id": "43545",
+   "nom": "Ichki a'zolar",
+   "narx": "20 000 so'm",
+   "narx_son": 20000,
+   "tavsif": "Inson ichki a'zolarini o'rgatadigan sifatli yog'ochdan ishlangan taxta.",
+   "turkum": "Taxta o'yin",
+   "rasm": "img/43545.jpg"
+  },
+  {
+   "id": "43524",
+   "nom": "Bosh miyya 4D modeli",
+   "narx": "75 000 so'm",
+   "narx_son": 75000,
+   "tavsif": "Bolalarda bosh miya tuzilishi haqida tushuncha beradigan interaktiv o'yin.",
+   "turkum": "Model",
+   "rasm": "img/43524.jpg"
+  },
+  {
+   "id": "43515",
+   "nom": "Body",
+   "narx": "100 000 so'm",
+   "narx_son": 100000,
+   "tavsif": "Inson tanasi anatomik modeli.",
+   "turkum": "Model",
+   "rasm": "img/43515.jpg"
+  },
+  {
+   "id": "43493",
+   "nom": "Tikuv mashinasi",
+   "narx": "60 000 so'm",
+   "narx_son": 60000,
+   "tavsif": "Mayda motorika va tasavvurni rivojlantiradigan plastmassa bolalar tikuv mashinasi.",
+   "turkum": "O'yinchoq",
+   "rasm": "img/43493.jpg"
+  }
+ ]
+}
