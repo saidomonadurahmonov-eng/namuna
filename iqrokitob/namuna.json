@@ -1,0 +1,63 @@
+{
+ "dokon": "🇺🇿IQRO kitoblar | Rasmiy kanal",
+ "kanal": "iqro_kitob",
+ "ava": "img/ava.jpg",
+ "accent": "#976729",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "11452",
+   "nom": "Qalbingni haromdan saqla — Merve O'zjan",
+   "narx": "78 000 so'm",
+   "narx_son": 78000,
+   "tavsif": "Ishq safari kutilmagan sinovlarga yuz tutadigan yumshoq muqovali, 638 betlik kitob.",
+   "turkum": "Roman",
+   "rasm": "img/11452.jpg"
+  },
+  {
+   "id": "11377",
+   "nom": "Qur'oni Karim va sunnatda kelgan ijobat duolar",
+   "narx": "75 000 so'm",
+   "narx_son": 75000,
+   "tavsif": "Yilning har bir kuni uchun bittadan duo jamlangan, qattiq muqovali kitob.",
+   "turkum": "Diniy",
+   "rasm": "img/11377.jpg"
+  },
+  {
+   "id": "11450",
+   "nom": "Tanasiz aql — Ahmad Xolid Tavfiq",
+   "narx": "75 000 so'm",
+   "narx_son": 75000,
+   "tavsif": "Avtohalokatdan keyin nogironlar aravachasida qolgan Islom Fathiy haqidagi asar.",
+   "turkum": "Roman",
+   "rasm": "img/11450.jpg"
+  },
+  {
+   "id": "11439",
+   "nom": "Bahonalarga o'rin yo'q! — Brayan Treysi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Shaxsiy intizom kuchi va muvaffaqiyatga erishishning 21 yo'li haqida kitob.",
+   "turkum": "Rivojlanish",
+   "rasm": "img/11439.jpg"
+  },
+  {
+   "id": "11416",
+   "nom": "Maxfiy jamiyat — Robert Luis Stivenson",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Yangi kitoblar qatorida sotuvga chiqqan Stivensonning sirli asari.",
+   "turkum": "Detektiv",
+   "rasm": "img/11416.jpg"
+  },
+  {
+   "id": "11408",
+   "nom": "Milliy sertifikat Matematika (Diagnostik testlar)",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Milliy sertifikatga tayyorlanish uchun matematikadan diagnostik testlar to'plami.",
+   "turkum": "Test to'plami",
+   "rasm": "img/11408.jpg"
+  }
+ ]
+}
