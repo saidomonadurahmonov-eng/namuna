@@ -1,0 +1,63 @@
+{
+ "dokon": "ZARA OPTOM PINYUAR",
+ "kanal": "zaraoptompinni",
+ "ava": "img/ava.jpg",
+ "accent": "#A6173D",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "89842",
+   "nom": "2 kishilik Xitoy Argenal Emen to'plami",
+   "narx": "190 000 so'm",
+   "narx_son": 190000,
+   "tavsif": "2 kishilik Xitoy Argenal Emen brendi, podadiyalnik, prostina va 2 ta navlochka bilan.",
+   "turkum": "Uy tekstili",
+   "rasm": "img/89842.jpg"
+  },
+  {
+   "id": "89831",
+   "nom": "Baxmal xalat",
+   "narx": "170 000 so'm",
+   "narx_son": 170000,
+   "tavsif": "Lasagrada materialidan tikilgan, razmerli baxmal xalat.",
+   "turkum": "Kiyim",
+   "rasm": "img/89831.jpg"
+  },
+  {
+   "id": "89770",
+   "nom": "Qo'l sochig'i",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Xitoy original gulchali qo'l sochig'i, donasi 13 ming, jupi 25 ming.",
+   "turkum": "Uy tekstili",
+   "rasm": "img/89770.jpg"
+  },
+  {
+   "id": "89764",
+   "nom": "Büstgalter",
+   "narx": "55 000 so'm",
+   "narx_son": 55000,
+   "tavsif": "Razmerlari 80, 85, 90, 95 C bo'lgan büstgalter.",
+   "turkum": "Ichki kiyim",
+   "rasm": "img/89764.jpg"
+  },
+  {
+   "id": "89772",
+   "nom": "Bosh sochiq",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Xitoy bosh sochig'i, gulli naqshli.",
+   "turkum": "Uy tekstili",
+   "rasm": "img/89772.jpg"
+  },
+  {
+   "id": "89840",
+   "nom": "Ayollar mayka",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Turli rangdagi ayollar maykasi, 40 dona, adminga 38.",
+   "turkum": "Ichki kiyim",
+   "rasm": "img/89840.jpg"
+  }
+ ]
+}
