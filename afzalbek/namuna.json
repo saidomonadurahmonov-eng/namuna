@@ -1,0 +1,63 @@
+{
+ "dokon": "afzalbek.holmatov",
+ "kanal": "afzalbekholmatov7",
+ "ava": "img/ava.jpg",
+ "accent": "#A95E18",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "20864",
+   "nom": "iPhone 14 Pro 128GB Purple",
+   "narx": "459 $",
+   "narx_son": null,
+   "tavsif": "Ideal holat, 128GB, batareya 81%, IMEI ro'yxatdan o'tgan, nasiyaga beriladi.",
+   "turkum": null,
+   "rasm": "img/20864.jpg"
+  },
+  {
+   "id": "20852",
+   "nom": "iPhone 12 mini 128GB Blue",
+   "narx": "145 $",
+   "narx_son": null,
+   "tavsif": "Yaxshi holat, 128GB, batareya 74%, IMEI ro'yxatdan o'tgan, nasiyaga beriladi.",
+   "turkum": null,
+   "rasm": "img/20852.jpg"
+  },
+  {
+   "id": "20849",
+   "nom": "iPhone 13 Pro Max 256GB Green",
+   "narx": "459 $",
+   "narx_son": null,
+   "tavsif": "Ideal holat, 256GB, batareya 89%, IMEI ro'yxatdan o'tgan, nasiyaga beriladi.",
+   "turkum": null,
+   "rasm": "img/20849.jpg"
+  },
+  {
+   "id": "20846",
+   "nom": "iPhone 12 Pro Max 128GB Blue",
+   "narx": "319 $",
+   "narx_son": null,
+   "tavsif": "Ideal holat, 128GB, batareya 100% (usileny), IMEI ro'yxatdan o'tgan.",
+   "turkum": null,
+   "rasm": "img/20846.jpg"
+  },
+  {
+   "id": "20834",
+   "nom": "iPhone 17 Pro 256GB Orange",
+   "narx": "919 $",
+   "narx_son": null,
+   "tavsif": "Zo'r holat, 256GB, batareya 93%, IMEI ro'yxatdan o'tgan, nasiyaga beriladi.",
+   "turkum": null,
+   "rasm": "img/20834.jpg"
+  },
+  {
+   "id": "20831",
+   "nom": "iPhone 15 Pro 256GB Black",
+   "narx": "519 $",
+   "narx_son": null,
+   "tavsif": "Karobkasi bor, kamerasi almashgan, 256GB, batareya 90%, nasiyaga beriladi.",
+   "turkum": null,
+   "rasm": "img/20831.jpg"
+  }
+ ]
+}
