@@ -1,0 +1,63 @@
+{
+ "dokon": "Ahzab Market",
+ "kanal": "ahzabmarket",
+ "ava": "img/ava.jpg",
+ "accent": "#1C6857",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "913",
+   "nom": "Oneplus Turbo 6X",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "6.72\" IPS LCD displey, Dimensity 7360 chip, 7000 mA/soat batareya, Android 16.",
+   "turkum": null,
+   "rasm": "img/913.jpg"
+  },
+  {
+   "id": "932",
+   "nom": "Redmi K100 Pro",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "6,59\" AMOLED displey, Snapdragon 8 Elite Gen 5 V, 200 MP kamera, 8580 mA/soat.",
+   "turkum": null,
+   "rasm": "img/932.jpg"
+  },
+  {
+   "id": "953",
+   "nom": "Oneplus 16",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "6.78\" AMOLED displey, Snapdragon 8 Elite Ext. Gen 6, 200 MP kamera, 9000 mA/soat.",
+   "turkum": null,
+   "rasm": "img/953.jpg"
+  },
+  {
+   "id": "955",
+   "nom": "iQOO 16",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "6.85\" AMOLED displey, Snapdragon 8 Elite Ext. Gen 6, 3 ta 50 MP kamera, 8400 mA/soat.",
+   "turkum": null,
+   "rasm": "img/955.jpg"
+  },
+  {
+   "id": "965",
+   "nom": "Honor Magic 9 SE",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "6,81\" OLED displey, Snapdragon 8 Elite Gen 5, 200 MP kamera, 11000 mA/soat batareya.",
+   "turkum": null,
+   "rasm": "img/965.jpg"
+  },
+  {
+   "id": "949",
+   "nom": "Vivo X500",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "6.59\" AMOLED displey, Dimensity 9600M chip, 3 ta kamera, 7500 mA/soat batareya.",
+   "turkum": null,
+   "rasm": "img/949.jpg"
+  }
+ ]
+}
