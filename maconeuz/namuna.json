@@ -1,0 +1,63 @@
+{
+ "dokon": "MacOne.Uz Kanal🔥",
+ "kanal": "MacOneUz",
+ "ava": "img/ava.jpg",
+ "accent": "#0E8388",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "2006",
+   "nom": "iPhone 12 Pro (B/U)",
+   "narx": "280 $",
+   "narx_son": null,
+   "tavsif": "256GB, Gold, batareya 78%, sim, quti bor.",
+   "turkum": "Smartfon",
+   "rasm": "img/2006.jpg"
+  },
+  {
+   "id": "2005",
+   "nom": "Ray-Ban Meta Wayfarer gen 2",
+   "narx": "260 $",
+   "narx_son": null,
+   "tavsif": "Foto va video olish, ovozli boshqaruv, B/U, yaxshi holatda.",
+   "turkum": "Aqlli ko'zoynak",
+   "rasm": "img/2005.jpg"
+  },
+  {
+   "id": "1995",
+   "nom": "iPhone 14 (B/U)",
+   "narx": "405 $",
+   "narx_son": null,
+   "tavsif": "128GB, midnight, batareya 78%, sim, quti bor.",
+   "turkum": "Smartfon",
+   "rasm": "img/1995.jpg"
+  },
+  {
+   "id": "1994",
+   "nom": "iPhone 16 Pro (B/U)",
+   "narx": "820 $",
+   "narx_son": null,
+   "tavsif": "256GB, Desert, batareya 92%, sim, quti bor.",
+   "turkum": "Smartfon",
+   "rasm": "img/1994.jpg"
+  },
+  {
+   "id": "1990",
+   "nom": "iPhone 17 Pro Max (B/U)",
+   "narx": "1130 $",
+   "narx_son": null,
+   "tavsif": "256GB, Blue, batareya 93%, sim+esim, quti bor.",
+   "turkum": "Smartfon",
+   "rasm": "img/1990.jpg"
+  },
+  {
+   "id": "1993",
+   "nom": "iPhone 16 Pro Max (B/U)",
+   "narx": "860 $",
+   "narx_son": null,
+   "tavsif": "256GB, Desert, batareya 88%, sim, quti bor.",
+   "turkum": "Smartfon",
+   "rasm": "img/1993.jpg"
+  }
+ ]
+}
