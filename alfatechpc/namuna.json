@@ -1,0 +1,63 @@
+{
+ "dokon": "ALFATECH_PC",
+ "kanal": "alfacomputers",
+ "ava": "img/ava.jpg",
+ "accent": "#0E8388",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "2544",
+   "nom": "Tayyor Gaming PC Ryzen 5 5600X RTX 5060",
+   "narx": "890$",
+   "narx_son": null,
+   "tavsif": "Ryzen 5 5600X, 16GB DDR4, 512GB NVMe SSD va RTX 5060 8GB li tayyor gaming kompyuter.",
+   "turkum": "Kompyuter",
+   "rasm": "img/2544.jpg"
+  },
+  {
+   "id": "2540",
+   "nom": "PELADN RTX 4060 8GB Armour 2X",
+   "narx": "420$",
+   "narx_son": null,
+   "tavsif": "8GB GDDR6 xotirali, DLSS 3 va Ray Tracing qo'llab-quvvatlaydigan kuchli gaming videokarta.",
+   "turkum": "Videokarta",
+   "rasm": "img/2540.jpg"
+  },
+  {
+   "id": "2525",
+   "nom": "MSI MAG 274QP QD-OLED X24",
+   "narx": "400$",
+   "narx_son": null,
+   "tavsif": "2K 240Hz OLED monitor, stendi bilan birga.",
+   "turkum": "Monitor",
+   "rasm": "img/2525.jpg"
+  },
+  {
+   "id": "2522",
+   "nom": "AORUS RTX 5090 Master 32GB",
+   "narx": "8150$",
+   "narx_son": null,
+   "tavsif": "AORUS 5090 32GB videokarta.",
+   "turkum": "Videokarta",
+   "rasm": "img/2522.jpg"
+  },
+  {
+   "id": "2506",
+   "nom": "Gigabyte B650M Gaming WiFi DDR5",
+   "narx": "108$",
+   "narx_son": null,
+   "tavsif": "Yangi Gigabyte B650M Gaming WiFi DDR5 anakart, 6 oy kafolat bilan.",
+   "turkum": "Anakart",
+   "rasm": "img/2506.jpg"
+  },
+  {
+   "id": "2523",
+   "nom": "Tayyor sborka R5 9600X RTX 5060",
+   "narx": "1.540$",
+   "narx_son": null,
+   "tavsif": "R5 9600X, DDR5 32GB, 1TB NVMe va RTX 5060 8GB li tayyor kompyuter sborkasi.",
+   "turkum": "Kompyuter",
+   "rasm": "img/2523.jpg"
+  }
+ ]
+}
