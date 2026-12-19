@@ -1,0 +1,63 @@
+{
+ "dokon": "🌹 GULLAR DOKONI 🌹",
+ "kanal": "Gular",
+ "ava": "img/ava.jpg",
+ "accent": "#7AA918",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "2362",
+   "nom": "Oq krizantema guldastasi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Toshkent bo'ylab dastavka bor, murojaat uchun telefon raqamlari ko'rsatilgan.",
+   "turkum": "Guldasta",
+   "rasm": "img/2362.jpg"
+  },
+  {
+   "id": "2328",
+   "nom": "Qizil atirgul va romashka guldastasi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Toshkent bo'ylab dastavka bor, murojaat uchun telefon raqamlari ko'rsatilgan.",
+   "turkum": "Guldasta",
+   "rasm": "img/2328.jpg"
+  },
+  {
+   "id": "2317",
+   "nom": "Atirgullar qutisi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Toshkent bo'ylab dastavka bor, murojaat uchun telefon raqamlari ko'rsatilgan.",
+   "turkum": "Gul qutisi",
+   "rasm": "img/2317.jpg"
+  },
+  {
+   "id": "2299",
+   "nom": "Pushti atirgul savati",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Toshkent bo'ylab dastavka bor, murojaat uchun telefon raqamlari ko'rsatilgan.",
+   "turkum": "Gul savati",
+   "rasm": "img/2299.jpg"
+  },
+  {
+   "id": "2282",
+   "nom": "Pion atirgul va alstromeriya guldastasi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Toshkent bo'ylab dastavka bor, murojaat uchun telefon raqamlari ko'rsatilgan.",
+   "turkum": "Guldasta",
+   "rasm": "img/2282.jpg"
+  },
+  {
+   "id": "2369",
+   "nom": "Rang-barang bahor guldastasi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Toshkent bo'ylab dastavka bor, murojaat uchun telefon raqamlari ko'rsatilgan.",
+   "turkum": "Guldasta",
+   "rasm": "img/2369.jpg"
+  }
+ ]
+}
