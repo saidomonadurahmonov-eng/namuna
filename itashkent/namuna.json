@@ -1,0 +1,63 @@
+{
+ "dokon": "iTashkent Express 🇺🇿🇺🇸📢",
+ "kanal": "itashkent_express",
+ "ava": "img/ava.jpg",
+ "accent": "#A92D18",
+ "kiril": true,
+ "mahsulotlar": [
+  {
+   "id": "2714",
+   "nom": "Dyson PH05",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Оригинальный Dyson PH05: очищает, увлажняет и охлаждает воздух.",
+   "turkum": "Maishiy texnika",
+   "rasm": "img/2714.jpg"
+  },
+  {
+   "id": "2711",
+   "nom": "MacBook Pro 16\" M4 Max",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Рабочая станция в рюкзаке: M4 Max 16 CPU/40 GPU/64GB/4TB.",
+   "turkum": "Noutbuk",
+   "rasm": "img/2711.jpg"
+  },
+  {
+   "id": "2707",
+   "nom": "iMac 24\" M4",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "iMac 24” на процессоре M4, 24/512GB, Silver/Blue — для офиса и работы.",
+   "turkum": "Kompyuter",
+   "rasm": "img/2707.jpg"
+  },
+  {
+   "id": "2713",
+   "nom": "iPhone Air",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "iPhone Air — для тех, кто ценит лёгкость, стиль и комфорт каждый день.",
+   "turkum": "Smartfon",
+   "rasm": "img/2713.jpg"
+  },
+  {
+   "id": "2724",
+   "nom": "PlayStation 5",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Консоль 9-го поколения с быстрым SSD, 4K-графикой и контроллером DualSense.",
+   "turkum": "O'yin konsoli",
+   "rasm": "img/2724.jpg"
+  },
+  {
+   "id": "2718",
+   "nom": "Whoop Peak / Whoop Life",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Умный браслет Whoop: медицинские показатели, контроль сердца, анализ сна и нагрузки.",
+   "turkum": "Aqlli bilaguzuk",
+   "rasm": "img/2718.jpg"
+  }
+ ]
+}
