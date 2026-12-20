@@ -1,0 +1,45 @@
+{
+ "dokon": "Teek_uzb",
+ "kanal": "teek_uzb",
+ "ava": "img/ava.jpg",
+ "accent": "#A98D18",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "4240",
+   "nom": "Kurtka",
+   "narx": "1 650 000 so'm",
+   "narx_son": 1650000,
+   "tavsif": "New Collection 2024: kapyushonli kurtka.",
+   "turkum": null,
+   "rasm": "img/4240.jpg"
+  },
+  {
+   "id": "4245",
+   "nom": "Kardigan",
+   "narx": "550 000 so'm",
+   "narx_son": 550000,
+   "tavsif": "New Collection 2024: kardigan va amerikanka.",
+   "turkum": null,
+   "rasm": "img/4245.jpg"
+  },
+  {
+   "id": "4243",
+   "nom": "Amerikanka",
+   "narx": "550 000 so'm",
+   "narx_son": 550000,
+   "tavsif": "New Collection 2024: kardigan va amerikanka.",
+   "turkum": null,
+   "rasm": "img/4243.jpg"
+  },
+  {
+   "id": "4242",
+   "nom": "Kardigan (qora)",
+   "narx": "550 000 so'm",
+   "narx_son": 550000,
+   "tavsif": "New Collection 2024: kardigan va amerikanka.",
+   "turkum": null,
+   "rasm": "img/4242.jpg"
+  }
+ ]
+}
