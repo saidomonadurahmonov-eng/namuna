@@ -1,0 +1,63 @@
+{
+ "dokon": "Amir Store",
+ "kanal": "amirstore_uz",
+ "ava": "img/ava.jpg",
+ "accent": "#0E8388",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "2654",
+   "nom": "Apple Vision Pro M5 1TB",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Vision Pro bilan kino tomosha qiling, ishlang, o'yin o'ynang va virtual olamga sho'ng'ing.",
+   "turkum": "Virtual haqiqat",
+   "rasm": "img/2654.jpg"
+  },
+  {
+   "id": "2645",
+   "nom": "HomePod mini Gen 2 2026",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Apple HomePod mini Gen 2, 2026 yil modeli.",
+   "turkum": "Smart kolonka",
+   "rasm": "img/2645.jpg"
+  },
+  {
+   "id": "2647",
+   "nom": "Wayfarer Gen 2",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Wayfarer Gen 2, matte black ramka, polar gradient graphite linzalar.",
+   "turkum": "Smart ko'zoynak",
+   "rasm": "img/2647.jpg"
+  },
+  {
+   "id": "2650",
+   "nom": "Meta Quest Pro 256Gb",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Meta Quest Pro virtual haqiqat shlemi, 256 Gb xotira.",
+   "turkum": "Virtual haqiqat",
+   "rasm": "img/2650.jpg"
+  },
+  {
+   "id": "2656",
+   "nom": "Magic Keyboard Type-C Black",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Magic Keyboard Type-C, qora rangda.",
+   "turkum": "Klaviatura",
+   "rasm": "img/2656.jpg"
+  },
+  {
+   "id": "2657",
+   "nom": "Apple iPhone Air Battery MagSafe",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Apple iPhone Air uchun MagSafe batareya.",
+   "turkum": "Quvvat banki",
+   "rasm": "img/2657.jpg"
+  }
+ ]
+}
