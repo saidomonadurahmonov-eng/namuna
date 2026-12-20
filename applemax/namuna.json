@@ -1,0 +1,63 @@
+{
+ "dokon": "APPLE MAX",
+ "kanal": "applemax0",
+ "ava": "img/ava.jpg",
+ "accent": "#0E8388",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "9680",
+   "nom": "Samsung S25 Ultra 256GB",
+   "narx": "8 530 000 so'm",
+   "narx_son": 8530000,
+   "tavsif": "Samsung S25 Ultra, 256GB, blue, holati 10/9.5, qutisi bor, 30 kun garantiya.",
+   "turkum": null,
+   "rasm": "img/9680.jpg"
+  },
+  {
+   "id": "9679",
+   "nom": "Apple 16 Pro Max 256GB",
+   "narx": "10 065 000 so'm",
+   "narx_son": 10065000,
+   "tavsif": "Apple 16 Pro Max, 256GB, desert rangi, batareya 90, holati 10/9.8, 30 kun garantiya.",
+   "turkum": null,
+   "rasm": "img/9679.jpg"
+  },
+  {
+   "id": "9677",
+   "nom": "Apple 15 Pro Max 256GB",
+   "narx": "8 405 000 so'm",
+   "narx_son": 8405000,
+   "tavsif": "Apple 15 Pro Max, 256GB, natural rangi, batareya 82, holati 10/9.5, qutisi bor.",
+   "turkum": null,
+   "rasm": "img/9677.jpg"
+  },
+  {
+   "id": "9672",
+   "nom": "Samsung S24 512GB",
+   "narx": "4 210 000 so'm",
+   "narx_son": 4210000,
+   "tavsif": "Samsung S24, 512GB, purple rangi, holati 10/9.5, qutisiz, 30 kun garantiya.",
+   "turkum": null,
+   "rasm": "img/9672.jpg"
+  },
+  {
+   "id": "9670",
+   "nom": "Apple 17 Max 256GB",
+   "narx": "11 915 000 so'm",
+   "narx_son": 11915000,
+   "tavsif": "Apple 17 Max, 256GB, orange rangi, batareya 95, holati 10/9, to'liq holatda radnoy.",
+   "turkum": null,
+   "rasm": "img/9670.jpg"
+  },
+  {
+   "id": "9669",
+   "nom": "Apple 17 Air 256GB",
+   "narx": "10 080 000 so'm",
+   "narx_son": 10080000,
+   "tavsif": "Apple 17 Air, 256GB, silver rangi, holati 10/10, qutisi bor, to'liq holatda radnoy.",
+   "turkum": null,
+   "rasm": "img/9669.jpg"
+  }
+ ]
+}
