@@ -1,0 +1,63 @@
+{
+ "dokon": "Enter Computers",
+ "kanal": "entercomputers_uz",
+ "ava": "img/ava.jpg",
+ "accent": "#249D32",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "1945",
+   "nom": "HP Victus 15 (Ryzen 7 8845HS, RTX 4060)",
+   "narx": "1000$",
+   "narx_son": null,
+   "tavsif": "Gaming, dasturlash va video montaj uchun kuchli noutbuk, 15.6” FHD IPS 144Hz ekranli.",
+   "turkum": null,
+   "rasm": "img/1945.jpg"
+  },
+  {
+   "id": "1940",
+   "nom": "Lenovo IP Slim 3 14AHP10",
+   "narx": "545$",
+   "narx_son": null,
+   "tavsif": "O‘qish, dasturlash va ofis ishlari uchun ixcham va tezkor noutbuk.",
+   "turkum": null,
+   "rasm": "img/1940.jpg"
+  },
+  {
+   "id": "1938",
+   "nom": "MSI Modern 15",
+   "narx": "479$",
+   "narx_son": null,
+   "tavsif": "Kundalik ishlar va ofis uchun zamonaviy va qulay noutbuk, Core i3, 512GB SSD.",
+   "turkum": null,
+   "rasm": "img/1938.jpg"
+  },
+  {
+   "id": "1937",
+   "nom": "HP OmniBook X Flip 16",
+   "narx": "785$",
+   "narx_son": null,
+   "tavsif": "360° bukiladigan 16” 2K OLED sensorli ekranli 2-in-1 noutbuk.",
+   "turkum": null,
+   "rasm": "img/1937.jpg"
+  },
+  {
+   "id": "1932",
+   "nom": "Lenovo LOQ 15ARP10E",
+   "narx": "1035$",
+   "narx_son": null,
+   "tavsif": "Ryzen 7, RTX 4050 va 144Hz ekranli gaming va professional ishlar uchun noutbuk.",
+   "turkum": null,
+   "rasm": "img/1932.jpg"
+  },
+  {
+   "id": "1931",
+   "nom": "ASUS VivoBook X1504MA",
+   "narx": "595$",
+   "narx_son": null,
+   "tavsif": "O‘qish va ofis ishlari uchun zamonaviy noutbuk, 15.6” FHD ekran, 512GB SSD.",
+   "turkum": null,
+   "rasm": "img/1931.jpg"
+  }
+ ]
+}
