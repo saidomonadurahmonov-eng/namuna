@@ -1,0 +1,54 @@
+{
+ "dokon": " Mobile X (Namangan) 💻",
+ "kanal": "mobilex_nam",
+ "ava": "img/ava.jpg",
+ "accent": "#A96518",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "627",
+   "nom": "MacBook Air M4 (2025) Silver",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "13.6 dyuym Retina, 16GB/256GB SSD, batareya 100%, 25 sikl, Touch ID, original zaryadnik bilan.",
+   "turkum": null,
+   "rasm": "img/627.jpg"
+  },
+  {
+   "id": "641",
+   "nom": "MacBook Air M2 15 (2023)",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "15.3 dyuym Retina, 8GB/256GB SSD, batareya 97%, 33 sikl, Touch ID, FULLBOX komplekt.",
+   "turkum": null,
+   "rasm": "img/641.jpg"
+  },
+  {
+   "id": "621",
+   "nom": "MacBook Air M2 15 (2023) Midnight",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "15.3 dyuym Retina, 8GB/256GB SSD, batareya 91%, 350 sikl, Touch ID, FULLBOX komplekt.",
+   "turkum": null,
+   "rasm": "img/621.jpg"
+  },
+  {
+   "id": "639",
+   "nom": "MacBook Pro M1 (2020)",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "13.3 dyuym Retina, 8GB/256 SSD, batareya 83%, TouchBar va Touch ID, original zaryadnik bilan.",
+   "turkum": null,
+   "rasm": "img/639.jpg"
+  },
+  {
+   "id": "635",
+   "nom": "MacBook Air M1 (2020) Silver",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "13.3 dyuym Retina, 8GB/256GB SSD, batareya 100%, 51 sikl, Touch ID, FULLBOX komplekt.",
+   "turkum": null,
+   "rasm": "img/635.jpg"
+  }
+ ]
+}
