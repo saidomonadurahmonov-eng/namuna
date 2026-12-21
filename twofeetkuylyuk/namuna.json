@@ -1,0 +1,45 @@
+{
+ "dokon": "ДЕТСКАЯ ОБУВЬ👠👟 @Twofeet",
+ "kanal": "Twofeet91",
+ "ava": "img/ava.jpg",
+ "accent": "#55300C",
+ "kiril": true,
+ "mahsulotlar": [
+  {
+   "id": "5584",
+   "nom": "Кроссовки утеплённые, анатомические",
+   "narx": "270 000 so'm",
+   "narx_son": 270000,
+   "tavsif": "Утеплённые анатомические кроссовки, размеры 28–32.",
+   "turkum": null,
+   "rasm": "img/5584.jpg"
+  },
+  {
+   "id": "5582",
+   "nom": "Классические ботинки на меху",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Классические ботинки на меху, размеры 31–40.",
+   "turkum": null,
+   "rasm": "img/5582.jpg"
+  },
+  {
+   "id": "5579",
+   "nom": "Аляски",
+   "narx": "390 000 so'm",
+   "narx_son": 390000,
+   "tavsif": "Аляски, размеры 27–32.",
+   "turkum": null,
+   "rasm": "img/5579.jpg"
+  },
+  {
+   "id": "5569",
+   "nom": "Угги",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Угги, размеры 22–26 и 28–35.",
+   "turkum": null,
+   "rasm": "img/5569.jpg"
+  }
+ ]
+}
