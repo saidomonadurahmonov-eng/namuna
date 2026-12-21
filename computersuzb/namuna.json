@@ -1,0 +1,63 @@
+{
+ "dokon": "Computers UZ",
+ "kanal": "computersuzb",
+ "ava": "img/ava.jpg",
+ "accent": "#A9185C",
+ "kiril": true,
+ "mahsulotlar": [
+  {
+   "id": "25254",
+   "nom": "Legion IB660M i5-12400 RTX3060Ti + 25\" 280Hz",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Готовый игровой компьютер с монитором 25\" 280Hz IPS, не греется, не шумит.",
+   "turkum": "Kompyuter",
+   "rasm": "img/25254.jpg"
+  },
+  {
+   "id": "25250",
+   "nom": "Palit Dual RTX5060 8GB GDDR7",
+   "narx": "440$",
+   "narx_son": null,
+   "tavsif": "Видеокарта 8GB 128BIT GDDR7, не греется, не шумит, пломба есть.",
+   "turkum": "Videokarta",
+   "rasm": "img/25250.jpg"
+  },
+  {
+   "id": "25234",
+   "nom": "Asus Prime Z690-P + i7-12700 + ID-Cooling",
+   "narx": "301$",
+   "narx_son": null,
+   "tavsif": "Материнская плата DDR5 с процессором i7-12700 и кулером ID-Cooling SE-207-XT.",
+   "turkum": "Anakart",
+   "rasm": "img/25234.jpg"
+  },
+  {
+   "id": "25228",
+   "nom": "Cooler Master Case + 3-Fan",
+   "narx": "16$",
+   "narx_son": null,
+   "tavsif": "Корпус с 3 вентиляторами, боковая крышка акрил, есть царапина.",
+   "turkum": "Korpus",
+   "rasm": "img/25228.jpg"
+  },
+  {
+   "id": "25117",
+   "nom": "Toshiba Surveillance S300 4TB HDD",
+   "narx": "135$",
+   "narx_son": null,
+   "tavsif": "Жёсткий диск 4TB/5400rpm/250MB, Health 100%, мало использовался, цена за 1 шт.",
+   "turkum": "HDD",
+   "rasm": "img/25117.jpg"
+  },
+  {
+   "id": "25241",
+   "nom": "Внешний X3 1TB SSD",
+   "narx": "76$",
+   "narx_son": null,
+   "tavsif": "Внешний SSD на 1TB, Health 100%, мало работал.",
+   "turkum": "SSD",
+   "rasm": "img/25241.jpg"
+  }
+ ]
+}
