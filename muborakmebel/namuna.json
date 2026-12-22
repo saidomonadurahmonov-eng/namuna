@@ -1,0 +1,63 @@
+{
+ "dokon": "Muborak Mebel Fabrikasi",
+ "kanal": "muborakmebel1998",
+ "ava": "img/ava.jpg",
+ "accent": "#A98718",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "2915",
+   "nom": "Casa stullari",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Nozik oyoqlar va toza chiziqlar — yo'lak, mehmonxona yoki yotoqxona uchun ideal.",
+   "turkum": null,
+   "rasm": "img/2915.jpg"
+  },
+  {
+   "id": "2910",
+   "nom": "LUX-3 to'plami",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Muborak eksklyuziv mebellari: «LUX-3» to'plami.",
+   "turkum": null,
+   "rasm": "img/2910.jpg"
+  },
+  {
+   "id": "2903",
+   "nom": "LUX premium to'plami",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Muborak eksklyuziv mebellari: «LUX premium» to'plami.",
+   "turkum": null,
+   "rasm": "img/2903.jpg"
+  },
+  {
+   "id": "2877",
+   "nom": "Elegant yotoqxona to'plami",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Iliq ranglar va nafis geometrik naqshlar yotoqxonangizga o'zgacha ko'rinish beradi.",
+   "turkum": null,
+   "rasm": "img/2877.jpg"
+  },
+  {
+   "id": "2873",
+   "nom": "Stul Sonder va stol Lux",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Muborakdan yangi eksklyuziv mebellar: stul «Sonder», stol «Lux».",
+   "turkum": null,
+   "rasm": "img/2873.jpg"
+  },
+  {
+   "id": "2923",
+   "nom": "LUX-2 to'plami",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Har bir detal sokin hashamat va did bilan yaratilgan.",
+   "turkum": null,
+   "rasm": "img/2923.jpg"
+  }
+ ]
+}
