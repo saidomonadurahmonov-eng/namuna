@@ -1,0 +1,54 @@
+{
+ "dokon": "GILAMBOZOR",
+ "kanal": "gilambozor",
+ "ava": "img/ava.jpg",
+ "accent": "#9E7623",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "7581",
+   "nom": "Klassik uslubdagi tayyor gilam 4x5",
+   "narx": "3 600 000 so'm",
+   "narx_son": 3600000,
+   "tavsif": "Qalin va zich qilib to'qilgan, Samarqandda ishlab chiqarilgan, bepul yetkazib berish.",
+   "turkum": null,
+   "rasm": "img/7581.jpg"
+  },
+  {
+   "id": "7502",
+   "nom": "Hi-tech uslubdagi tayyor gilam 3x4",
+   "narx": "1 600 000 so'm",
+   "narx_son": 1600000,
+   "tavsif": "Qalin va o'rta zichlikda to'qilgan hi-tech uslubdagi gilam, bepul yetkazib berish.",
+   "turkum": null,
+   "rasm": "img/7502.jpg"
+  },
+  {
+   "id": "7509",
+   "nom": "Dumaloq shakldagi tayyor gilam 1.5x1.5",
+   "narx": "650 000 so'm",
+   "narx_son": 650000,
+   "tavsif": "Qalin va zich yumshoq ipdan to'qilgan dumaloq gilam, bepul yetkazib berish.",
+   "turkum": null,
+   "rasm": "img/7509.jpg"
+  },
+  {
+   "id": "7517",
+   "nom": "Oval shakldagi tayyor gilam 1x1.5",
+   "narx": "450 000 so'm",
+   "narx_son": 450000,
+   "tavsif": "Qalin va zich yumshoq ipdan to'qilgan kichik oval gilam, bepul yetkazib berish.",
+   "turkum": null,
+   "rasm": "img/7517.jpg"
+  },
+  {
+   "id": "7563",
+   "nom": "Klassik uslubdagi metrlik gilam",
+   "narx": "180 000 so'm",
+   "narx_son": 180000,
+   "tavsif": "Eni 2.5, 3, 3.5, 4 metr; qalin va zich to'qilgan, 1 m² narxi 180 000 so'm.",
+   "turkum": null,
+   "rasm": "img/7563.jpg"
+  }
+ ]
+}
