@@ -1,0 +1,63 @@
+{
+ "dokon": "Plum🤍",
+ "kanal": "kraplum",
+ "ava": "img/ava.jpg",
+ "accent": "#772A54",
+ "kiril": true,
+ "mahsulotlar": [
+  {
+   "id": "6876",
+   "nom": "On Cloud Cloudtilt Limited Edition",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "On cloud cloudtilt limited edition 170$✨",
+   "turkum": "Обувь",
+   "rasm": "img/6876.jpg"
+  },
+  {
+   "id": "6867",
+   "nom": "Платье в горошек миди Zara",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Платье в горошек длины миди с изумительным вырезом.",
+   "turkum": "Платье",
+   "rasm": "img/6867.jpg"
+  },
+  {
+   "id": "6874",
+   "nom": "Шелковая юбка Zara",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Невесомая шелковая юбка в самых сочных и трендовых расцветках, идеальна для жары.",
+   "turkum": "Юбка",
+   "rasm": "img/6874.jpg"
+  },
+  {
+   "id": "6863",
+   "nom": "Белое платье миди Zara",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Белое платье миди с воротником, подворачиваемыми рукавами и украшающим поясом на талии.",
+   "turkum": "Платье",
+   "rasm": "img/6863.jpg"
+  },
+  {
+   "id": "6872",
+   "nom": "Платье с вырезами на талии Mango",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Очень нежное и по-настоящему летнее платье с вырезами на талии.",
+   "turkum": "Платье",
+   "rasm": "img/6872.jpg"
+  },
+  {
+   "id": "6866",
+   "nom": "Жилет Zara",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Жилет в стиле 90-х, который носят вместо топа или блузы, как часть костюма.",
+   "turkum": "Жилет",
+   "rasm": "img/6866.jpg"
+  }
+ ]
+}
