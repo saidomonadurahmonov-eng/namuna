@@ -1,0 +1,63 @@
+{
+ "dokon": "Palazzo",
+ "kanal": "Palazzomobilyaa",
+ "ava": "img/ava.jpg",
+ "accent": "#8D4134",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "1766",
+   "nom": "Sultan mehmonxona to'plami",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Katta stol, 14 kishilik stul, ko'zguli komod va gorkadan iborat naqshli mehmonxona to'plami.",
+   "turkum": "Mehmonxona",
+   "rasm": "img/1766.jpg"
+  },
+  {
+   "id": "1765",
+   "nom": "Premium mebellar to'plami",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Nafis ranglar uyg'unligi va eksklyuziv dizayndagi premium sifatli mebellar to'plami.",
+   "turkum": "Mehmonxona",
+   "rasm": "img/1765.jpg"
+  },
+  {
+   "id": "1762",
+   "nom": "Qora-zarhal mehmonxona to'plami",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "O'ymakor naqshlar, zarhal bezaklar va qora rangli mehmonxona mebellari to'plami.",
+   "turkum": "Mehmonxona",
+   "rasm": "img/1762.jpg"
+  },
+  {
+   "id": "1761",
+   "nom": "Oq yotoqxona to'plami",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Eng sifatli homashyodan tayyorlangan yorqin oq rangdagi premium mebel to'plami.",
+   "turkum": "Yotoqxona",
+   "rasm": "img/1761.jpg"
+  },
+  {
+   "id": "1757",
+   "nom": "Yumshoq mebellar to'plami",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Palazzo'ning yangi kolleksiyasi: yumshoq, jozibador va did bilan ishlangan yumshoq mebellar.",
+   "turkum": "Yumshoq mebel",
+   "rasm": "img/1757.jpg"
+  },
+  {
+   "id": "1751",
+   "nom": "Naqshli yotoqxona to'plami",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Nafis naqshlar, zamonaviy uslub va bejirim detallarga ega shinam yotoqxona mebeli.",
+   "turkum": "Yotoqxona",
+   "rasm": "img/1751.jpg"
+  }
+ ]
+}
