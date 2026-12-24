@@ -1,0 +1,63 @@
+{
+ "dokon": "Turkiye E-4 D-80 Do’kon",
+ "kanal": "turkiye_u",
+ "ava": "img/ava.jpg",
+ "accent": "#771018",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "1240",
+   "nom": "Ranforce mato, kulrang naqshli",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "100% tabiiy paxta, havo o‘tkazuvchan, eni 240 sm, Turkiya.",
+   "turkum": null,
+   "rasm": "img/1240.jpg"
+  },
+  {
+   "id": "1235",
+   "nom": "Digital Satin (Mercerized) mato",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "100% Lux Cotton, Digital Satin, eni 2.40 sm, Made in Türkiye.",
+   "turkum": null,
+   "rasm": "img/1235.jpg"
+  },
+  {
+   "id": "1231",
+   "nom": "Muleton",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Ustki qismi paxta, suv o‘tkazmaydigan pastki qatlam matrasni namlikdan himoya qiladi.",
+   "turkum": null,
+   "rasm": "img/1231.jpg"
+  },
+  {
+   "id": "1225",
+   "nom": "Ranforce mato, pushti gulli",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "100% tabiiy paxta, rangi barqaror, eni 240 sm, Turkiya.",
+   "turkum": null,
+   "rasm": "img/1225.jpg"
+  },
+  {
+   "id": "1220",
+   "nom": "Ranforce mato, bej gulli",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "100% tabiiy paxta, yuvilganda rangi o‘chmaydi, eni 240 sm, Turkiya.",
+   "turkum": null,
+   "rasm": "img/1220.jpg"
+  },
+  {
+   "id": "1237",
+   "nom": "Ranforce mato, jigarrang naqshli",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Choyshab va yostiq jildi uchun qulay 100% paxta mato, eni 240 sm.",
+   "turkum": null,
+   "rasm": "img/1237.jpg"
+  }
+ ]
+}
