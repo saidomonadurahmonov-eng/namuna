@@ -1,0 +1,54 @@
+{
+ "dokon": "Magazin Nako pryaja Ташкент",
+ "kanal": "magazinNakopryaja",
+ "ava": "img/ava.jpg",
+ "accent": "#A95018",
+ "kiril": true,
+ "mahsulotlar": [
+  {
+   "id": "11157",
+   "nom": "Kartopu Gonca",
+   "narx": "16 000 so'm",
+   "narx_son": 16000,
+   "tavsif": "Состав: 100% акрил",
+   "turkum": "Пряжа",
+   "rasm": "img/11157.jpg"
+  },
+  {
+   "id": "11156",
+   "nom": "Kartopu Ak-Soft",
+   "narx": "17 000 so'm",
+   "narx_son": 17000,
+   "tavsif": "Состав: 100% акрил",
+   "turkum": "Пряжа",
+   "rasm": "img/11156.jpg"
+  },
+  {
+   "id": "11151",
+   "nom": "Пряжа Vogue",
+   "narx": "13 000 so'm",
+   "narx_son": 13000,
+   "tavsif": "Распродажа 100гр -13 000",
+   "turkum": "Пряжа",
+   "rasm": "img/11151.jpg"
+  },
+  {
+   "id": "11145",
+   "nom": "Nako Super ince Narin",
+   "narx": "25 000 so'm",
+   "narx_son": 25000,
+   "tavsif": "Состав : 25% шерсть , 75% премиум акрил",
+   "turkum": "Пряжа",
+   "rasm": "img/11145.jpg"
+  },
+  {
+   "id": "11122",
+   "nom": "Шнур 3 мм полиэфирный",
+   "narx": "25 000 so'm",
+   "narx_son": 25000,
+   "tavsif": "Метраж +/- 140 -150 метр",
+   "turkum": "Шнур",
+   "rasm": "img/11122.jpg"
+  }
+ ]
+}
