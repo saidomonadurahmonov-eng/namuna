@@ -1,0 +1,63 @@
+{
+ "dokon": "Music Center Fergana | Музыкальный магазин | Music shop | Gitara magazin",
+ "kanal": "musiccenterfx",
+ "ava": "img/ava.jpg",
+ "accent": "#0E8388",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "1842",
+   "nom": "Klassik gitara Deviser EQ",
+   "narx": "1 490 000 so'm",
+   "narx_son": 1490000,
+   "tavsif": "Skidkadagi klassik gitara Deviser EQ, shohilamiz skidka vaqti chegaralangan.",
+   "turkum": "Gitara",
+   "rasm": "img/1842.jpg"
+  },
+  {
+   "id": "1770",
+   "nom": "Klavishlar uchun qalin chehol",
+   "narx": "880 000 so'm",
+   "narx_son": 880000,
+   "tavsif": "Klavishli cholg'ular uchun qalin chehol.",
+   "turkum": "Aksessuar",
+   "rasm": "img/1770.jpg"
+  },
+  {
+   "id": "1851",
+   "nom": "Timbal",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Hamyonbop sifatli timbal.",
+   "turkum": "Zarb cholg'u",
+   "rasm": "img/1851.jpg"
+  },
+  {
+   "id": "1849",
+   "nom": "Ibanez akustik gitara",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Ibanez akustik gitara (original).",
+   "turkum": "Gitara",
+   "rasm": "img/1849.jpg"
+  },
+  {
+   "id": "1847",
+   "nom": "Cort elektro gitara",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Cort elektro gitara.",
+   "turkum": "Elektro gitara",
+   "rasm": "img/1847.jpg"
+  },
+  {
+   "id": "1853",
+   "nom": "Caravan Music-41EQ elektroakustik gitara",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Electro Acoustic Guitar Caravan Music-41EQ.",
+   "turkum": "Gitara",
+   "rasm": "img/1853.jpg"
+  }
+ ]
+}
