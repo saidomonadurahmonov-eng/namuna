@@ -1,0 +1,63 @@
+{
+ "dokon": "Music shop MUSICSTOREUZ",
+ "kanal": "Musicstoreuz",
+ "ava": "img/ava.jpg",
+ "accent": "#0E8388",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "1548",
+   "nom": "Shure QLXD4 beta 58",
+   "narx": "18 500 000 so'm",
+   "narx_son": 18500000,
+   "tavsif": "Original Shure QLXD4 simsiz mikrofon tizimi, beta 58 mikrofoni bilan.",
+   "turkum": "Mikrofon",
+   "rasm": "img/1548.jpg"
+  },
+  {
+   "id": "1559",
+   "nom": "Том, малый барабан осиш учун",
+   "narx": "260 000 so'm",
+   "narx_son": 260000,
+   "tavsif": "Том ва малый барабанни осиш учун мустахкам металл ушлагич.",
+   "turkum": "Aksessuar",
+   "rasm": "img/1559.jpg"
+  },
+  {
+   "id": "1551",
+   "nom": "Practic pad 12 o'lchamlik",
+   "narx": "200 000 so'm",
+   "narx_son": 200000,
+   "tavsif": "Barabanchilar mashq qilishi uchun 12 o'lchamli practic pad.",
+   "turkum": "Mashq padi",
+   "rasm": "img/1551.jpg"
+  },
+  {
+   "id": "1555",
+   "nom": "Hi hat stoyka",
+   "narx": "800 000 so'm",
+   "narx_son": 800000,
+   "tavsif": "Barabanlar uchun pedalli hi hat stoyka sotuvda.",
+   "turkum": "Stoyka",
+   "rasm": "img/1555.jpg"
+  },
+  {
+   "id": "1556",
+   "nom": "Snare (малый) stoyka",
+   "narx": "650 000 so'm",
+   "narx_son": 650000,
+   "tavsif": "Snare (малый) baraban uchun stoyka.",
+   "turkum": "Stoyka",
+   "rasm": "img/1556.jpg"
+  },
+  {
+   "id": "1568",
+   "nom": "Practic kick pad",
+   "narx": "275 000 so'm",
+   "narx_son": 275000,
+   "tavsif": "Barabanchilarimiz shug'ullanishi uchun practic kick pad sotuvda.",
+   "turkum": "Mashq padi",
+   "rasm": "img/1568.jpg"
+  }
+ ]
+}
