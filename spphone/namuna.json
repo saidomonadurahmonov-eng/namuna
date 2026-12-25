@@ -1,0 +1,63 @@
+{
+ "dokon": "SP PHONE",
+ "kanal": "spphoneuz",
+ "ava": "img/ava.jpg",
+ "accent": "#1C169B",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "7928",
+   "nom": "Green Lion 5 in 1 nabor",
+   "narx": "450 000 so'm",
+   "narx_son": 450000,
+   "tavsif": "Ayollar uchun maxsus 5 in 1 nabor, har doim kerak bo'ladigan texnika.",
+   "turkum": "Epilyator",
+   "rasm": "img/7928.jpg"
+  },
+  {
+   "id": "7925",
+   "nom": "Yesido massajyor",
+   "narx": "590 000 so'm",
+   "narx_son": 590000,
+   "tavsif": "Bo'gimlarni, bo'yin, qol va oyoqni massaj qilishga qulay.",
+   "turkum": "Massajyor",
+   "rasm": "img/7925.jpg"
+  },
+  {
+   "id": "7908",
+   "nom": "Wiwu ekokoja barsetka",
+   "narx": "600 000 so'm",
+   "narx_son": 600000,
+   "tavsif": "Barmoq iziga ochiladigan maxsus ekokoja barsetka, hamma odam uchun mos keladi.",
+   "turkum": "Barsetka",
+   "rasm": "img/7908.jpg"
+  },
+  {
+   "id": "7904",
+   "nom": "Airity premium chehol",
+   "narx": "600 000 so'm",
+   "narx_son": 600000,
+   "tavsif": "Qalinligi 0.9 mm, ultra yupqa ammo juda mustahkam chehol.",
+   "turkum": "Chehol",
+   "rasm": "img/7904.jpg"
+  },
+  {
+   "id": "7916",
+   "nom": "Yesido bolalar qo'l soati",
+   "narx": "280 000 so'm",
+   "narx_son": 280000,
+   "tavsif": "Endi farzandiz doim aloqada bo'ladi.",
+   "turkum": "Soat",
+   "rasm": "img/7916.jpg"
+  },
+  {
+   "id": "7917",
+   "nom": "Hoco powerbank",
+   "narx": "320 000 so'm",
+   "narx_son": 320000,
+   "tavsif": "Kayfiyat yalpiz rangdagi o'zgacha uslubdagi powerbank.",
+   "turkum": "Powerbank",
+   "rasm": "img/7917.jpg"
+  }
+ ]
+}
