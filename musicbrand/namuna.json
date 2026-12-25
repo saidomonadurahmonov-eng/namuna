@@ -1,0 +1,63 @@
+{
+ "dokon": "Гитара магазин MUSIC BRAND",
+ "kanal": "Gitarauzbekistan",
+ "ava": "img/ava.jpg",
+ "accent": "#9A7027",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "10097",
+   "nom": "Turk darbuka",
+   "narx": "750 000 so'm",
+   "narx_son": 750000,
+   "tavsif": "Turk darbuka, narxi 750000 som.",
+   "turkum": "Zarbli cholg'u",
+   "rasm": "img/10097.jpg"
+  },
+  {
+   "id": "10059",
+   "nom": "Klassik gitara, 39 razmer, Cutaway",
+   "narx": "1 200 000 so'm",
+   "narx_son": 1200000,
+   "tavsif": "Tailandda ishlab chiqarilgan tirqichli klassik gitara, nafis lakli qoplama, jarangdor ovoz.",
+   "turkum": "Gitara",
+   "rasm": "img/10059.jpg"
+  },
+  {
+   "id": "10068",
+   "nom": "Akustik gitara, 38 razmer",
+   "narx": "550 000 so'm",
+   "narx_son": 550000,
+   "tavsif": "Ankerli, laklari sifatli 38 razmerli akustik gitara, chegirmada.",
+   "turkum": "Gitara",
+   "rasm": "img/10068.jpg"
+  },
+  {
+   "id": "10094",
+   "nom": "Dovul chexol",
+   "narx": "400 000 so'm",
+   "narx_son": 400000,
+   "tavsif": "Qalin gupkali dovul chexollar sotuvda.",
+   "turkum": "Chexol",
+   "rasm": "img/10094.jpg"
+  },
+  {
+   "id": "10065",
+   "nom": "Gitara chexoli (39/40/41)",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Qalin, suv o'tkazmaydigan matodan, ichki machalkali qatlami zarba va tirnalishdan himoya qiladi.",
+   "turkum": "Chexol",
+   "rasm": "img/10065.jpg"
+  },
+  {
+   "id": "10037",
+   "nom": "Klassik gitara, 38 razmer",
+   "narx": "700 000 so'm",
+   "narx_son": 700000,
+   "tavsif": "38 razmer klassika 39 ga tortadi, sifati zor.",
+   "turkum": "Gitara",
+   "rasm": "img/10037.jpg"
+  }
+ ]
+}
