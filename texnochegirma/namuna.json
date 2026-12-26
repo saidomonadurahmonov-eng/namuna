@@ -1,0 +1,63 @@
+{
+ "dokon": "Texno chegirma",
+ "kanal": "texnochegirma",
+ "ava": "img/ava.jpg",
+ "accent": "#0E8388",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "346",
+   "nom": "Elgrid Kulleri",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Elgrid kulleri keldi, narxi 49$ (avval 99$ va 79$ edi).",
+   "turkum": "Kuller",
+   "rasm": "img/346.jpg"
+  },
+  {
+   "id": "335",
+   "nom": "Immer 8 kg Kir mashinasi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Immer 8 kg kir yuvish mashinasi, narxi 178$ (avval 270$ va 250$ edi).",
+   "turkum": "Kir mashinasi",
+   "rasm": "img/335.jpg"
+  },
+  {
+   "id": "331",
+   "nom": "Beston 1000 kub vitishkasi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Beston 1000 kub vitishka, narxi 82$ (avval 150$ va 120$ edi).",
+   "turkum": "Vitishka",
+   "rasm": "img/331.jpg"
+  },
+  {
+   "id": "327",
+   "nom": "Moonx 43 Televizori",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Moonx 43 dyuymli televizor, narxi 159$ (avval 250$ va 200$ edi).",
+   "turkum": "Televizor",
+   "rasm": "img/327.jpg"
+  },
+  {
+   "id": "325",
+   "nom": "Ziffler Haladelnik 1.80 sm",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Ziffler haladelnik 1.80 sm, narxi 261$ (avval 400$ va 300$ edi).",
+   "turkum": "Muzlatgich",
+   "rasm": "img/325.jpg"
+  },
+  {
+   "id": "336",
+   "nom": "Hundai 09 konditsioner",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Hundai 09 konditsioner, narxi 279$ (avval 350$ va 300$ edi).",
+   "turkum": "Konditsioner",
+   "rasm": "img/336.jpg"
+  }
+ ]
+}
