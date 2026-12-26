@@ -1,0 +1,63 @@
+{
+ "dokon": "TELEFON.UZB",
+ "kanal": "telefonuzb_nasiya",
+ "ava": "img/ava.jpg",
+ "accent": "#A92918",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "6952",
+   "nom": "iPhone 16 — 512GB",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Batareya sig'imi 93%, quti bor, LL/A region, 3 oyga muddatli to'lov mavjud.",
+   "turkum": null,
+   "rasm": "img/6952.jpg"
+  },
+  {
+   "id": "6950",
+   "nom": "iPhone 13 Pro Max — 128GB",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Batareya sig'imi 76%, quti bor, LL/A region, muddatli to'lov mavjud.",
+   "turkum": null,
+   "rasm": "img/6950.jpg"
+  },
+  {
+   "id": "6939",
+   "nom": "iPhone 16 Pro Max — 256GB",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Batareya sig'imi 91%, quti bor, ZP/A region, muddatli to'lov mavjud.",
+   "turkum": null,
+   "rasm": "img/6939.jpg"
+  },
+  {
+   "id": "6929",
+   "nom": "iPhone Air — 256GB",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Batareya sig'imi 92%, quti bor, LL/A region, muddatli to'lov mavjud.",
+   "turkum": null,
+   "rasm": "img/6929.jpg"
+  },
+  {
+   "id": "6925",
+   "nom": "iPhone 18 Pro Max — 256GB",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Batareya 100% (3 sikl), quti bor, ZD/A region, muddatli to'lov mavjud.",
+   "turkum": null,
+   "rasm": "img/6925.jpg"
+  },
+  {
+   "id": "6951",
+   "nom": "iPhone 14 Pro — 256GB",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Batareya sig'imi 83%, quti bor, ZP/A region, muddatli to'lov mavjud.",
+   "turkum": null,
+   "rasm": "img/6951.jpg"
+  }
+ ]
+}
