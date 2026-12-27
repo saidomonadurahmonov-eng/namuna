@@ -1,0 +1,63 @@
+{
+ "dokon": "azbobooks",
+ "kanal": "azbouzshop",
+ "ava": "img/ava.jpg",
+ "accent": "#169B72",
+ "kiril": true,
+ "mahsulotlar": [
+  {
+   "id": "1903",
+   "nom": "Naval Ravikant almanaxi",
+   "narx": "75 000 so'm",
+   "narx_son": 75000,
+   "tavsif": "Boylik, erkinlik va baxt haqidagi g'oyalar to'plami, qattiq muqovada, 247 bet.",
+   "turkum": null,
+   "rasm": "img/1903.jpg"
+  },
+  {
+   "id": "1897",
+   "nom": "Икигай — Ҳектор Гарсиа, Франсеск Миралес",
+   "narx": "55 000 so'm",
+   "narx_son": 55000,
+   "tavsif": "Узоқ ва бахтли умр кечиришнинг японча сири, қаттиқ муқовада.",
+   "turkum": null,
+   "rasm": "img/1897.jpg"
+  },
+  {
+   "id": "1892",
+   "nom": "Муҳаббатнинг 5 тили — Гери Чепмен",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Барҳаёт севги сири ҳақидаги китоб, муносабатларни яхшилашга ёрдам беради.",
+   "turkum": null,
+   "rasm": "img/1892.jpg"
+  },
+  {
+   "id": "1885",
+   "nom": "Sevgi san'ati — Erix Fromm",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Mashhur psixoanalist sevgi uchun yashirin qobiliyatlarni rivojlantirish haqida yozadi.",
+   "turkum": null,
+   "rasm": "img/1885.jpg"
+  },
+  {
+   "id": "1882",
+   "nom": "Афв эт, Аллоҳим — Кадир Акел",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Умид, ҳаётга боғланиш ва қалбга нур тўлиши ҳақида китоб.",
+   "turkum": null,
+   "rasm": "img/1882.jpg"
+  },
+  {
+   "id": "1881",
+   "nom": "Бормисан? — Дўған Жужелўғлу",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Муваффақиятли ҳаёт учун тавсиялар, машҳур психолог олимнинг саксон йиллик тажрибаси.",
+   "turkum": null,
+   "rasm": "img/1881.jpg"
+  }
+ ]
+}
