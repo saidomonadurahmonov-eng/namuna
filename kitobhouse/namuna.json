@@ -1,0 +1,63 @@
+{
+ "dokon": "Kitob House | Kitoblar do‘koni",
+ "kanal": "kitobhouse",
+ "ava": "img/ava.jpg",
+ "accent": "#A94318",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "630",
+   "nom": "Hech kimsa — Fotih Duman",
+   "narx": "47 000 so'm",
+   "narx_son": 47000,
+   "tavsif": "Shovqinli Istanbul ko'chalarida e'tibordan chetda qolgan Solihning hayoti, yolg'izlik va mehr haqida.",
+   "turkum": "Kitob",
+   "rasm": "img/630.jpg"
+  },
+  {
+   "id": "597",
+   "nom": "G'arbni g'arb qilgan 10 yolg'on — Subhadra Das",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "G'arb tamadduni va mustamlakachilik tarixi haqida, \"Madaniylashganlik\" bobidan parcha bilan.",
+   "turkum": "Kitob",
+   "rasm": "img/597.jpg"
+  },
+  {
+   "id": "601",
+   "nom": "Maxfiy hujjatlar",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Shifokor otaning vasiyati bilan ochilgan sirli daftarlar va yurakdagi alamlar haqida kitob.",
+   "turkum": "Kitob",
+   "rasm": "img/601.jpg"
+  },
+  {
+   "id": "584",
+   "nom": "Men hechman – hechlik boshlanishdir — Alisher Ravshan",
+   "narx": "73 000 so'm",
+   "narx_son": 73000,
+   "tavsif": "Muallif Alisher Ravshan, 352 bet, hozir sotuvda.",
+   "turkum": "Kitob",
+   "rasm": "img/584.jpg"
+  },
+  {
+   "id": "621",
+   "nom": "Ko'zlaringni, Qalbingni, Ruhingni haromdan saqla",
+   "narx": "225 000 so'm",
+   "narx_son": 225000,
+   "tavsif": "Uch kitoblik to'plam, xaridga maxsus kitob paketi sovg'a qilinadi.",
+   "turkum": "Kitob",
+   "rasm": "img/621.jpg"
+  },
+  {
+   "id": "580",
+   "nom": "Yigitlar uchun sovg'a to'plami",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Yigitlarni xursand qilish uchun maxsus tayyorlangan sovg'a to'plami.",
+   "turkum": "Sovg'a",
+   "rasm": "img/580.jpg"
+  }
+ ]
+}
