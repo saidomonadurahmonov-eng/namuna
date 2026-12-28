@@ -1,0 +1,63 @@
+{
+ "dokon": "Ajr_plast",
+ "kanal": "ajr_plast",
+ "ava": "img/ava.jpg",
+ "accent": "#0E8388",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "429",
+   "nom": "Bolalar o'yinchoqlari javoni",
+   "narx": "750 000 so'm",
+   "narx_son": 750000,
+   "tavsif": "4 qavatli katta sig'imli o'yinchoqlar javoni, razmeri 86 × 36 × 86 sm.",
+   "turkum": "Bolalar mebeli",
+   "rasm": "img/429.jpg"
+  },
+  {
+   "id": "422",
+   "nom": "Rasmli bolalar stuli",
+   "narx": "99 000 so'm",
+   "narx_son": 99000,
+   "tavsif": "Rasmli bolalar stuli, 6 xil rangi bor.",
+   "turkum": "Bolalar mebeli",
+   "rasm": "img/422.jpg"
+  },
+  {
+   "id": "441",
+   "nom": "Idish-tovoq to'plami",
+   "narx": "145 000 so'm",
+   "narx_son": 145000,
+   "tavsif": "To'plam tarkibi: bo'linmali tarelka, chuqur kosa, stakan va qoshiq.",
+   "turkum": "Idish-tovoq",
+   "rasm": "img/441.jpg"
+  },
+  {
+   "id": "417",
+   "nom": "Bolalar uchun yangi model stol",
+   "narx": "145 000 so'm",
+   "narx_son": 145000,
+   "tavsif": "Usti 50 × 50 sm, balandligi 46 sm, yuqori qismiga termo nakleyka qilingan.",
+   "turkum": "Bolalar mebeli",
+   "rasm": "img/417.jpg"
+  },
+  {
+   "id": "415",
+   "nom": "Bolalar uchun plastik krovat",
+   "narx": "390 000 so'm",
+   "narx_son": 390000,
+   "tavsif": "Past balandlikdagi, tozalashga oson va mustahkam plastik krovat.",
+   "turkum": "Bolalar mebeli",
+   "rasm": "img/415.jpg"
+  },
+  {
+   "id": "447",
+   "nom": "Bolalar stuli",
+   "narx": "120 000 so'm",
+   "narx_son": 120000,
+   "tavsif": "Orqasi bor, rang-barang bolalar stuli.",
+   "turkum": "Bolalar mebeli",
+   "rasm": "img/447.jpg"
+  }
+ ]
+}
