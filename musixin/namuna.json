@@ -1,0 +1,63 @@
+{
+ "dokon": "MUSIXIN",
+ "kanal": "musixin",
+ "ava": "img/ava.jpg",
+ "accent": "#A93018",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "298",
+   "nom": "Tabiiy asal — Kavkaz, Oltoy, Bashqirdiston",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Kavkaz, Oltoy va Bashqirdiston pasikalaridan 100% tabiiy asal, shakarsiz va qo'shimchasiz.",
+   "turkum": null,
+   "rasm": "img/298.jpg"
+  },
+  {
+   "id": "383",
+   "nom": "Lipa ro'shchasi asali",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Lipaning mayin ifori bor yumshoq va xushbo'y asal, shamollash paytida organizmni qo'llab-quvvatlaydi.",
+   "turkum": null,
+   "rasm": "img/383.jpg"
+  },
+  {
+   "id": "381",
+   "nom": "Bashqir grechkasi asali",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Rangi to'q, ta'mi kuchli, mikroelementlarga boy grechka asali.",
+   "turkum": null,
+   "rasm": "img/381.jpg"
+  },
+  {
+   "id": "391",
+   "nom": "Qora zira qo'shilgan asal",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Aromati o'tkir, ta'mi biroz ziravorli quyuq va boy asal.",
+   "turkum": null,
+   "rasm": "img/391.jpg"
+  },
+  {
+   "id": "382",
+   "nom": "Rastoropsha asali",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Nozik ta'mli kun asali, jigarni qo'llab-quvvatlash va immunitet uchun ko'p tanlanadi.",
+   "turkum": null,
+   "rasm": "img/382.jpg"
+  },
+  {
+   "id": "335",
+   "nom": "Ming gul asali",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "\"1000 gul\" asali — Dolchinli, Yaylov giyohlari va Bashqir gul asallari qatorida.",
+   "turkum": null,
+   "rasm": "img/335.jpg"
+  }
+ ]
+}
