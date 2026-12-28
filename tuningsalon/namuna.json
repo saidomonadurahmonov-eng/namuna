@@ -1,0 +1,63 @@
+{
+ "dokon": "Tuning Salon",
+ "kanal": "tuningsalon",
+ "ava": "img/ava.jpg",
+ "accent": "#A98118",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "17087",
+   "nom": "Mercedes Benz W205 sidenya komplekt",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Mercedes Benz W205 komplekt, Full, YANGI. Boshqa moshinalarga ustanovka Abmen bor.",
+   "turkum": null,
+   "rasm": "img/17087.jpg"
+  },
+  {
+   "id": "17091",
+   "nom": "Genesis 2ta oldi sidenyasi",
+   "narx": "430 $",
+   "narx_son": null,
+   "tavsif": "Genesis 2ta oldi sidenyasi: Elektron, Abduv, Abagref, Full. Ustanovka Abmen bor.",
+   "turkum": null,
+   "rasm": "img/17091.jpg"
+  },
+  {
+   "id": "17105",
+   "nom": "Hunday sidenya 2ta oldi",
+   "narx": "370 $",
+   "narx_son": null,
+   "tavsif": "Hunday sidenya 2ta oldi: Elektroni, abagref, abduv. Ustanovka Abmen bor.",
+   "turkum": null,
+   "rasm": "img/17105.jpg"
+  },
+  {
+   "id": "17098",
+   "nom": "Tracker sidenya komplekt",
+   "narx": "200 $",
+   "narx_son": null,
+   "tavsif": "Tracker sidenya komplekt YANGI. Cobalt, Lasetti va boshqa moshinalarga ustanovka bor.",
+   "turkum": null,
+   "rasm": "img/17098.jpg"
+  },
+  {
+   "id": "17090",
+   "nom": "Cobalt sidenya komplekt",
+   "narx": "170 $",
+   "narx_son": null,
+   "tavsif": "Cobalt sidenya komplekt. Cobalt va Nexia moshinalariga ustanovka bor.",
+   "turkum": null,
+   "rasm": "img/17090.jpg"
+  },
+  {
+   "id": "17100",
+   "nom": "Spark sidenya 2ta oldi",
+   "narx": "180 $",
+   "narx_son": null,
+   "tavsif": "Spark sidenya 2ta oldi, Abagref bilan.",
+   "turkum": null,
+   "rasm": "img/17100.jpg"
+  }
+ ]
+}
