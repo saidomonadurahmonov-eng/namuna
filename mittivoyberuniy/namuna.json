@@ -1,0 +1,63 @@
+{
+ "dokon": "Mittivoy Beruniy | supermarket",
+ "kanal": "MittivoyBeruniy",
+ "ava": "img/ava.jpg",
+ "accent": "#166D9D",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "5731",
+   "nom": "O'g'il bola uchun sviter 1-3 yosh",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Yumshoq va havo o'tkazadigan sviter, 1-3 yoshli o'g'il bolalar uchun.",
+   "turkum": "Kiyim",
+   "rasm": "img/5731.jpg"
+  },
+  {
+   "id": "5724",
+   "nom": "Pipitto tagliklari",
+   "narx": "44 000 so'm",
+   "narx_son": 44000,
+   "tavsif": "Kunduzgi o'yinlar va tungi uyqu uchun Pipitto tagliklari 44 000 so'mdan boshlanadi.",
+   "turkum": "Gigiyena",
+   "rasm": "img/5724.jpg"
+  },
+  {
+   "id": "5710",
+   "nom": "O'yinchoq aravacha",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Qizaloqlar uchun yurakchali o'yinchoq aravacha, chegirmada.",
+   "turkum": "O'yinchoq",
+   "rasm": "img/5710.jpg"
+  },
+  {
+   "id": "5701",
+   "nom": "Yumshoq antisres",
+   "narx": "9 000 so'm",
+   "narx_son": 9000,
+   "tavsif": "Squishy Bun yumshoq antisres o'yinchog'i, chegirmada.",
+   "turkum": "O'yinchoq",
+   "rasm": "img/5701.jpg"
+  },
+  {
+   "id": "5699",
+   "nom": "Bolalar pijamasi",
+   "narx": "39 000 so'm",
+   "narx_son": 39000,
+   "tavsif": "Farzandlar uchun yangi pijama aksiya narxida.",
+   "turkum": "Kiyim",
+   "rasm": "img/5699.jpg"
+  },
+  {
+   "id": "5741",
+   "nom": "Qizlar uchun bayramona kiyim",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Bayram kayfiyatini oshiradigan chiroyli ko'ylaklar, nafis tuflilar va aksessuarlar.",
+   "turkum": "Kiyim",
+   "rasm": "img/5741.jpg"
+  }
+ ]
+}
