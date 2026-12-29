@@ -1,0 +1,63 @@
+{
+ "dokon": "Parik sochlar",
+ "kanal": "pariklar",
+ "ava": "img/ava.jpg",
+ "accent": "#A12054",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "1076",
+   "nom": "Parik — uzun to'lqinli, bolkali",
+   "narx": "350 000 so'm",
+   "narx_son": 350000,
+   "tavsif": "Yuvib, dazmol, uklatkala bo'ladi, sifatli parik.",
+   "turkum": "Parik",
+   "rasm": "img/1076.jpg"
+  },
+  {
+   "id": "1071",
+   "nom": "Setkali parik — ombre",
+   "narx": "500 000 so'm",
+   "narx_son": 500000,
+   "tavsif": "Ruchnaya rabota setkali parik, yuvib, dazmol, uklatkala bo'ladi.",
+   "turkum": "Parik",
+   "rasm": "img/1071.jpg"
+  },
+  {
+   "id": "1047",
+   "nom": "Parik — qora to'lqinli",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Yuvib, dazmol, uklatkala bo'ladi, sifatli parik.",
+   "turkum": "Parik",
+   "rasm": "img/1047.jpg"
+  },
+  {
+   "id": "995",
+   "nom": "Parik — uzun jigarrang",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Yuvib, dazmol, uklatkala bo'ladi, sifatli parik.",
+   "turkum": "Parik",
+   "rasm": "img/995.jpg"
+  },
+  {
+   "id": "1073",
+   "nom": "Parik — to'q jigarrang uzun",
+   "narx": "350 000 so'm",
+   "narx_son": 350000,
+   "tavsif": "Yuvib, dazmol, uklatkala bo'ladi, sifatli parik.",
+   "turkum": "Parik",
+   "rasm": "img/1073.jpg"
+  },
+  {
+   "id": "1020",
+   "nom": "Narashka — ambre",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Ruchnoy rabota narashka, lyuboy rangda ambre va pyorushkalilari bor.",
+   "turkum": "Narashka",
+   "rasm": "img/1020.jpg"
+  }
+ ]
+}
