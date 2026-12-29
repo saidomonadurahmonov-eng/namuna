@@ -1,0 +1,63 @@
+{
+ "dokon": "iZMiR MEBEL",
+ "kanal": "iZMiRMEBEL",
+ "ava": "img/ava.jpg",
+ "accent": "#A98418",
+ "kiril": true,
+ "mahsulotlar": [
+  {
+   "id": "6421",
+   "nom": "Siti",
+   "narx": "1 020 $",
+   "narx_son": null,
+   "tavsif": "Материал: LMDF LDSP, матрассиз. Тошкент бўйлаб етказиш ва ўрнатиш бепул.",
+   "turkum": null,
+   "rasm": "img/6421.jpg"
+  },
+  {
+   "id": "6405",
+   "nom": "Dubay",
+   "narx": "830 $",
+   "narx_son": null,
+   "tavsif": "Материал: LMDF LDSP, матрассиз. Тошкент бўйлаб етказиш ва ўрнатиш бепул.",
+   "turkum": null,
+   "rasm": "img/6405.jpg"
+  },
+  {
+   "id": "6424",
+   "nom": "Pandor mokko",
+   "narx": "700 $",
+   "narx_son": null,
+   "tavsif": "Материал: LMDF LDSP, матрассиз. Тошкент бўйлаб етказиш ва ўрнатиш бепул.",
+   "turkum": null,
+   "rasm": "img/6424.jpg"
+  },
+  {
+   "id": "6459",
+   "nom": "Parij-kupe",
+   "narx": "730 $",
+   "narx_son": null,
+   "tavsif": "Материал: LMDF LDSP, матрассиз. Тошкент бўйлаб етказиш ва ўрнатиш бепул.",
+   "turkum": null,
+   "rasm": "img/6459.jpg"
+  },
+  {
+   "id": "6452",
+   "nom": "Chocco 5-eshik",
+   "narx": "1000 $",
+   "narx_son": null,
+   "tavsif": "Материал: LMDF LDSP, матрассиз. Тошкент бўйлаб етказиш ва ўрнатиш бепул.",
+   "turkum": null,
+   "rasm": "img/6452.jpg"
+  },
+  {
+   "id": "6462",
+   "nom": "Perla",
+   "narx": "870 $",
+   "narx_son": null,
+   "tavsif": "Материал: LMDF LDSP, матрассиз. Тошкент бўйлаб етказиш ва ўрнатиш бепул.",
+   "turkum": null,
+   "rasm": "img/6462.jpg"
+  }
+ ]
+}
