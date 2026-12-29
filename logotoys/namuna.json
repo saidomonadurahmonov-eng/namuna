@@ -1,0 +1,63 @@
+{
+ "dokon": "logotoys.uz",
+ "kanal": "logotoysss",
+ "ava": "img/ava.jpg",
+ "accent": "#A95818",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "7609",
+   "nom": "Mini kitob nabor",
+   "narx": "130 000 so'm",
+   "narx_son": 130000,
+   "tavsif": "10 ta kitobdan iborat nabor, 10 oylikdan 6 yoshgacha bolalarga mos.",
+   "turkum": "Kitob",
+   "rasm": "img/7609.jpg"
+  },
+  {
+   "id": "7586",
+   "nom": "Duck game",
+   "narx": "90 000 so'm",
+   "narx_son": 90000,
+   "tavsif": "Duck game o'yini.",
+   "turkum": "O'yinchoq",
+   "rasm": "img/7586.jpg"
+  },
+  {
+   "id": "7570",
+   "nom": "HOLA filcha",
+   "narx": "115 000 so'm",
+   "narx_son": 115000,
+   "tavsif": "HOLA filcha, 6 oylikdan boshlab bolalarga mos.",
+   "turkum": "O'yinchoq",
+   "rasm": "img/7570.jpg"
+  },
+  {
+   "id": "7553",
+   "nom": "Mevali qurtcha",
+   "narx": "60 000 so'm",
+   "narx_son": 60000,
+   "tavsif": "Mevali qurtcha, aksiya narxi 65.000 o'rniga 60.000 so'm.",
+   "turkum": "O'yinchoq",
+   "rasm": "img/7553.jpg"
+  },
+  {
+   "id": "7550",
+   "nom": "Bolg'a",
+   "narx": "65 000 so'm",
+   "narx_son": 65000,
+   "tavsif": "Bolg'a o'yinchog'i.",
+   "turkum": "O'yinchoq",
+   "rasm": "img/7550.jpg"
+  },
+  {
+   "id": "7542",
+   "nom": "Piramida katta",
+   "narx": "35 000 so'm",
+   "narx_son": 35000,
+   "tavsif": "Katta piramida o'yinchog'i.",
+   "turkum": "O'yinchoq",
+   "rasm": "img/7542.jpg"
+  }
+ ]
+}
