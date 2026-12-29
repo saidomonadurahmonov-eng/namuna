@@ -1,0 +1,63 @@
+{
+ "dokon": "Parik sochlar.",
+ "kanal": "parik_soch",
+ "ava": "img/ava.jpg",
+ "accent": "#0E8388",
+ "kiril": true,
+ "mahsulotlar": [
+  {
+   "id": "631",
+   "nom": "Хвост соч",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Узун, қалин ва жозибали хвост сочлардан янги партия келди, тақиш учун қулай.",
+   "turkum": null,
+   "rasm": "img/631.jpg"
+  },
+  {
+   "id": "626",
+   "nom": "Tabiiy soch nakladkasi",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "100% tabiiy sochlardan tayyorlangan, yumshoq va sifatli soch nakladkasi.",
+   "turkum": null,
+   "rasm": "img/626.jpg"
+  },
+  {
+   "id": "613",
+   "nom": "Наращивание ва накладка сочлар",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Узун ва ҳажмли, табиий кўринишдаги янги наращивание ва накладка сочлар.",
+   "turkum": null,
+   "rasm": "img/613.jpg"
+  },
+  {
+   "id": "627",
+   "nom": "Tabiiy sochdan parik",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "100% tabiiy sochlardan pariklar, nakladkalar, makushka va cholkalar.",
+   "turkum": null,
+   "rasm": "img/627.jpg"
+  },
+  {
+   "id": "617",
+   "nom": "Накладной соч",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Сийрак сочларга қалин, ҳажмдор ва табиий кўриниш берадиган накладной соч.",
+   "turkum": null,
+   "rasm": "img/617.jpg"
+  },
+  {
+   "id": "625",
+   "nom": "Накладка соч",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Қалин, узун ва чиройли сочлар учун турли узунлик ва рангдаги накладка сочлар.",
+   "turkum": null,
+   "rasm": "img/625.jpg"
+  }
+ ]
+}
