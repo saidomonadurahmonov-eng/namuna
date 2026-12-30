@@ -1,0 +1,36 @@
+{
+ "dokon": "Фармокология💊 Usmle va Shark malumotlariga asoslangan",
+ "kanal": "farm0k0l0giya",
+ "ava": null,
+ "accent": "#1891A9",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "2506",
+   "nom": "Sitoxrom C",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Metabolik vosita, to‘qima nafas olish jarayonida ishtirok etuvchi preparat.",
+   "turkum": null,
+   "rasm": "img/2506.jpg"
+  },
+  {
+   "id": "2505",
+   "nom": "Levokarnitin",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Levokarnitin organizmda yog‘ kislotalarining mitoxondriya ichiga tashilishini ta'minlaydi.",
+   "turkum": null,
+   "rasm": "img/2505.jpg"
+  },
+  {
+   "id": "2502",
+   "nom": "Diklofenak Natriy",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Kuchli yallig'lanishga qarshi va og'riq qoldiruvchi dori hisoblanadi.",
+   "turkum": null,
+   "rasm": "img/2502.jpg"
+  }
+ ]
+}
