@@ -1,0 +1,63 @@
+{
+ "dokon": "vitamins_uzb",
+ "kanal": "vitamins_uzb",
+ "ava": "img/ava.jpg",
+ "accent": "#9DA918",
+ "kiril": true,
+ "mahsulotlar": [
+  {
+   "id": "8274",
+   "nom": "CodeAge Multi Collagen Peptides",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Порошок коллагена 5 типов (I, II, III, V, X) с 18 аминокислотами для суставов, кожи и связок.",
+   "turkum": "БАД",
+   "rasm": "img/8274.jpg"
+  },
+  {
+   "id": "8222",
+   "nom": "Estée Lauder Advanced Night Repair — подарочный набор",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Лимитированный подарочный набор для ухода за кожей «Подтяжка + сияние» с сывороткой Advanced Night Repair.",
+   "turkum": "Косметика",
+   "rasm": "img/8222.jpg"
+  },
+  {
+   "id": "8254",
+   "nom": "Solgar Garlic Oil Perles",
+   "narx": "120 000 so'm",
+   "narx_son": 120000,
+   "tavsif": "Концентрат чесночного масла в мягких таблетках, поддерживает сердце и сосуды.",
+   "turkum": "БАД",
+   "rasm": "img/8254.jpg"
+  },
+  {
+   "id": "8217",
+   "nom": "Solgar Magnesium with Vitamin B6",
+   "narx": "190 000 so'm",
+   "narx_son": 190000,
+   "tavsif": "Магний с витамином В6, 250 таблеток, со скидкой в маленьком количестве.",
+   "turkum": "БАД",
+   "rasm": "img/8217.jpg"
+  },
+  {
+   "id": "8260",
+   "nom": "Now Phosphatidyl Serine 100 мг",
+   "narx": "240 000 so'm",
+   "narx_son": 240000,
+   "tavsif": "Фосфатидилсерин 100 мг + холин + инозитол, 60 шт., со скидкой.",
+   "turkum": "БАД",
+   "rasm": "img/8260.jpg"
+  },
+  {
+   "id": "8244",
+   "nom": "Victoria's Secret лосьоны, мисты и масла",
+   "narx": "150 000 so'm",
+   "narx_son": 150000,
+   "tavsif": "Лосьоны, мисты и масла Victoria's Secret, цена за один любой, при покупке набором коробка в подарок.",
+   "turkum": "Косметика",
+   "rasm": "img/8244.jpg"
+  }
+ ]
+}
