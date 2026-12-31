@@ -1,0 +1,63 @@
+{
+ "dokon": "Television Optom🚀",
+ "kanal": "television_optom",
+ "ava": "img/ava.jpg",
+ "accent": "#184E8E",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "1321",
+   "nom": "Samsung 55R85H Micro RGB",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Micro RGB texnologiyali 55 dyuymli 4K televizor, 144 Hz, Smart TV.",
+   "turkum": "Televizor",
+   "rasm": "img/1321.jpg"
+  },
+  {
+   "id": "1315",
+   "nom": "Dreame X60 Ultra Complete",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "35 000 Pa so'rish kuchi, 100°C issiq suvda mop yuvadigan robot changyutgich.",
+   "turkum": "Robot changyutgich",
+   "rasm": "img/1315.jpg"
+  },
+  {
+   "id": "1306",
+   "nom": "Dreame Z40 TangleCut Flex+",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Soch o'ralib qolmaydigan, devor chetigacha tozalaydigan simsiz changyutgich.",
+   "turkum": "Changyutgich",
+   "rasm": "img/1306.jpg"
+  },
+  {
+   "id": "1314",
+   "nom": "Samsung Q800H",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Dolby Atmos va DTS:X qo'llovchi 5.1.2 kanalli kuchli bassli soundbar.",
+   "turkum": "Soundbar",
+   "rasm": "img/1314.jpg"
+  },
+  {
+   "id": "1308",
+   "nom": "Samsung 65QN900F 8K Neo QLED",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "8K AI Upscaling, 165 Hz va Dolby Atmos bilan premium Neo QLED Mini LED.",
+   "turkum": "Televizor",
+   "rasm": "img/1308.jpg"
+  },
+  {
+   "id": "1312",
+   "nom": "Samsung 100\" M90H Mini LED",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "100 dyuymli 4K Mini LED televizor, AI protsessor va Tizen Smart TV.",
+   "turkum": "Televizor",
+   "rasm": "img/1312.jpg"
+  }
+ ]
+}
