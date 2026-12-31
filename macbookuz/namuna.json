@@ -1,0 +1,63 @@
+{
+ "dokon": "Macbook_uz",
+ "kanal": "macbook_uzz",
+ "ava": "img/ava.jpg",
+ "accent": "#932415",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "5060",
+   "nom": "MacBook Air 13.6 M4 Midnight 16/512GB",
+   "narx": "1045$",
+   "narx_son": null,
+   "tavsif": "Yangi Air M4, 16/512GB SSD, 2 cycle 100%, Full Box, rus versiyasi.",
+   "turkum": null,
+   "rasm": "img/5060.jpg"
+  },
+  {
+   "id": "5065",
+   "nom": "MacBook Pro 14 M3 Pro Space Black",
+   "narx": "1445$",
+   "narx_son": null,
+   "tavsif": "M3 Pro, 18/512GB SSD, 4K Retina, 103 cycle 100%, qutisiz, dostavka bor.",
+   "turkum": null,
+   "rasm": "img/5065.jpg"
+  },
+  {
+   "id": "5033",
+   "nom": "MacBook Pro 16 2023 M2 Pro Space Grey",
+   "narx": "1385$",
+   "narx_son": null,
+   "tavsif": "M2 Pro, 16/512GB SSD, 4K Retina, 34 cycle 97%, montaj va 3D dizayn uchun.",
+   "turkum": null,
+   "rasm": "img/5033.jpg"
+  },
+  {
+   "id": "5029",
+   "nom": "MacBook Neo Indigo 13 inch",
+   "narx": "699$",
+   "narx_son": null,
+   "tavsif": "A18 Pro chip, 8/512GB SSD, 2K Retina, 4 cycle 100%, Full Box, muddatli to'lov bor.",
+   "turkum": null,
+   "rasm": "img/5029.jpg"
+  },
+  {
+   "id": "5075",
+   "nom": "MacBook Air 13.6 M2 Silver/Space Grey",
+   "narx": "755$",
+   "narx_son": null,
+   "tavsif": "M2, 8/256GB, 2K Retina, 27 va 42 cycle 100%, Full Box, muddatli to'lov bor.",
+   "turkum": null,
+   "rasm": "img/5075.jpg"
+  },
+  {
+   "id": "5082",
+   "nom": "MacBook Air 13.6 M4 Sky Blue 16/256GB",
+   "narx": "955$",
+   "narx_son": null,
+   "tavsif": "Air M4, 16/256GB SSD, 2K Retina, 53 cycle 100%, Full Box, muddatli to'lov bor.",
+   "turkum": null,
+   "rasm": "img/5082.jpg"
+  }
+ ]
+}
