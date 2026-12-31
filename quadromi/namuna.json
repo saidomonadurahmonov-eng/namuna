@@ -1,0 +1,63 @@
+{
+ "dokon": "Quadro Mi Computers | YangiBozor",
+ "kanal": "quadromi",
+ "ava": "img/ava.jpg",
+ "accent": "#5F8838",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "34351",
+   "nom": "Sborka Z790 ASUS PRIME, i7-12700KF, RTX3070",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Yangi va b/u aralash sborka: 16GB DDR5, M.2 512GB, RTX3070 8GB, akvarium korpus.",
+   "turkum": "Kompyuter",
+   "rasm": "img/34351.jpg"
+  },
+  {
+   "id": "34365",
+   "nom": "Lenovo IdeaPad 3 15.6 FHD",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "B/u noutbuk, holati yaxshi: Celeron N4020, 4GB DDR4, SSD 256GB.",
+   "turkum": "Noutbuk",
+   "rasm": "img/34365.jpg"
+  },
+  {
+   "id": "34364",
+   "nom": "WD Hikvision HDD 8TB",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "B/u HDD 8TB, 100% sog'lom, garantiya beriladi.",
+   "turkum": "Xotira",
+   "rasm": "img/34364.jpg"
+  },
+  {
+   "id": "34358",
+   "nom": "Ziffler 34GM1000 34 WQHD Curved Monitor",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Yangi egri monitor, 165Hz, 3440x1440, orqasi RGB, 6 oy garantiya.",
+   "turkum": "Monitor",
+   "rasm": "img/34358.jpg"
+  },
+  {
+   "id": "34337",
+   "nom": "Mini PC X3pro",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "B/u mini PC: Core i5-1135G7, 16GB DDR4, M.2 512GB, quti va kabellari bor.",
+   "turkum": "Kompyuter",
+   "rasm": "img/34337.jpg"
+  },
+  {
+   "id": "34333",
+   "nom": "Epson L3218 rangli printer 3v1",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "B/u rangli printer 3v1, holati zo'r, atigi 1887 ta pechat qilingan.",
+   "turkum": "Printer",
+   "rasm": "img/34333.jpg"
+  }
+ ]
+}
