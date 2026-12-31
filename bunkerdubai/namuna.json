@@ -1,0 +1,63 @@
+{
+ "dokon": "BUNKER | DUBAI 🇦🇪",
+ "kanal": "bunkerdubai",
+ "ava": "img/ava.jpg",
+ "accent": "#0E8388",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "10720",
+   "nom": "PlayStation 5 DualSense Joystick",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "ASTRO Bot skinidagi original PS5 DualSense joystick, Bluetooth orqali ulanadi.",
+   "turkum": "Joystick",
+   "rasm": "img/10720.jpg"
+  },
+  {
+   "id": "10693",
+   "nom": "Canon LBP2900 / LBP2900B lazer printer",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Kundalik hujjatlarni chop etish uchun ishonchli monoxrom lazer printer.",
+   "turkum": "Printer",
+   "rasm": "img/10693.jpg"
+  },
+  {
+   "id": "10723",
+   "nom": "Core i7 4770 Z97 Sabertooth kompyuter",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "16 GB RAM, 256 SSD + 1TB HDD, RX 470 va 24 dyuymli monitorli o'yin kompyuteri.",
+   "turkum": "Kompyuter",
+   "rasm": "img/10723.jpg"
+  },
+  {
+   "id": "10713",
+   "nom": "Dell Latitude 7420 Core i7 32 GB",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Dasturlash va katta Excel jadvallari uchun 14 dyuymli, 32 GB RAMli model.",
+   "turkum": "Noutbuk",
+   "rasm": "img/10713.jpg"
+  },
+  {
+   "id": "10706",
+   "nom": "HP ProBook 445 G8 Ryzen 5",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "14 dyuymli ixcham ProBook, Ryzen 5 5600U, 16 GB RAM, 256 GB NVMe SSD.",
+   "turkum": "Noutbuk",
+   "rasm": "img/10706.jpg"
+  },
+  {
+   "id": "10646",
+   "nom": "Macbook Air Core 2 Duo",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Yengil kundalik vazifalar uchun 13,3 dyuymli Macbook Air, 256 GB xotira.",
+   "turkum": "Noutbuk",
+   "rasm": "img/10646.jpg"
+  }
+ ]
+}
