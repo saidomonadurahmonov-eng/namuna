@@ -1,0 +1,63 @@
+{
+ "dokon": "Японские товары в Наличии от Диёры",
+ "kanal": "uzjapan",
+ "ava": "img/ava.jpg",
+ "accent": "#A91837",
+ "kiril": true,
+ "mahsulotlar": [
+  {
+   "id": "10558",
+   "nom": "Vitano C Serum",
+   "narx": "23$",
+   "narx_son": null,
+   "tavsif": "Концентрированная сыворотка для лица с витамином C против морщин и тусклости кожи.",
+   "turkum": "Go'zallik",
+   "rasm": "img/10558.jpg"
+  },
+  {
+   "id": "10598",
+   "nom": "Mg Premium Magnesium 9000 mg",
+   "narx": "18$",
+   "narx_son": null,
+   "tavsif": "Магний, который нужен каждому из нас, настоящая кладезь пользы.",
+   "turkum": "Vitaminlar",
+   "rasm": "img/10598.jpg"
+  },
+  {
+   "id": "10604",
+   "nom": "Inositol Powder",
+   "narx": "28$",
+   "narx_son": null,
+   "tavsif": "Продукт, который нужно употреблять каждой королеве, женский организм просит это.",
+   "turkum": "Vitaminlar",
+   "rasm": "img/10604.jpg"
+  },
+  {
+   "id": "10491",
+   "nom": "Zootopia",
+   "narx": "23$",
+   "narx_son": null,
+   "tavsif": "Детская зубная щетка на батарейках с 7 запасными насадками и футляром.",
+   "turkum": "Bolalar",
+   "rasm": "img/10491.jpg"
+  },
+  {
+   "id": "10562",
+   "nom": "Netsusama Sheet",
+   "narx": "15$",
+   "narx_son": null,
+   "tavsif": "Холодные патчи на лоб при мигрени и температуре, в коробке 16 шт.",
+   "turkum": "Salomatlik",
+   "rasm": "img/10562.jpg"
+  },
+  {
+   "id": "10479",
+   "nom": "Biore UV Aqua Rich",
+   "narx": "18$",
+   "narx_son": null,
+   "tavsif": "Шикарный СПФ с натуральным сиянием.",
+   "turkum": "Go'zallik",
+   "rasm": "img/10479.jpg"
+  }
+ ]
+}
