@@ -1,0 +1,63 @@
+{
+ "dokon": "𝗠𝗮𝘀𝘁𝗲𝗿 𝗖𝗵𝗶𝗽 𝗣𝗖",
+ "kanal": "masterchip_pc",
+ "ava": "img/ava.jpg",
+ "accent": "#5B640E",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "3156",
+   "nom": "Gaming kompyuter i3 12100F + GTX 1050Ti",
+   "narx": "330$",
+   "narx_son": null,
+   "tavsif": "H610, 12100F, 16GB 3200MHz, 1050Ti 4GB, 1TB NVMe Lexar, 550W blok, XTECH korpus.",
+   "turkum": "Kompyuter",
+   "rasm": "img/3156.jpg"
+  },
+  {
+   "id": "3146",
+   "nom": "Gigabyte GTX 1650 4GB",
+   "narx": "90$",
+   "narx_son": null,
+   "tavsif": "Gigabyte GTX 1650 4GB videokarta, ideal holatda.",
+   "turkum": "Videokarta",
+   "rasm": "img/3146.jpg"
+  },
+  {
+   "id": "3155",
+   "nom": "Intel Core i3 12100 / 12100F",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "12100 — 85$, 12100F — 60$, ikkalasi birga 140$.",
+   "turkum": "Protsessor",
+   "rasm": "img/3155.jpg"
+  },
+  {
+   "id": "3149",
+   "nom": "Kingston 8GB 3200MHz SODIMM",
+   "narx": "35$",
+   "narx_son": null,
+   "tavsif": "Kingston 8GB 3200MHz Sodimm operativ xotira.",
+   "turkum": "Operativ xotira",
+   "rasm": "img/3149.jpg"
+  },
+  {
+   "id": "3140",
+   "nom": "Canon LBP 2900",
+   "narx": "650 000 so'm",
+   "narx_son": 650000,
+   "tavsif": "Canon LBP 2900 printer, narxi 650.000, soni cheklangan.",
+   "turkum": "Printer",
+   "rasm": "img/3140.jpg"
+  },
+  {
+   "id": "3147",
+   "nom": "MicroSD C1 NEO",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Yangi, 6 oy kafolat; 16 GB dan 128 GB gacha, narx hajmiga qarab 11$ dan 27$ gacha.",
+   "turkum": "Xotira kartasi",
+   "rasm": "img/3147.jpg"
+  }
+ ]
+}
