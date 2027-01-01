@@ -1,0 +1,63 @@
+{
+ "dokon": "Delux | kompyuter-Namangan 👨‍💻",
+ "kanal": "delux_computer",
+ "ava": "img/ava.jpg",
+ "accent": "#A93E18",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "6272",
+   "nom": "Gaming PC — Core i7-14700 / RTX 4060Ti",
+   "narx": "$1650",
+   "narx_son": null,
+   "tavsif": "Gaming PC: i7-14700, 32GB DDR5, SSD 512GB Nvme, RTX 4060Ti 8GB, Razer korpus.",
+   "turkum": "Kompyuter",
+   "rasm": "img/6272.jpg"
+  },
+  {
+   "id": "6251",
+   "nom": "HP Victus",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Core i5-13420H, 16GB DDR4, 512GB nvme, RTX 2050 4GB, 15'6 FHD IPS 144 Hz.",
+   "turkum": "Noutbuk",
+   "rasm": "img/6251.jpg"
+  },
+  {
+   "id": "6249",
+   "nom": "HP Pavilion",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Core i5-10300H, 8GB DDR4, SSD 256GB, GTX 1650 4GB, podsvetkali klaviatura.",
+   "turkum": "Noutbuk",
+   "rasm": "img/6249.jpg"
+  },
+  {
+   "id": "6245",
+   "nom": "Microsoft Surface Laptop 3",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Core i7-1065G7, 32GB DDR4, 1TB nvme, 15\" 2K IPS sensorli ekran, Face ID.",
+   "turkum": "Noutbuk",
+   "rasm": "img/6245.jpg"
+  },
+  {
+   "id": "6281",
+   "nom": "Lenovo IP Slim 3",
+   "narx": "$345",
+   "narx_son": null,
+   "tavsif": "AMD Ryzen 3-7320U, 8GB DDR5, 256GB nvme, 15'6 FHD IPS; bonus sichqoncha va gilamcha.",
+   "turkum": "Noutbuk",
+   "rasm": "img/6281.jpg"
+  },
+  {
+   "id": "6240",
+   "nom": "HP Probook",
+   "narx": "$225",
+   "narx_son": null,
+   "tavsif": "Ixcham 14-dyumli noutbuk: Core i3-1115G4, 8GB DDR4, 256GB nvme, sichqoncha bonus.",
+   "turkum": "Noutbuk",
+   "rasm": "img/6240.jpg"
+  }
+ ]
+}
