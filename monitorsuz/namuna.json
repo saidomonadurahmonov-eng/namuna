@@ -1,0 +1,63 @@
+{
+ "dokon": "MONITORS_UZ",
+ "kanal": "monitors_uz",
+ "ava": "img/ava.jpg",
+ "accent": "#46220F",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "982",
+   "nom": "MSI MAG 341CQP X28",
+   "narx": "850 $",
+   "narx_son": null,
+   "tavsif": "34\" Curved QD-OLED, 2K UltraWide QHD, 280Hz, 0.03ms GTG, 21:9.",
+   "turkum": null,
+   "rasm": "img/982.jpg"
+  },
+  {
+   "id": "999",
+   "nom": "MSI MAG 272UP E16",
+   "narx": "600 $",
+   "narx_son": null,
+   "tavsif": "27\" Tandem QD-OLED, 4K UHD, 165Hz, 0.03ms GTG, HDMI 2.1 x2.",
+   "turkum": null,
+   "rasm": "img/999.jpg"
+  },
+  {
+   "id": "993",
+   "nom": "MSI Pro MP273W E14A",
+   "narx": "120 $",
+   "narx_son": null,
+   "tavsif": "27\" IPS, FHD, 144Hz, karnaylar 3w x2, oq rang.",
+   "turkum": null,
+   "rasm": "img/993.jpg"
+  },
+  {
+   "id": "990",
+   "nom": "Redmi A27Q Type-C 2026",
+   "narx": "170 $",
+   "narx_son": null,
+   "tavsif": "27\" IPS, 2K QHD, 120Hz, USB-C (90w), HAS/Pivot.",
+   "turkum": null,
+   "rasm": "img/990.jpg"
+  },
+  {
+   "id": "996",
+   "nom": "MSI MAG 276QRM34",
+   "narx": "320 $",
+   "narx_son": null,
+   "tavsif": "27\" QD-MiniLED, 2K QHD, 340Hz, HDR 1000, 0.5ms GTG.",
+   "turkum": null,
+   "rasm": "img/996.jpg"
+  },
+  {
+   "id": "998",
+   "nom": "MSI MAG 325QF E18V",
+   "narx": "230 $",
+   "narx_son": null,
+   "tavsif": "32\" Rapid VA, 2K QHD, 180Hz, HDR 10, 0.5ms.",
+   "turkum": null,
+   "rasm": "img/998.jpg"
+  }
+ ]
+}
