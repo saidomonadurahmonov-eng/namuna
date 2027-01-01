@@ -1,0 +1,63 @@
+{
+ "dokon": "Eng.arzon_telefon",
+ "kanal": "eng_arzon_teleffon",
+ "ava": "img/ava.jpg",
+ "accent": "#A94B18",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "7438",
+   "nom": "iPhone 14 Pro Max 256GB",
+   "narx": "555 $",
+   "narx_son": null,
+   "tavsif": "Ideal holat, ayol kishi ishlatgan, Purple rangi, batareya 75%, quti va hujjatlari bor.",
+   "turkum": null,
+   "rasm": "img/7438.jpg"
+  },
+  {
+   "id": "7373",
+   "nom": "iPhone 16 Pro Max 256GB",
+   "narx": "850 $",
+   "narx_son": null,
+   "tavsif": "Batareya 88%, karobkali, obmen bor.",
+   "turkum": null,
+   "rasm": "img/7373.jpg"
+  },
+  {
+   "id": "7364",
+   "nom": "iPhone 15 Pro 256GB",
+   "narx": "630 $",
+   "narx_son": null,
+   "tavsif": "Batareya 87%, karobkasiz, obmen bor.",
+   "turkum": null,
+   "rasm": "img/7364.jpg"
+  },
+  {
+   "id": "7359",
+   "nom": "iPhone Air 256GB",
+   "narx": "800 $",
+   "narx_son": null,
+   "tavsif": "Batareya 98%, karobkali, obmen bor.",
+   "turkum": null,
+   "rasm": "img/7359.jpg"
+  },
+  {
+   "id": "7354",
+   "nom": "iPhone 13 Pro Max 128GB",
+   "narx": "480 $",
+   "narx_son": null,
+   "tavsif": "Batareya 81%, karobkali, obmen bor.",
+   "turkum": null,
+   "rasm": "img/7354.jpg"
+  },
+  {
+   "id": "7415",
+   "nom": "Xiaomi 15T 16/512GB",
+   "narx": "350 $",
+   "narx_son": null,
+   "tavsif": "Xolati ideal 10/10, karobka va dokument bor, dostavka bor.",
+   "turkum": null,
+   "rasm": "img/7415.jpg"
+  }
+ ]
+}
