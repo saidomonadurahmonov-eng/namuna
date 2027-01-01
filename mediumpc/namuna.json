@@ -1,0 +1,63 @@
+{
+ "dokon": "MediuM_PC (Кадышева)",
+ "kanal": "Medium_PC",
+ "ava": "img/ava.jpg",
+ "accent": "#A9182D",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "8477",
+   "nom": "Redmi 24\" IPS FHD 75Hz monitor",
+   "narx": "480 000 so'm",
+   "narx_son": 480000,
+   "tavsif": "Ишлатилган Redmi 24 дюймли IPS FHD монитор, 75Hz.",
+   "turkum": "Monitor",
+   "rasm": "img/8477.jpg"
+  },
+  {
+   "id": "8535",
+   "nom": "Kompyuter i5 14400F, RTX 3060Ti, 16Gb",
+   "narx": "800$",
+   "narx_son": null,
+   "tavsif": "Системный блок: i5 14400F, RTX3060Ti 8Gb, 16Gb RAM, NVMe 512Gb, водянка.",
+   "turkum": "Kompyuter",
+   "rasm": "img/8535.jpg"
+  },
+  {
+   "id": "8521",
+   "nom": "Palit RTX2060Super 8Gb GDDR6",
+   "narx": "215$",
+   "narx_son": null,
+   "tavsif": "Б/у видеокарта Palit RTX2060Super 8Gb GDDR6.",
+   "turkum": "Videokarta",
+   "rasm": "img/8521.jpg"
+  },
+  {
+   "id": "8494",
+   "nom": "GT730 4Gb GDDR3",
+   "narx": "300 000 so'm",
+   "narx_son": 300000,
+   "tavsif": "Б/у видеокарта GT730 4Gb GDDR3.",
+   "turkum": "Videokarta",
+   "rasm": "img/8494.jpg"
+  },
+  {
+   "id": "8517",
+   "nom": "Gigabyte GTX1660Super 6Gb GDDR6",
+   "narx": "145$",
+   "narx_son": null,
+   "tavsif": "Б/у видеокарта Gigabyte GTX1660Super 6Gb GDDR6.",
+   "turkum": "Videokarta",
+   "rasm": "img/8517.jpg"
+  },
+  {
+   "id": "8480",
+   "nom": "SODIMM operativ xotira DDR4/DDR3",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Б/у оперативная память Sodimm DDR4 4–8Gb и DDR3 8Gb, разные частоты.",
+   "turkum": "Operativ xotira",
+   "rasm": "img/8480.jpg"
+  }
+ ]
+}
