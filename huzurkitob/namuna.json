@@ -1,0 +1,54 @@
+{
+ "dokon": "Huzur kitoblari",
+ "kanal": "huzurkitoblari",
+ "ava": "img/ava.jpg",
+ "accent": "#A9181F",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "1608",
+   "nom": "Alloh bor – muammo yoʻq",
+   "narx": "65 000 so'm",
+   "narx_son": 65000,
+   "tavsif": "Qalbga xotirjamlik va iymonga mustahkamlik beruvchi kitob, yumshoq muqovada, 345 bet.",
+   "turkum": null,
+   "rasm": "img/1608.jpg"
+  },
+  {
+   "id": "1602",
+   "nom": "Ishqning mehrobi Yusuf",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Yusuf alayhissalom qissasi: quduqdan Misrgacha, insonning oʻzini topish yoʻli haqida.",
+   "turkum": null,
+   "rasm": "img/1602.jpg"
+  },
+  {
+   "id": "1587",
+   "nom": "Agar yashasam — Gayl Forman",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Avtohalokatdan keyin komaga tushgan 17 yoshli Mia hayot va oʻlim orasida qaror qabul qiladi.",
+   "turkum": null,
+   "rasm": "img/1587.jpg"
+  },
+  {
+   "id": "1656",
+   "nom": "Arosat",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Ikki yoʻl orasida qolgan qalb haqidagi kitob, aql va qalb ovozi oʻrtasidagi tanlov.",
+   "turkum": null,
+   "rasm": "img/1656.jpg"
+  },
+  {
+   "id": "1658",
+   "nom": "Oqsoch",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Bir kechada oʻqib tugatiladigan, har javob ortidan yangi savol tugʻiladigan triller.",
+   "turkum": null,
+   "rasm": "img/1658.jpg"
+  }
+ ]
+}
