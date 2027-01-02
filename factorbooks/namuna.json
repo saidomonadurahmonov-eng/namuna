@@ -1,0 +1,63 @@
+{
+ "dokon": "FACTOR BOOKS 📚",
+ "kanal": "factor_books",
+ "ava": "img/ava.jpg",
+ "accent": "#A95B18",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "7011",
+   "nom": "Zamonga yengilma — Xalis Karabenli",
+   "narx": "29 000 so'm",
+   "narx_son": 29000,
+   "tavsif": "Afsuski, yaxshi bo'lishiga umid qilganimiz sari, xayollarimiz chippakka chiqmoqda.",
+   "turkum": null,
+   "rasm": "img/7011.jpg"
+  },
+  {
+   "id": "7050",
+   "nom": "Serhosil zamin — Pierl Bak",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Notavon qizini o'lim oldidan ishonib topshirayotgan otaning ta'sirli hikoyasi.",
+   "turkum": null,
+   "rasm": "img/7050.jpg"
+  },
+  {
+   "id": "7031",
+   "nom": "Qaysar. Maxfiy bob — Mustaqim Jiva",
+   "narx": "42 000 so'm",
+   "narx_son": 42000,
+   "tavsif": "Intiqib kutilgan kitob chop etildi: yumshoq muqova, 160 sahifa.",
+   "turkum": null,
+   "rasm": "img/7031.jpg"
+  },
+  {
+   "id": "7024",
+   "nom": "Qaysar — Mustaqim Jiva",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Taqdir birga bo'lishni istasa-chi, deb oradagi to'siqlar haqida hikoya qiluvchi kitob.",
+   "turkum": null,
+   "rasm": "img/7024.jpg"
+  },
+  {
+   "id": "6958",
+   "nom": "72-kamera — O'rxon",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "Kapitanning g'ururi va omad haqidagi qissa va hikoyalar to'plami.",
+   "turkum": null,
+   "rasm": "img/6958.jpg"
+  },
+  {
+   "id": "7038",
+   "nom": "Azizim, po'rtaxol — Joze Mauro de Vaskonselos",
+   "narx": "30 000 so'm",
+   "narx_son": 30000,
+   "tavsif": "Millionlar qalbidan joy olgan kitob: tasodiflar va g'aroyib voqealar haqida.",
+   "turkum": null,
+   "rasm": "img/7038.jpg"
+  }
+ ]
+}
