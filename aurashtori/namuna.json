@@ -1,0 +1,63 @@
+{
+ "dokon": "@creators",
+ "kanal": "Instagram",
+ "ava": "img/ava.jpg",
+ "accent": "#1871A9",
+ "kiril": false,
+ "mahsulotlar": [
+  {
+   "id": "363",
+   "nom": "@snoopdogg back in the day",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "",
+   "turkum": null,
+   "rasm": "img/363.jpg"
+  },
+  {
+   "id": "360",
+   "nom": "What's your plan for weekend?",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "",
+   "turkum": null,
+   "rasm": "img/360.jpg"
+  },
+  {
+   "id": "359",
+   "nom": "Me at work on Monday morning",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "",
+   "turkum": null,
+   "rasm": "img/359.jpg"
+  },
+  {
+   "id": "356",
+   "nom": "People on instagram vs people in real life",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "",
+   "turkum": null,
+   "rasm": "img/356.jpg"
+  },
+  {
+   "id": "355",
+   "nom": "How was your weekend?",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "",
+   "turkum": null,
+   "rasm": "img/355.jpg"
+  },
+  {
+   "id": "354",
+   "nom": "Why we shouldn't argue with stupid people",
+   "narx": null,
+   "narx_son": null,
+   "tavsif": "",
+   "turkum": null,
+   "rasm": "img/354.jpg"
+  }
+ ]
+}
